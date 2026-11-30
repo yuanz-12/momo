@@ -12053,9 +12053,9 @@ sort: by_weight
 草图	cǎo;cu tú;wd	2634
 草屯	cǎo;cu tún;av	842
 草湾	cǎo;cu wān;dg	594
-曹魏	cáo;co wèi;hg	1142
+槽位	cáo;ao wèi;rl	1142
+曹魏	cáo;co wèi;hg	162
 草味	cǎo;cu wèi;kw	62
-槽位	cáo;ao wèi;rl	62
 草窝	cǎo;cu wō;bn	35
 草屋	cǎo;cu wū;ut	122
 草乌	cǎo;cu wū;pa	116
@@ -86142,8 +86142,8 @@ sort: by_weight
 猛啊	měng;qm a;kk	724
 萌爸	méng;co bà;fb	558
 梦八	mèng;ax bā;pn	414
-蒙版	méng;cu bǎn;py	2383
-蒙板	méng;cu bǎn;ay	594
+蒙板	méng;cu bǎn;ay	2383
+蒙版	méng;cu bǎn;py	594
 盟邦	méng;om bāng;fe	53
 萌宝	méng;co bǎo;by	976
 懵逼	měng;xo bī;zt	5247
@@ -92156,9 +92156,9 @@ sort: by_weight
 泥炉	ní;db lú;hh	370
 泥螺	ní;db luó;ix	1228
 逆旅	nì;zn lǚ;fy	936
-尼玛	ní;ub mǎ;wm	10086
+你吗	nǐ;rx ma;km	10086
 你妈	nǐ;rx mā;nm	5039
-你吗	nǐ;rx ma;km	540
+尼玛	ní;ub mǎ;wm	540
 你骂	nǐ;rx mà;xm	135
 尼马	ní;ub mǎ;va	108
 你买	nǐ;rx mǎi;ad	6063
@@ -115441,17 +115441,17 @@ sort: by_weight
 视高	shì;pj gāo;wk	97
 诗稿	shī;yc gǎo;hk	77
 是个	shì;oz gè;rl	194313
-诗歌	shī;yc gē;kq	16971
-十个	shí;al gè;rl	12352
+十个	shí;al gè;rl	16971
+诗歌	shī;yc gē;kq	12352
 时隔	shí;to gé;eg	3981
 师哥	shī;lj gē;kk	1507
+十格	shí;al gé;ak	420
 事隔	shì;gy gé;eg	408
 失格	shī;pf gé;ak	191
 适格	shì;zu gé;ak	152
 使个	shǐ;rl gè;rl	121
 诗格	shī;yc gé;ak	96
 石阁	shí;ak gé;mk	76
-十格	shí;al gé;ak	20
 是给	shì;oz gěi;sk	7960
 是跟	shì;oz gēn;zg	4126
 十根	shí;al gēn;ag	160
@@ -164554,8 +164554,8 @@ sort: by_weight
 再租	zài;ar zū;hq	670
 甾族	zāi;vt zú;fu	636
 在做	zài;ut zuò;rw	33055
-在座	zài;ut zuò;gr	9410
-再做	zài;ar zuò;rw	772
+再做	zài;ar zuò;rw	9410
+在座	zài;ut zuò;gr	772
 再作	zài;ar zuò;rv	392
 再坐	zài;ar zuò;tr	313
 暂按	zàn;io àn;fn	580
@@ -166188,8 +166188,8 @@ sort: by_weight
 战吗	zhàn;vg ma;km	1991
 战马	zhàn;vg mǎ;va	1891
 展卖	zhǎn;uy mài;ud	16
-沾满	zhān;dv mǎn;dl	1432
-占满	zhàn;bw mǎn;dl	863
+占满	zhàn;bw mǎn;dl	1432
+沾满	zhān;dv mǎn;dl	863
 站满	zhàn;lv mǎn;dl	857
 粘满	zhān;mv mǎn;dl	572
 蘸满	zhàn;ch mǎn;dl	430
@@ -198839,8 +198839,8 @@ sort: by_weight
 保险杆	bǎo;ra xiǎn;eq gān;ag	44
 保险杠	bǎo;ra xiǎn;eq gàng;ag	600
 保险股	bǎo;ra xiǎn;eq gǔ;ou	1044
-保鲜罐	bǎo;ra xiān;yy guàn;fv	235
-保险管	bǎo;ra xiǎn;eq guǎn;vl	9
+保险管	bǎo;ra xiǎn;eq guǎn;vl	235
+保鲜罐	bǎo;ra xiān;yy guàn;fv	90
 保险柜	bǎo;ra xiǎn;eq guì;aj	738
 保鲜柜	bǎo;ra xiān;yy guì;aj	549
 宝仙鬼	bǎo;by xiān;ru guǐ;ps	193
@@ -208287,6 +208287,7 @@ sort: by_weight
 编辑它	biān;sc jí;ie tā;bb	549
 编辑完	biān;sc jí;ie wán;by	129
 编辑学	biān;sc jí;ie xué;xz	91
+编辑页	biān;sc jí;ie yè;ab	73
 编辑员	biān;sc jí;ie yuán;kb	6
 编辑者	biān;sc jí;ie zhě;lo	308
 编辑中	biān;sc jí;ie zhōng;kl	788
@@ -233592,8 +233593,8 @@ sort: by_weight
 超出的	chāo;tk chū;uu de;bu	734
 超出额	chāo;tk chū;uu é;by	382
 炒出来	chǎo;hu chū;uu lái;aa	1071
-抄出来	chāo;fu chū;uu lái;aa	513
-吵出来	chǎo;ku chū;uu lái;aa	234
+超出来	chāo;tk chū;uu lái;aa	513
+抄出来	chāo;fu chū;uu lái;aa	234
 超出了	chāo;tk chū;uu le;al	5718
 炒出了	chǎo;hu chū;uu le;al	446
 超储率	chāo;tk chǔ;ro lǜ;wu	328
@@ -293615,6 +293616,8 @@ sort: by_weight
 都不缺	dōu;le bù;ab quē;fg	754
 都不让	dōu;le bú;ab ràng;yu	1143
 都不如	dōu;le bù;ab rú;nk	8227
+都不上	dōu;le bú;ab shàng;ba	311
+都补上	dōu;le bǔ;pb shàng;ba	282
 都不剩	dōu;le bú;ab shèng;qd	807
 都不胜	dōu;le bú;ab shèng;ou	428
 都不是	dōu;le bú;ab shì;oz	39909
@@ -322877,6 +322880,7 @@ sort: by_weight
 该会吧	gāi;yr huì;ry ba;kb	495
 该回答	gāi;yr huí;wk dá;vk	1064
 该回到	gāi;yr huí;wk dào;gd	684
+改回到	gǎi;jw huí;wk dào;gd	262
 该恢复	gāi;yr huī;xh fù;pw	590
 该会馆	gāi;yr huì;ry guǎn;ul	378
 该回归	gāi;yr huí;wk guī;le	648
@@ -613373,7 +613377,8 @@ sort: by_weight
 他累了	tā;ry lèi;tx le;al	688
 她累了	tā;ny lèi;tx le;al	524
 他泪水	tā;ry lèi;do shuǐ;ln	288
-他累死	tā;ry lèi;tx sǐ;db	1053
+他类似	tā;ry lèi;md sì;rr	1053
+他累死	tā;ry lèi;tx sǐ;db	232
 他勒死	tā;ry lēi;cl sǐ;db	185
 他雷霆	tā;ry léi;yt tíng;yw	266
 他肋下	tā;ry lèi;ol xià;ab	234
@@ -646227,6 +646232,8 @@ sort: by_weight
 完了说	wán;by le;al shuō;yx	734
 玩乐团	wán;wy lè;px tuán;wc	603
 玩了玩	wán;wy le;al wán;wy	173
+玩了下	wán;wy le;al xià;ab	498
+完了下	wán;by le;al xià;ab	222
 弯了腰	wān;wg le;al yāo;on	35
 完了再	wán;by le;al zài;ar	1102
 完了这	wán;by le;al zhè;zw	1152
@@ -742707,6 +742714,7 @@ sort: by_weight
 用住了	yòng;kf zhù;rv le;al	508
 拥住了	yōng;fy zhù;rv le;al	171
 永住权	yǒng;du zhù;rv quán;ay	338
+用注释	yòng;kf zhù;dv shì;mf	333
 咏竹诗	yǒng;ky zhú;gg shī;yc	207
 用砖砌	yòng;kf zhuān;uv qì;ud	50
 用装了	yòng;kf zhuāng;ly le;al	513
@@ -747944,6 +747952,8 @@ sort: by_weight
 有些急	yǒu;uo xiē;ve jí;dx	35
 有些紧	yǒu;uo xiē;ve jǐn;lx	41
 有些苦	yǒu;uo xiē;ve kǔ;cg	878
+有些宽	yǒu;uo xiē;ve kuān;bj	64
+有些款	yǒu;uo xiē;ve kuǎn;tq	32
 又写了	yòu;vn xiě;by le;al	810
 又歇了	yòu;vn xiē;oq le;al	323
 又谢了	yòu;vn xiè;yc le;al	213
@@ -788591,6 +788601,7 @@ sort: by_weight
 祝自己	zhù;px zì;po jǐ;kv	166
 住自己	zhù;rv zì;po jǐ;kv	135
 竹子脚	zhú;gg zi;la jiǎo;oe	464
+逐字节	zhú;zu zì;bz jié;ce	155
 诸子阶	zhū;yo zǐ;la jiē;ej	76
 竹子坑	zhú;gg zi;la kēng;tj	207
 竹子里	zhú;gg zi;la lǐ;tt	464
@@ -1455552,7 +1455563,6 @@ sort: by_weight
 人合作对策	rén;pn hé;rk zuò;rv duì;yc cè;vu	10
 人狠话不多	rén;pn hěn;qg huà;yu bù;ab duō;xx	10
 仁恒江湾城	rén;re héng;xd jiāng;dg wān;dg chéng;ti	10
-仁后真耶子	rén;re hòu;ik zhēn;ub yé;ee zǐ;la	10
 人活天地间	rén;pn huó;du tiān;ad dì;ty jiān;mo	10
 人活一辈子	rén;pn huó;du yí;aa bèi;fi zi;la	10
 人活一口气	rén;pn huó;du yì;aa kǒu;la qì;pv	10
@@ -1455569,7 +1455579,6 @@ sort: by_weight
 人间有情天	rén;pn jiān;mo yǒu;uo qíng;xo tiān;ad	10
 人间重晚晴	rén;pn jiān;mo zhòng;ql wǎn;oe qíng;oo	10
 认缴出资额	rèn;yr jiǎo;sw chū;uu zī;db é;by	10
-人杰地灵灵	rén;pn jié;ah dì;ty líng;eh líng;eh	10
 人境庐主人	rén;pn jìng;te lú;gh zhǔ;wt rén;pn	10
 人就是江湖	rén;pn jiù;wy shì;oz jiāng;dg hú;do	10
 人居环境奖	rén;pn jū;ug huán;wb jìng;te jiǎng;ld	10
@@ -1455579,8 +1455588,6 @@ sort: by_weight
 认可和尊重	rèn;yr kě;dk hé;hk zūn;bc zhòng;ql	10
 仁科环形山	rén;re kē;hd huán;wb xíng;kp shān;kl	10
 仁科纪念奖	rén;re kē;hd jì;sj niàn;rx jiǎng;ld	10
-仁科记念赏	rén;re kē;hd jì;yj niàn;rx shǎng;xb	10
-仁科沙也加	rén;re kē;hd shā;du yě;vv jiā;lk	10
 人口稠密区	rén;pn kǒu;la chóu;hk mì;bu qū;kx	10
 人口的变化	rén;pn kǒu;la de;bu biàn;wy huà;rb	10
 人口的聚集	rén;pn kǒu;la de;bu jù;eu jí;ra	10
