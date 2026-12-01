@@ -2436,7 +2436,7 @@ sort: by_weight
 干尽	gàn;au zìn;id	112
 干净	gān;au zìng;dy	28247
 干井	gàn;au zǐng;ac	82
-干酒	gàn;au ziǔ;dy	6
+干酒	gān;au ziǔ;dy	6
 干漆	gān;au ciī;du	328
 干戚	gān;au ciī;gx	209
 敢抢	gǎn;ew ciǎng;fv	729
@@ -13685,7 +13685,7 @@ sort: by_weight
 所请	suǒ;ht cǐng;yo	72
 索取	suǒ;ux cǚ;ey	3253
 所趋	suǒ;ht cǖ;te	329
-缩醛	suō;sb cüán;yw	608
+缩醛	suō;sb cüán;yw	62
 琐细	suǒ;wb siì;st	163
 锁线	suǒ;jb siàn;sj	1748
 缩线	suō;sb siàn;sj	83
@@ -39716,7 +39716,7 @@ sort: by_weight
 干净水	gān;au zìng;dy shuǐ;ln	53
 干净香	gān;au zìng;dy xiāng;ho	28
 甘井子	gān;ca zǐng;ac zǐ;la	891
-干酒店	gàn;au ziǔ;dy diàn;gv	328
+干酒店	gān;au ziǔ;dy diàn;gv	328
 干就干	gàn;au ziù;wy gàn;au	122
 干就行	gàn;au ziù;wy xíng;rd	38
 柑橘酱	gān;ag jú;ak ziàng;ly	3
@@ -114817,7 +114817,7 @@ sort: by_weight
 小江湖	siǎo;lb jiāng;dg hú;do	531
 笑江湖	siào;vy jiāng;dg hú;do	361
 晓将近	xiǎo;ow ziāng;lc jìn;zt	4
-小将军	siǎo;lb ziàng;lc jūn;bi	842
+小将军	siǎo;lb ziāng;lc jūn;bi	842
 萧将军	siāo;cb ziāng;lc jūn;bi	574
 小讲课	siǎo;lb jiǎng;yj kè;yg	13
 小奖励	siǎo;lb ziǎng;ld lì;il	747
@@ -114852,7 +114852,6 @@ sort: by_weight
 小娇妻	siǎo;lb jiāo;nl ciī;un	819
 小矫情	siǎo;lb jiáo;ul cing;xo	464
 小胶塞	siǎo;lb jiāo;of sāi;bt	36
-小角色	siǎo;lb jiǎo;dy sè;db	940
 啸叫声	siào;kb jiào;kj shēng;tu	464
 小教室	siǎo;lb jiào;lw shì;bt	239
 小教师	siǎo;lb jiào;lw shī;lj	215
@@ -115073,6 +115072,7 @@ sort: by_weight
 小卷子	siǎo;lb juǎn;jv zi;la	351
 小倔强	siǎo;lb jué;ri jiàng;gi	16
 小诀窍	siǎo;lb jué;yg qiào;bk	355
+小角色	siǎo;lb jué;dy sè;db	940
 小绝招	siǎo;lb züé;sb zhāo;fk	490
 小军阀	siǎo;lb jūn;bi fá;mg	459
 小郡肝	siǎo;lb jùn;ye gān;og	400
@@ -169609,7 +169609,7 @@ sort: by_weight
 和亲王妃	hé;hk cīn;la wáng;at fēi;nj	180
 合青霭入	hé;rk cīng;fo ǎi;yr rù;pn	207
 何情不诉	hé;rk cíng;xo bú;ab sù;yi	76
-鹤庆干酒	hè;bn qìng;gd gàn;au ziǔ;dy	171
+鹤庆干酒	hè;bn qìng;gd gān;au ziǔ;dy	171
 河清海竭	hé;dk cīng;do hǎi;dm jié;lr	52
 河清海晏	hé;dk cīng;do hǎi;dm yàn;on	82
 合情合理	hé;rk cíng;xo hé;rk lǐ;wl	3931
