@@ -729,7 +729,7 @@ sort: by_weight
 尺侧腕伸肌	chǐ;un cè;rd wàn;ov shēn;ru jī;oj	10
 齿颚矫正学	chǐ;vr è;xy jiǎo;ul zhèng;av xué;xz	10
 尺骨短缩术	chǐ;un gǔ;go duǎn;ub suō;sb shù;ad	10
-耻骨后间隙	chǐ;ev gǔ;go hòu;ik jiān;mo xì;eo	10
+耻骨后间隙	chǐ;ev gǔ;go hòu;ik jiàn;mo xì;eo	10
 尺骨截骨术	chǐ;un gǔ;go jié;gv gǔ;go shù;ad	10
 耻骨联合面	chǐ;ev gǔ;go lián;et hé;rk miàn;ao	10
 耻骨膀胱肌	chǐ;ev gǔ;go páng;of guāng;og jī;oj	10
@@ -973,7 +973,7 @@ sort: by_weight
 蛋白质激酶	dàn;zi bái;po zhì;ib jī;dw méi;ym	10
 蛋白质降解	dàn;zi bái;po zhì;ib jiàng;ef jiě;dn	10
 蛋白质前体	dàn;zi bái;po zhì;ib qián;bd tǐ;rb	10
-单采血小板	dān;bu cǎi;va xiě;pm xiǎo;lb bǎn;ay	10
+单采血小板	dān;bu cǎi;va xuè;pm xiǎo;lb bǎn;ay	10
 单侧面萎缩	dān;bu cè;rd miàn;ao wěi;cn suō;sb	10
 单侧软腭裂	dān;bu cè;rd ruǎn;iq è;ok liè;dy	10
 单侧透明肺	dān;bu cè;rd tòu;zn míng;oo fèi;oj	10
@@ -1894,7 +1894,7 @@ sort: by_weight
 腹膜切开术	fù;ow mó;od qiē;qd kāi;ac shù;ad	10
 腹膜透析管	fù;ow mó;od tòu;zn xī;at guǎn;vl	10
 腹膜透析液	fù;ow mó;od tòu;zn xī;at yè;dw	10
-腹膜外间隙	fù;ow mó;od wài;xb jiān;mo xì;eo	10
+腹膜外间隙	fù;ow mó;od wài;xb jiàn;mo xì;eo	10
 腹膜外筋膜	fù;ow mó;od wài;xb jīn;vl mó;od	10
 腹膜外器官	fù;ow mó;od wài;xb qì;xx guān;bl	10
 腹膜修补术	fù;ow mó;od xiū;rp bǔ;pb shù;ad	10
@@ -3004,7 +3004,7 @@ sort: by_weight
 肌壁间肌瘤	jī;oj bì;ut jiān;mo jī;oj liú;bt	10
 吉伯特氏病	jí;tk bó;rb tè;nc shì;pv bìng;bn	10
 记波照相术	jì;yj bō;dp zhào;oh xiàng;ao shù;ad	10
-机采血小板	jī;aj cǎi;va xiě;pm xiǎo;lb bǎn;ay	10
+机采血小板	jī;aj cǎi;va xuè;pm xiǎo;lb bǎn;ay	10
 急促的呼吸	jí;dx cù;rz de;bu hū;kh xī;kj	10
 系带成形术	jì;px dài;cj chéng;gv xíng;kp shù;ad	10
 系带矫正术	jì;px dài;cj jiǎo;ul zhèng;av shù;ad	10
@@ -3710,6 +3710,7 @@ sort: by_weight
 胫骨交锁钉	jìng;oj gǔ;go jiāo;wf suǒ;jb dīng;jd	10
 胫骨髁骨折	jìng;oj gǔ;go kē;gg gǔ;go zhé;ft	10
 胫骨头骨折	jìng;oj gǔ;go tóu;dd gǔ;go zhé;ft	10
+经行口糜病	jīng;sj háng;rd kǒu;la mí;gm bìng;bn	10
 胫后返动脉	jìng;oj hòu;ik fǎn;zy dòng;yl mài;oy	10
 胫后肌腱炎	jìng;oj hòu;ik jī;oj jiàn;oy yán;hh	10
 胫后淋巴结	jìng;oj hòu;ik lín;da bā;sl jié;sk	10
@@ -3812,7 +3813,6 @@ sort: by_weight
 经行发热病	jīng;sj xíng;rd fā;fy rè;fh bìng;bn	10
 经行浮肿病	jīng;sj xíng;rd fú;dz zhǒng;ov bìng;bn	10
 颈型颈椎病	jǐng;jy xíng;kt jǐng;jy zhuī;av bìng;bn	10
-经行口糜病	jīng;sj xíng;rd kǒu;la mí;gm bìng;bn	10
 经行身痛病	jīng;sj xíng;rd shēn;zc tòng;by bìng;bn	10
 晶形粟粒疹	jīng;oo xíng;kp sù;xm lì;ml zhěn;bp	10
 经行头痛病	jīng;sj xíng;rd tóu;dd tòng;by bìng;bn	10
@@ -4240,7 +4240,7 @@ sort: by_weight
 肋间后静脉	lèi;ol jiān;mo hòu;ik jìng;fy mài;oy	10
 肋间前静脉	lèi;ol jiān;mo qián;bd jìng;fy mài;oy	10
 肋剑突韧带	lèi;ol jiàn;qd tū;bq rèn;wd dài;cj	10
-肋间隙增宽	lèi;ol jiān;mo xì;eo zēng;to kuān;bj	10
+肋间隙增宽	lèi;ol jiàn;mo xì;eo zēng;to kuān;bj	10
 肋间最内肌	lèi;ol jiān;mo zuì;oy nèi;kr jī;oj	10
 累卡二氏病	lèi;tx kǎ;ub èr;aa shì;pv bìng;bn	10
 累克二氏病	lèi;tx kè;ux èr;aa shì;pv bìng;bn	10
@@ -4364,7 +4364,7 @@ sort: by_weight
 淋巴管畸形	lín;da bā;sl guǎn;vl jī;tk xíng;kp	10
 淋巴管曲张	lín;da bā;sl guǎn;vl qǔ;wc zhāng;gi	10
 淋巴活检术	lín;da bā;sl huó;du jiǎn;aq shù;ad	10
-淋巴结发炎	lín;da bā;sl jié;sk fà;fy yán;hh	10
+淋巴结发炎	lín;da bā;sl jié;sk fā;fy yán;hh	10
 淋巴结结核	lín;da bā;sl jié;sk jié;sk hé;ar	10
 淋巴结肿大	lín;da bā;sl jié;sk zhǒng;ov dà;ar	10
 淋巴瘤样病	lín;da bā;sl liú;bt yàng;ay bìng;bn	10
@@ -4571,14 +4571,14 @@ sort: by_weight
 毛发的生长	máo;pv fà;fy de;bu shēng;pf zhǎng;pn	10
 毛发红糠疹	máo;pv fà;fy hóng;sg kāng;ml zhěn;bp	10
 毛发基质瘤	máo;pv fà;fy jī;ct zhì;ib liú;bt	10
-毛发毛囊瘤	máo;pv fà;fy máo;pv náng;gy liú;bt	10
+毛发毛囊瘤	máo;pv fā;fy máo;pv náng;gy liú;bt	10
 毛发稀少症	máo;pv fà;fy xī;hj shǎo;xp zhèng;bv	10
 毛发移植术	máo;pv fà;fy yí;hx zhí;aq shù;ad	10
 毛发纵裂病	máo;pv fà;fy zòng;sr liè;dy bìng;bn	10
 毛发纵裂症	máo;pv fà;fy zòng;sr liè;dy zhèng;bv	10
 毛干白节症	máo;pv gān;au bái;po jié;ce zhèng;bv	10
 毛根鞘囊肿	máo;pv gēn;ag qiào;co náng;gy zhǒng;ov	10
-猫古丁中毒	māo;qt gǔ;uk dīng;al zhōng;kl dú;fm	10
+猫古丁中毒	māo;qt gǔ;uk dīng;al zhòng;kl dú;fm	10
 猫冠状病毒	māo;qt guān;bc zhuàng;lq bìng;bn dú;fm	10
 毛基母质瘤	máo;pv jī;ct mǔ;md zhì;ib liú;bt	10
 毛结节菌病	máo;pv jié;sk jié;ce jūn;ch bìng;bn	10
@@ -6277,6 +6277,7 @@ sort: by_weight
 肾轴性旋转	shèn;lo zhóu;iy xìng;xu xuán;fz zhuǎn;iv	10
 肾主骨生髓	shèn;lo zhǔ;wt gǔ;go shēng;pf suǐ;go	10
 声襞前庭裂	shēng;tu bì;uy qián;bd tíng;gw liè;dy	10
+生长轴激素	shēng;pf cháng;pn zhóu;iy jī;dw sù;fx	10
 声带剥离术	shēng;tu dài;cj bō;ed lí;wn shù;ad	10
 声带内移术	shēng;tu dài;cj nèi;kr yí;hx shù;ad	10
 声带松弛术	shēng;tu dài;cj sōng;ag chí;gy shù;ad	10
@@ -6299,7 +6300,6 @@ sort: by_weight
 生物遥测术	shēng;pf wù;nw yáo;zf cè;dd shù;ad	10
 剩余组织瘤	shèng;qd yú;rm zǔ;sq zhī;sv liú;bt	10
 生长调节素	shēng;pf zhǎng;pn tiáo;yk jié;ce sù;fx	10
-生长轴激素	shēng;pf zhǎng;pn zhóu;iy jī;dw sù;fx	10
 生殖道畸形	shēng;pf zhí;dq dào;zz jī;tk xíng;kp	10
 生殖道炎症	shēng;pf zhí;dq dào;zz yán;hh zhèng;bv	10
 生殖股神经	shēng;pf zhí;dq gǔ;ou shén;pu jīng;sj	10
@@ -6891,7 +6891,7 @@ sort: by_weight
 痰涂片阳性	tán;bh tú;dm piàn;pv yáng;eo xìng;xu	10
 痰涂片阴性	tán;bh tú;dm piàn;pv yīn;eo xìng;xu	10
 痰涎壅盛证	tán;bh xián;dv yōng;wt shèng;im zhèng;yv	10
-弹性假牙龈	tán;gu xìng;xu jiǎ;ry yá;gp kěn;vg	10
+弹性假牙龈	tán;gu xìng;xu jiǎ;ry yá;gp yín;vg	10
 弹性纤维病	tán;gu xìng;xu xiān;sq wéi;sv bìng;bn	10
 痰血瘀滞证	tán;bh xuè;pm yū;bd zhì;dj zhèng;yv	10
 痰饮咳嗽病	tán;bh yǐn;uq ké;kr sòu;kq bìng;bn	10
@@ -6908,7 +6908,7 @@ sort: by_weight
 痰瘀互结证	tán;bh yū;bd hù;ah jié;sk zhèng;yv	10
 痰瘀化火证	tán;bh yū;bd huà;rb huǒ;br zhèng;yv	10
 痰瘀滞络证	tán;bh yū;bd zhì;dj luò;sk zhèng;yv	10
-痰中带血丝	tán;bh zhōng;kl dài;cj xiě;pm sī;sa	10
+痰中带血丝	tán;bh zhōng;kl dài;cj xuè;pm sī;sa	10
 痰浊闭塞证	tán;bh zhuó;di bì;mc sè;bt zhèng;yv	10
 痰浊闭阻证	tán;bh zhuó;di bì;mc zǔ;eq zhèng;yv	10
 痰浊化火证	tán;bh zhuó;di huà;rb huǒ;br zhèng;yv	10
@@ -8182,7 +8182,7 @@ sort: by_weight
 牙齿不整齐	yá;gp chǐ;vr bù;ab zhěng;uv qí;wl	10
 牙齿骨质瘤	yá;gp chǐ;vr gǔ;go zhì;ib liú;bt	10
 牙齿矫正后	yá;gp chǐ;vr jiǎo;ul zhèng;av hòu;ik	10
-牙齿漂白术	yá;gp chǐ;vr piǎo;du bái;po shù;ad	10
+牙齿漂白术	yá;gp chǐ;vr piāo;du bái;po zhú;ad	10
 牙齿全掉光	yá;gp chǐ;vr quán;rw diào;fu guāng;xe	10
 牙齿松动度	yá;gp chǐ;vr sōng;ag dòng;yl dù;gy	10
 牙齿源性瘤	yá;gp chǐ;vr yuán;dx xìng;xu liú;bt	10
@@ -9304,12 +9304,12 @@ sort: by_weight
 重度漏斗胸	zhòng;ql dù;gy lòu;dy dǒu;ud xiōng;ox	10
 重度脓毒症	zhòng;ql dù;gy nóng;oy dú;fm zhèng;bv	10
 重度拖延症	zhòng;ql dù;gy tuō;fy yán;zv zhèng;bv	10
-中毒性肌病	zhòng;kl dú;fm xìng;xu jī;oj bìng;bn	10
-中毒性口炎	zhòng;kl dú;fm xìng;xu kǒu;la yán;hh	10
-中毒性痢疾	zhòng;kl dú;fm xìng;xu lì;bd jí;bu	10
-中毒性弱视	zhòng;kl dú;fm xìng;xu ruò;gg shì;pj	10
-中毒性水肿	zhòng;kl dú;fm xìng;xu shuǐ;ln zhǒng;ov	10
-中毒性紫癜	zhòng;kl dú;fm xìng;xu zǐ;vx diàn;bu	10
+中毒性肌病	zhōng;kl dú;fm xìng;xu jī;oj bìng;bn	10
+中毒性口炎	zhōng;kl dú;fm xìng;xu kǒu;la yán;hh	10
+中毒性痢疾	zhōng;kl dú;fm xìng;xu lì;bd jí;bu	10
+中毒性弱视	zhōng;kl dú;fm xìng;xu ruò;gg shì;pj	10
+中毒性水肿	zhōng;kl dú;fm xìng;xu shuǐ;ln zhǒng;ov	10
+中毒性紫癜	zhōng;kl dú;fm xìng;xu zǐ;vx diàn;bu	10
 重度抑郁症	zhòng;ql dù;gy yì;fe yù;ue zhèng;bv	10
 中度抑郁症	zhōng;kl dù;gy yì;fe yù;ue zhèng;bv	10
 重度忧郁症	zhòng;ql dù;gy yōu;xy yù;ue zhèng;bv	10
@@ -9604,7 +9604,7 @@ sort: by_weight
 左肺静脉口	zuǒ;ug fèi;oj jìng;fy mài;oy kǒu;la	10
 左肺上静脉	zuǒ;ug fèi;oj shàng;ba jìng;fy mài;oy	10
 左肺下静脉	zuǒ;ug fèi;oj xià;ab jìng;fy mài;oy	10
-左肺心切迹	zuǒ;ug fèi;oj xīn;dd qiè;qd jì;zb	10
+左肺心切迹	zuǒ;ug fèi;oj xīn;dd qiē;qd jì;zb	10
 左腹下神经	zuǒ;ug fù;ow xià;ab shén;pu jīng;sj	10
 左睾丸静脉	zuǒ;ug gāo;pg wán;jd jìng;fy mài;oy	10
 做根管治疗	zuò;rw gēn;ag guǎn;vl zhì;dk liáo;bl	10
@@ -11053,7 +11053,6 @@ sort: by_weight
 多鼻窦切开术	duō;xx bí;zw dòu;bd qiē;qd kāi;ac shù;ad	10
 多层色复色牙	duō;xx céng;uy sè;db fù;pw sè;db yá;gp	10
 多层色树脂牙	duō;xx céng;uy sè;db shù;ac zhī;oo yá;gp	10
-多重器官衰竭	duō;xx chóng;ql qì;xx guān;bl shuāi;yv jié;lr	10
 多重人格疾患	duō;xx chóng;ql rén;pn gé;ak jí;bu huàn;ix	10
 多处动物咬伤	duō;xx chù;wb dòng;yl wù;nw yǎo;kf shāng;rl	10
 多单位平滑肌	duō;xx dān;bu wèi;rl píng;au huá;do jī;oj	10
@@ -11070,7 +11069,7 @@ sort: by_weight
 多发性硬化症	duō;xx fā;fy xìng;xu yìng;ug huà;rb zhèng;bv	10
 多发性脂肪瘤	duō;xx fā;fy xìng;xu zhī;oo fáng;of liú;bt	10
 多发性脂囊瘤	duō;xx fā;fy xìng;xu zhī;oo náng;gy liú;bt	10
-多个椎骨结核	duō;xx gè;rl zhuī;av gǔ;go jié;sk hé;ar	10
+多个椎骨结核	duō;xx gè;rl chuí;av gǔ;go jié;sk hé;ar	10
 多极有丝分裂	duō;xx jí;aj yǒu;uo sī;sa fēn;bd liè;dy	10
 多克隆发育区	duō;xx kè;ux lóng;eu fā;fy yù;wo qū;kx	10
 多克隆球蛋白	duō;xx kè;ux lóng;eu qiú;wq dàn;zi bái;po	10
@@ -11093,6 +11092,7 @@ sort: by_weight
 多形性肉芽肿	duō;xx xíng;kp xìng;xu ròu;nr yá;cy zhǒng;ov	10
 多形性脂肪瘤	duō;xx xíng;kp xìng;xu zhī;oo fáng;of liú;bt	10
 多余指切除术	duō;xx yú;rm zhǐ;fo qiē;qd chú;em shù;ad	10
+多重器官衰竭	duō;xx zhòng;ql qì;xx guān;bl shuāi;yv jié;lr	10
 额鼻发育不良	é;by bí;zw fā;fy yù;wo bù;ab liáng;dg	10
 额鼻管重建术	é;by bí;zw guǎn;vl chóng;ql jiàn;zy shù;ad	10
 腭部疤痕组织	è;ok bù;le bā;bb hén;bg zǔ;sq zhī;sv	10
@@ -11260,8 +11260,8 @@ sort: by_weight
 泛自闭症光谱	fàn;df zì;po bì;mc zhèng;bv guāng;xe pǔ;yo	10
 泛自闭症障碍	fàn;df zì;po bì;mc zhèng;bv zhàng;eu ài;uc	10
 放大喉鼻咽镜	fàng;fw dà;ar hóu;ku bí;zw yān;ky jìng;je	10
-房间隔切除术	fáng;hf jiān;mo gé;eg qiē;qd chú;em shù;ad	10
-房间隔修补术	fáng;hf jiān;mo gé;eg xiū;rp bǔ;pb shù;ad	10
+房间隔切除术	fáng;hf jiàn;mo gé;eg qiē;qd chú;em shù;ad	10
+房间隔修补术	fáng;hf jiàn;mo gé;eg xiū;rp bǔ;pb shù;ad	10
 房角激光治疗	fáng;hf jiǎo;dy jī;dw guāng;xe zhì;dk liáo;bl	10
 房内传导阻滞	fáng;hf nèi;kr chuán;rv dǎo;sc zǔ;eq zhì;dj	10
 放射免疫显像	fàng;fw shè;uc miǎn;de yì;bu xiǎn;oy xiàng;ru	10
@@ -11589,7 +11589,7 @@ sort: by_weight
 福墨二氏疗法	fú;pt mò;lt èr;aa shì;pv liáo;bl fǎ;dq	10
 弗莫二氏手术	fú;gl mò;cd èr;aa shì;pv shǒu;pf shù;ad	10
 腹膜后错构瘤	fù;ow mó;od hòu;ik cuò;jo gòu;ag liú;bt	10
-腹膜后间隙炎	fù;ow mó;od hòu;ik jiān;mo xì;eo yán;hh	10
+腹膜后间隙炎	fù;ow mó;od hòu;ik jiàn;mo xì;eo yán;hh	10
 腹膜后腔血肿	fù;ow mó;od hòu;ik qiāng;og xuè;pm zhǒng;ov	10
 腹膜后松解术	fù;ow mó;od hòu;ik sōng;ag jiě;dn shù;ad	10
 腹膜后探查术	fù;ow mó;od hòu;ik tàn;fa chá;ad shù;ad	10
@@ -12309,7 +12309,7 @@ sort: by_weight
 霍姆斯综合征	huò;yv mǔ;nm sī;ct zōng;su hé;rk zhēng;rv	10
 霍纳氏综合征	huò;yv nà;sn shì;pv zōng;su hé;rk zhēng;rv	10
 霍奇类肉芽肿	huò;yv qí;dk lèi;md ròu;nr yá;cy zhǒng;ov	10
-活髓牙漂白术	huó;du suǐ;go yá;gp piǎo;du bái;po shù;ad	10
+活髓牙漂白术	huó;du suǐ;go yá;gp piāo;du bái;po zhú;ad	10
 吉巴氏综合征	jí;tk bā;sl shì;pv zōng;su hé;rk zhēng;rv	10
 肌磁图描记术	jī;oj cí;uy tú;wd miáo;ft jì;yj shù;ad	10
 基底细胞腺癌	jī;ct dǐ;gu xì;st bāo;ob xiàn;ou ái;bu	10
@@ -12387,7 +12387,7 @@ sort: by_weight
 急性肾盂积脓	jí;dx xìng;xu shèn;lo yú;ym jī;hv nóng;oy	10
 急性肾盂肾炎	jí;dx xìng;xu shèn;lo yú;ym shèn;lo yán;hh	10
 急性时相蛋白	jí;dx xìng;xu shí;to xiāng;ao dàn;zi bái;po	10
-急性时相反应	jí;dx xìng;xu shí;to xiāng;ao fǎn;iy yīng;ga	10
+急性时相反应	jí;dx xìng;xu shí;to xiāng;ao fǎn;iy yìng;ga	10
 急性输卵管炎	jí;dx xìng;xu shū;id luǎn;pd guǎn;vl yán;hh	10
 急性输尿管炎	jí;dx xìng;xu shū;id niào;uu guǎn;vl yán;hh	10
 急性外耳道炎	jí;dx xìng;xu wài;xb ěr;ol dào;zz yán;hh	10
@@ -12874,7 +12874,7 @@ sort: by_weight
 聚氨酯预聚体	jù;eu ān;qn zhǐ;yo yù;yy jù;eu tǐ;rb	10
 居布勒综合征	jū;ug bù;uj lè;cl zōng;su hé;rk zhēng;rv	10
 局部淋巴显像	jú;uk bù;le lín;da bā;sl xiǎn;oy xiàng;ru	10
-拒不配合检查	jù;fj bù;ab pèi;yj hé;rk jiǎn;aq chá;ad	10
+拒不配合检查	jù;fj bú;ab pèi;yj hé;rk jiǎn;aq chá;ad	10
 巨大纤维腺瘤	jù;kk dà;ar xiān;sq wéi;sv xiàn;ou liú;bt	10
 巨大牙骨质瘤	jù;kk dà;ar yá;gp gǔ;go zhì;ib liú;bt	10
 距骨良性肿瘤	jù;zj gǔ;go liáng;dg xìng;xu zhǒng;ov liú;bt	10
@@ -13277,7 +13277,7 @@ sort: by_weight
 盲肠前淋巴结	máng;wo cháng;op qián;bd lín;da bā;sl jié;sk	10
 盲法气管插管	máng;wo fǎ;dq qì;pv guǎn;vl chā;fj guǎn;vl	10
 猫传染性肠炎	māo;qt chuán;rv rǎn;da xìng;xu cháng;op yán;hh	10
-毛发神经膜瘤	máo;pv fà;fy shén;pu jīng;sj mó;od liú;bt	10
+毛发神经膜瘤	máo;pv fā;fy shén;pu jīng;sj mó;od liú;bt	10
 毛发移植手术	máo;pv fà;fy yí;hx zhí;aq shǒu;pf shù;ad	10
 毛囊性梅毒疹	máo;pv náng;gy xìng;xu méi;am dú;fm zhěn;bp	10
 毛囊性脓疱疮	máo;pv náng;gy xìng;xu nóng;oy pào;bb chuāng;bv	10
@@ -14355,7 +14355,7 @@ sort: by_weight
 四库提要辨证	sì;we kù;gi tí;fz yào;xn biàn;xl zhèng;yv	10
 思念是一种病	sī;tx niàn;rx shì;oz yì;aa zhǒng;hv bìng;bn	10
 死髓牙拔除术	sǐ;db suǐ;go yá;gp bá;fy chú;em shù;ad	10
-死髓牙漂白术	sǐ;db suǐ;go yá;gp piǎo;du bái;po shù;ad	10
+死髓牙漂白术	sǐ;db suǐ;go yá;gp piāo;du bái;po zhú;ad	10
 斯塔夫尼囊肿	sī;ct tǎ;tk fū;er ní;ub náng;gy zhǒng;ov	10
 死亡的原因是	sǐ;db wáng;wv de;bu yuán;ix yīn;wd shì;oz	10
 四维彩超检查	sì;we wéi;sv cǎi;vp chāo;tk jiǎn;aq chá;ad	10
@@ -14982,7 +14982,7 @@ sort: by_weight
 眼鼻区综合征	yǎn;og bí;zw qū;kx zōng;su hé;rk zhēng;rv	10
 咽病损切除术	yàn;ky bìng;bn sǔn;fb qiē;qd chú;em shù;ad	10
 眼部带状疱疹	yǎn;og bù;le dài;cj zhuàng;lq pào;bb zhěn;bp	10
-咽部分切除术	yān;ky bù;le fēn;bd qiē;qd chú;em shù;ad	10
+咽部分切除术	yàn;ky bù;le fen;bd qiē;qd chú;em shù;ad	10
 延长接管静脉	yán;zv cháng;pn jiē;fn guǎn;vl jìng;fy mài;oy	10
 咽淀粉样变性	yàn;ky diàn;dz fěn;mf yàng;ay biàn;wy xìng;xu	10
 眼动脉动脉瘤	yǎn;og dòng;yl mài;oy dòng;yl mài;oy liú;bt	10
@@ -15283,7 +15283,7 @@ sort: by_weight
 掌残端修整术	zhǎng;xu cán;dj duān;le xiū;rp zhěng;uv shù;ad	10
 掌长肌切取术	zhǎng;xu cháng;pn jī;oj qiè;qd qǔ;ey shù;ad	10
 掌骨良性肿瘤	zhǎng;xu gǔ;go liáng;dg xìng;xu zhǒng;ov liú;bt	10
-掌骨头间静脉	zhǎng;xu gǔ;go tóu;dd jiān;mo jìng;fy mài;oy	10
+掌骨头间静脉	zhǎng;xu gǔ;go tou;dd jiān;mo jìng;fy mài;oy	10
 掌腱膜切除术	zhǎng;xu jiàn;oy mó;od qiē;qd chú;em shù;ad	10
 掌腱膜切开术	zhǎng;xu jiàn;oy mó;od qiē;qd kāi;ac shù;ad	10
 掌筋膜挛缩症	zhǎng;xu jīn;vl mó;od luán;wu suō;sb zhèng;bv	10
@@ -15345,9 +15345,9 @@ sort: by_weight
 跖骨间神经瘤	zhí;zu gǔ;go jiān;mo shén;pu jīng;sj liú;bt	10
 指骨良性肿瘤	zhǐ;fo gǔ;go liáng;dg xìng;xu zhǒng;ov liú;bt	10
 趾骨良性肿瘤	zhǐ;zv gǔ;go liáng;dg xìng;xu zhǒng;ov liú;bt	10
-跖骨头间静脉	zhí;zu gǔ;go tóu;dd jiān;mo jìng;fy mài;oy	10
-跖骨头截断术	zhí;zu gǔ;go tóu;dd jié;gv duàn;vt shù;ad	10
-跖骨头切除术	zhí;zu gǔ;go tóu;dd qiē;qd chú;em shù;ad	10
+跖骨头间静脉	zhí;zu gǔ;go tou;dd jiān;mo jìng;fy mài;oy	10
+跖骨头截断术	zhí;zu gǔ;go tou;dd jié;gv duàn;vt shù;ad	10
+跖骨头切除术	zhí;zu gǔ;go tou;dd qiē;qd chú;em shù;ad	10
 指关节成形术	zhǐ;fo guān;bt jié;ce chéng;gv xíng;kp shù;ad	10
 指关节紧缩术	zhǐ;fo guān;bt jié;ce jǐn;lx suō;sb shù;ad	10
 指关节镜检查	zhǐ;fo guān;bt jié;ce jìng;je jiǎn;aq chá;ad	10
@@ -15385,7 +15385,7 @@ sort: by_weight
 支气管内插管	zhī;uy qì;pv guǎn;vl nèi;kr chā;fj guǎn;vl	10
 支气管内出血	zhī;uy qì;pv guǎn;vl nèi;kr chū;uu xiě;pm	10
 支气管内麻醉	zhī;uy qì;pv guǎn;vl nèi;kr má;ga zuì;yu	10
-支气管内脏瘘	zhī;uy qì;pv guǎn;vl nèi;kr zāng;ot lòu;bn	10
+支气管内脏瘘	zhī;uy qì;pv guǎn;vl nèi;kr zàng;ot lòu;bn	10
 支气管内注药	zhī;uy qì;pv guǎn;vl nèi;kr zhù;dv yào;cu	10
 支气管软骨瘤	zhī;uy qì;pv guǎn;vl ruǎn;iq gǔ;go liú;bt	10
 支气管食管肌	zhī;uy qì;pv guǎn;vl shí;rg guǎn;vl jī;oj	10
@@ -15424,21 +15424,21 @@ sort: by_weight
 重大动物疫病	zhòng;ql dà;ar dòng;yl wù;nw yì;bu bìng;bn	10
 种痘性蔷薇疹	zhòng;hv dòu;bb xìng;xu qiáng;ck wēi;cj zhěn;bp	10
 种痘样水疱病	zhòng;hv dòu;bb yàng;ay shuǐ;ln pào;bb bìng;bn	10
-中毒性卟啉症	zhòng;kl dú;fm xìng;xu bǔ;kb lín;ka zhèng;bv	10
-中毒性胆管炎	zhòng;kl dú;fm xìng;xu dǎn;od guǎn;vl yán;hh	10
-中毒性肺水肿	zhòng;kl dú;fm xìng;xu fèi;oj shuǐ;ln zhǒng;ov	10
-中毒性滑膜炎	zhòng;kl dú;fm xìng;xu huá;do mó;od yán;hh	10
-中毒性黄斑病	zhòng;kl dú;fm xìng;xu huáng;cb bān;ww bìng;bn	10
-中毒性脊髓病	zhòng;kl dú;fm xìng;xu jǐ;ro suǐ;go bìng;bn	10
-中毒性结肠炎	zhòng;kl dú;fm xìng;xu jié;sk cháng;op yán;hh	10
-中毒性精神病	zhòng;kl dú;fm xìng;xu jīng;mo shén;pu bìng;bn	10
-中毒性脑膜炎	zhòng;kl dú;fm xìng;xu nǎo;ox mó;od yán;hh	10
-中毒性脓皮病	zhòng;kl dú;fm xìng;xu nóng;oy pí;py bìng;bn	10
-中毒性皮肤疹	zhòng;kl dú;fm xìng;xu pí;py fū;of zhěn;bp	10
-中毒性神经病	zhòng;kl dú;fm xìng;xu shén;pu jīng;sj bìng;bn	10
-中毒性神经炎	zhòng;kl dú;fm xìng;xu shén;pu jīng;sj yán;hh	10
-中毒性胃肠炎	zhòng;kl dú;fm xìng;xu wèi;to cháng;op yán;hh	10
-中毒性心肌炎	zhòng;kl dú;fm xìng;xu xīn;dd jī;oj yán;hh	10
+中毒性卟啉症	zhōng;kl dú;fm xìng;xu bǔ;kb lín;ka zhèng;bv	10
+中毒性胆管炎	zhōng;kl dú;fm xìng;xu dǎn;od guǎn;vl yán;hh	10
+中毒性肺水肿	zhōng;kl dú;fm xìng;xu fèi;oj shuǐ;ln zhǒng;ov	10
+中毒性滑膜炎	zhōng;kl dú;fm xìng;xu huá;do mó;od yán;hh	10
+中毒性黄斑病	zhōng;kl dú;fm xìng;xu huáng;cb bān;ww bìng;bn	10
+中毒性脊髓病	zhōng;kl dú;fm xìng;xu jǐ;ro suǐ;go bìng;bn	10
+中毒性结肠炎	zhōng;kl dú;fm xìng;xu jié;sk cháng;op yán;hh	10
+中毒性精神病	zhōng;kl dú;fm xìng;xu jīng;mo shén;pu bìng;bn	10
+中毒性脑膜炎	zhōng;kl dú;fm xìng;xu nǎo;ox mó;od yán;hh	10
+中毒性脓皮病	zhōng;kl dú;fm xìng;xu nóng;oy pí;py bìng;bn	10
+中毒性皮肤疹	zhōng;kl dú;fm xìng;xu pí;py fū;of zhěn;bp	10
+中毒性神经病	zhōng;kl dú;fm xìng;xu shén;pu jīng;sj bìng;bn	10
+中毒性神经炎	zhōng;kl dú;fm xìng;xu shén;pu jīng;sj yán;hh	10
+中毒性胃肠炎	zhōng;kl dú;fm xìng;xu wèi;to cháng;op yán;hh	10
+中毒性心肌炎	zhōng;kl dú;fm xìng;xu xīn;dd jī;oj yán;hh	10
 中耳癌切除术	zhōng;kl ěr;ol ái;bu qiē;qd chú;em shù;ad	10
 中二的神经病	zhōng;kl èr;aa de;bu shén;pu jīng;sj bìng;bn	10
 中耳恶性肿瘤	zhōng;kl ěr;ol è;yx xìng;xu zhǒng;ov liú;bt	10
@@ -16869,7 +16869,7 @@ sort: by_weight
 感染切口扩创术	gǎn;gx rǎn;da qiē;qd kǒu;la kuò;fg chuàng;rd shù;ad	10
 感染性唇部皮炎	gǎn;gx rǎn;da xìng;xu chún;ik bù;le pí;py yán;hh	10
 感染性心内膜炎	gǎn;gx rǎn;da xìng;xu xīn;dd nèi;kr mó;od yán;hh	10
-感染中毒性脑病	gǎn;gx rǎn;da zhòng;kl dú;fm xìng;xu nǎo;ox bìng;bn	10
+感染中毒性脑病	gǎn;gx rǎn;da zhōng;kl dú;fm xìng;xu nǎo;ox bìng;bn	10
 肝输注泵安置术	gān;og shū;id zhù;dv bèng;uu ān;bn zhì;sq shù;ad	10
 肝素辅因子测定	gān;og sù;fx fǔ;if yīn;wd zǐ;la cè;dd dìng;bz	10
 肝糖原贮积症病	gān;og táng;mk yuán;ix zhù;bv jī;hv zhèng;bv bìng;bn	10
@@ -17613,8 +17613,8 @@ sort: by_weight
 急性硬膜外血肿	jí;dx xìng;xu yìng;ug mó;od wài;xb xuè;pm zhǒng;ov	10
 急性硬膜下血肿	jí;dx xìng;xu yìng;ug mó;od xià;ab xuè;pm zhǒng;ov	10
 急性增殖腺体炎	jí;dx xìng;xu zēng;to zhí;dq xiàn;ou tǐ;rb yán;hh	10
-急性中毒性脑病	jí;dx xìng;xu zhòng;kl dú;fm xìng;xu nǎo;ox bìng;bn	10
-急性中毒性脑炎	jí;dx xìng;xu zhòng;kl dú;fm xìng;xu nǎo;ox yán;hh	10
+急性中毒性脑病	jí;dx xìng;xu zhōng;kl dú;fm xìng;xu nǎo;ox bìng;bn	10
+急性中毒性脑炎	jí;dx xìng;xu zhōng;kl dú;fm xìng;xu nǎo;ox yán;hh	10
 急性重症心肌炎	jí;dx xìng;xu zhòng;ql zhèng;bv xīn;dd jī;oj yán;hh	10
 急性重症胰腺炎	jí;dx xìng;xu zhòng;ql zhèng;bv yí;oy xiàn;ou yán;hh	10
 急性子宫内膜炎	jí;dx xìng;xu zi;la gōng;bk nèi;kr mó;od yán;hh	10
@@ -17863,6 +17863,7 @@ sort: by_weight
 胫骨上端截骨术	jìng;oj gǔ;go shàng;ba duān;le jié;gv gǔ;go shù;ad	10
 胫骨上段截肢术	jìng;oj gǔ;go shàng;ba duàn;pu jié;gv zhī;ov shù;ad	10
 胫骨上端切骨术	jìng;oj gǔ;go shàng;ba duān;le qiè;qd gǔ;go shù;ad	10
+经行情志异常病	jīng;sj háng;rd qíng;xo zhì;tx yì;sc cháng;xj bìng;bn	10
 胫后肌代跟腱术	jìng;oj hòu;ik jī;oj dài;rg gēn;zg jiàn;oy shù;ad	10
 胫后肌腱吻合术	jìng;oj hòu;ik jī;oj jiàn;oy wěn;kw hé;rk shù;ad	10
 胫后神经松解术	jìng;oj hòu;ik shén;pu jīng;sj sōng;ag jiě;dn shù;ad	10
@@ -17945,7 +17946,6 @@ sort: by_weight
 颈外动脉结扎术	jǐng;jy wài;xb dòng;yl mài;oy jié;sk zā;fv shù;ad	10
 颈外静脉静脉瘤	jǐng;jy wài;xb jìng;fy mài;oy jìng;fy mài;oy liú;bt	10
 颈项开放性伤口	jǐng;jy xiàng;gy kāi;ac fàng;fw xìng;xu shāng;rl kǒu;la	10
-经行情志异常病	jīng;sj xíng;rd qíng;xo zhì;tx yì;sc cháng;xj bìng;bn	10
 经行乳房胀痛病	jīng;sj xíng;rd rǔ;vv fáng;hf zhàng;oi tòng;by bìng;bn	10
 经胸膈疝修补术	jīng;sj xiōng;ox gé;og shàn;bu xiū;rp bǔ;pb shù;ad	10
 经胸剖腹探查术	jīng;sj xiōng;ox pōu;ld fù;ow tàn;fa chá;ad shù;ad	10
@@ -17971,7 +17971,7 @@ sort: by_weight
 颈总动脉造影术	jǐng;jy zǒng;bx dòng;yl mài;oy zào;zk yǐng;op shù;ad	10
 经足中部截断术	jīng;sj zú;kz zhōng;kl bù;le jié;gv duàn;vt shù;ad	10
 酒精戒断综合征	jiǔ;dy jīng;mo jiè;gc duàn;vt zōng;su hé;rk zhēng;rv	10
-酒精中毒性脑病	jiǔ;dy jīng;mo zhòng;kl dú;fm xìng;xu nǎo;ox bìng;bn	10
+酒精中毒性脑病	jiǔ;dy jīng;mo zhōng;kl dú;fm xìng;xu nǎo;ox bìng;bn	10
 酒渣鼻样结核疹	jiǔ;dy zhā;dd bí;zw yàng;ay jié;sk hé;ar zhěn;bp	10
 居阿二氏综合征	jū;ug ā;ek èr;aa shì;pv zōng;su hé;rk zhēng;rv	10
 局部回路神经元	jú;uk bù;le huí;wk lù;zk shén;pu jīng;sj yuán;aw	10
@@ -18638,7 +18638,7 @@ sort: by_weight
 拇指植骨延长术	mǔ;fm zhǐ;fo zhí;aq gǔ;go yán;zv cháng;pn shù;ad	10
 纳尔逊氏综合征	nà;sn ěr;dx xùn;zx shì;pv zōng;su hé;rk zhēng;rv	10
 奈泽洛夫综合征	nài;du zé;df luò;dk fū;er zōng;su hé;rk zhēng;rv	10
-难梳头发综合征	nán;yv shū;ai tóu;dd fā;fy zōng;su hé;rk zhēng;rv	10
+难梳头发综合征	nán;yv shū;ai tóu;dd fa;fy zōng;su hé;rk zhēng;rv	10
 男性的精子质量	nán;tl xìng;xu de;bu jīng;mo zǐ;la zhì;ib liàng;ol	10
 男性骨质疏松症	nán;tl xìng;xu gǔ;go zhì;ib shū;vi sōng;ag zhèng;bv	10
 男性假两性畸形	nán;tl xìng;xu jiǎ;ry liǎng;ar xìng;xu jī;tk xíng;kp	10
@@ -18668,7 +18668,7 @@ sort: by_weight
 脑膜膨出还纳术	nǎo;ox mó;od péng;op chū;uu hái;zb nà;sn shù;ad	10
 脑膜膨出修补术	nǎo;ox mó;od péng;op chū;uu xiū;rp bǔ;pb shù;ad	10
 脑膜血管结扎术	nǎo;ox mó;od xuè;pm guǎn;vl jié;sk zā;fv shù;ad	10
-脑膜炎球菌血症	nǎo;ox mó;od yán;hh qiú;wq jūn;ch xuè;pm zhèng;bv	10
+脑膜炎球菌血症	nǎo;ox mó;od yán;hh qiú;wq jūn;ch xiě;pm zhèng;bv	10
 脑膜肿瘤切除术	nǎo;ox mó;od zhǒng;ov liú;bt qiē;qd chú;em shù;ad	10
 脑脑膜瘤切除术	nǎo;ox nǎo;ox mó;od liú;bt qiē;qd chú;em shù;ad	10
 脑内血肿清除术	nǎo;ox nèi;kr xuè;pm zhǒng;ov qīng;do chú;em shù;ad	10
@@ -19315,7 +19315,7 @@ sort: by_weight
 妊娠丘疹性皮炎	rèn;nw shēn;ni qiū;ia zhěn;bp xìng;xu pí;py yán;hh	10
 妊娠试验假阳性	rèn;nw shēn;ni shì;yg yàn;mq jiǎ;ry yáng;eo xìng;xu	10
 妊娠糖尿病患者	rèn;nw shēn;ni táng;mk niào;uu bìng;bn huàn;ix zhě;lo	10
-妊娠中毒性红斑	rèn;nw shēn;ni zhòng;kl dú;fm xìng;xu hóng;sg bān;ww	10
+妊娠中毒性红斑	rèn;nw shēn;ni zhōng;kl dú;fm xìng;xu hóng;sg bān;ww	10
 人兽共患传染病	rén;pn shòu;bk gòng;cb huàn;ix chuán;rv rǎn;da bìng;bn	10
 人为甲状腺毒症	rén;pn wéi;ld jiǎ;ol zhuàng;lq xiàn;ou dú;fm zhèng;bv	10
 任意皮瓣形成术	rèn;rw yì;lx pí;py bàn;xg xíng;kp chéng;gv shù;ad	10
@@ -20338,7 +20338,7 @@ sort: by_weight
 心内血回收管路	xīn;dd nèi;kr xuè;pm huí;wk shōu;jw guǎn;vl lù;zk	10
 心内血回收滤器	xīn;dd nèi;kr xuè;pm huí;wk shōu;jw lǜ;dx qì;xx	10
 心内异物取出术	xīn;dd nèi;kr yì;sc wù;nw qǔ;ey chū;uu shù;ad	10
-心脾气血两虚证	xīn;dd pí;ou qi;pv xuè;pm liǎng;ar xū;hy zhèng;yv	10
+心脾气血两虚证	xīn;dd pí;ou qì;pv xuè;pm liǎng;ar xū;hy zhèng;yv	10
 心腔外伤修补术	xīn;dd qiāng;og wài;xb shāng;rl xiū;rp bǔ;pb shù;ad	10
 新生儿单纯疱疹	xīn;lt shēng;pf ér;pv dān;bu chún;st pào;bb zhěn;bp	10
 心室病损切除术	xīn;dd shì;bt bìng;bn sǔn;fb qiē;qd chú;em shù;ad	10
@@ -20476,7 +20476,7 @@ sort: by_weight
 旋律辨识障碍症	xuán;fz lǜ;ry biàn;xl shí;yv zhàng;eu ài;uc zhèng;bv	10
 悬雍垂恶性肿瘤	xuán;qx yōng;wv chuí;qt è;yx xìng;xu zhǒng;ov liú;bt	10
 悬雍垂良性肿瘤	xuán;qx yōng;wv chuí;qt liáng;dg xìng;xu zhǒng;ov liú;bt	10
-眩晕头痛风痰证	xuàn;ox yùn;oi tóu;dd tòng;by fēng;jx tán;bh zhèng;yv	10
+眩晕头痛风痰证	xuàn;ox yūn;oi tóu;dd tòng;by fēng;jx tán;bh zhèng;yv	10
 选择性观看检查	xuǎn;ze zé;ff xìng;xu guān;yj kàn;uo jiǎn;aq chá;ad	10
 血管病害切除术	xuè;pm guǎn;vl bìng;bn hài;bk qiē;qd chú;em shù;ad	10
 血管病损切除术	xuè;pm guǎn;vl bìng;bn sǔn;fb qiē;qd chú;em shù;ad	10
@@ -21242,8 +21242,8 @@ sort: by_weight
 中东呼吸综合征	zhōng;kl dōng;ax hū;kh xī;kj zōng;su hé;rk zhēng;rv	10
 重度低蛋白血症	zhòng;ql dù;gy dī;ru dàn;zi bái;po xuè;pm zhèng;bv	10
 中度妊娠中毒症	zhōng;kl dù;gy rèn;nw shēn;ni zhòng;kl dú;fm zhèng;bv	10
-中毒性多神经病	zhòng;kl dú;fm xìng;xu duō;xx shén;pu jīng;sj bìng;bn	10
-中毒性心内膜炎	zhòng;kl dú;fm xìng;xu xīn;dd nèi;kr mó;od yán;hh	10
+中毒性多神经病	zhōng;kl dú;fm xìng;xu duō;xx shén;pu jīng;sj bìng;bn	10
+中毒性心内膜炎	zhōng;kl dú;fm xìng;xu xīn;dd nèi;kr mó;od yán;hh	10
 中耳病损切除术	zhōng;kl ěr;ol bìng;bn sǔn;fb qiē;qd chú;em shù;ad	10
 中耳病灶清除术	zhōng;kl ěr;ol bìng;bn zào;ht qīng;do chú;em shù;ad	10
 中耳继发性肿瘤	zhōng;kl ěr;ol jì;sm fā;fy xìng;xu zhǒng;ov liú;bt	10

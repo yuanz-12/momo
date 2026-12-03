@@ -699,6 +699,7 @@ sort: by_weight
 焦岱镇	ziāo;rh dài;ru zhèn;jb	10
 焦店镇	ziāo;rh diàn;gv zhèn;jb	10
 焦虎镇	ziāo;rh hǔ;hj zhèn;jb	10
+焦家湾	ziāo;rh jiā;bu wān;dg	333
 椒江区	ziāo;ay jiāng;dg qū;kx	190
 椒江市	ziāo;ay jiāng;dg shì;wj	310
 蕉坑乡	ziāo;ch kēng;tj xiāng;vp	10
@@ -1260,6 +1261,7 @@ sort: by_weight
 戚家墩	ciī;gx jiā;bu dūn;tw	261
 戚家山	ciī;gx jiā;bu shān;kl	338
 齐家屯	cií;wl jiā;bu tún;av	333
+七家湾	ciī;av jiā;bu wān;dg	236
 七甲乡	ciī;av jiǎ;ol xiāng;vp	10
 七家镇	ciī;av jiā;bu zhèn;jb	10
 七甲镇	ciī;av jiǎ;ol zhèn;jb	10
@@ -1363,6 +1365,7 @@ sort: by_weight
 钱家塘	cián;jj jiā;bu táng;tk	52
 钱家乡	cián;jj jiā;bu xiāng;vp	233
 钱家巷	cián;jj jiā;bu xiàng;gs	69
+千家寨	ciān;pu jiā;bu zhài;ba	315
 千甲站	ciān;pu jiǎ;ol zhàn;lv	76
 千家镇	ciān;pu jiā;bu zhèn;jb	10
 潜江市	cián;do jiāng;dg shì;wj	14
@@ -2880,7 +2883,7 @@ sort: by_weight
 新湖镇	sīn;lt hú;do zhèn;jb	10
 新户镇	sīn;lt hù;du zhèn;jb	10
 新华村	sīn;lt huá;ru cūn;ac	296
-新华都	sīn;lt huá;ru dōu;le	130
+新华都	sīn;lt huá;ru dū;le	130
 新华区	sīn;lt huá;ru qū;kx	610
 新化区	sīn;lt huà;rb qū;kx	580
 新化县	sīn;lt huà;rb xiàn;qs	204
@@ -4185,7 +4188,7 @@ sort: by_weight
 大泉街道	dà;ar cüán;bu jiē;rt dào;zz	10
 大泉湾村	dà;ar cüán;bu wān;dg cūn;ac	10
 大泉湾乡	dà;ar cüán;bu wān;dg xiāng;vp	10
-大泉子村	dà;ar cüán;bu zǐ;la cūn;ac	10
+大泉子村	dà;ar cüán;bu zi;la cūn;ac	10
 大山前村	dà;ar shān;kl cián;bd cūn;ac	10
 大市聚镇	dà;ar shì;wj zǜ;eu zhèn;jb	10
 大水井村	dà;ar shuǐ;ln zǐng;ac cūn;ac	10
@@ -7719,7 +7722,7 @@ sort: by_weight
 青山园村	cīng;fo shān;kl yuán;wy cūn;ac	10
 青山庄村	cīng;fo shān;kl zhuāng;gt cūn;ac	10
 青蛇沟村	cīng;fo shé;ib gōu;dg cūn;ac	10
-青石垛村	cīng;fo shí;ak duǒ;ta cūn;ac	10
+青石垛村	cīng;fo shí;ak duò;ta cūn;ac	10
 青石沟村	cīng;fo shí;ak gōu;dg cūn;ac	10
 青狮沟村	cīng;fo shī;qj gōu;dg cūn;ac	10
 青石关村	cīng;fo shí;ak guān;bt cūn;ac	10
@@ -8302,7 +8305,7 @@ sort: by_weight
 石泉新村	shí;ak cüán;bu sīn;lt cūn;ac	10
 石泉一村	shí;ak cüán;bu yī;aa cūn;ac	10
 石泉庄村	shí;ak cüán;bu zhuāng;gt cūn;ac	10
-石泉子村	shí;ak cüán;bu zǐ;la cūn;ac	10
+石泉子村	shí;ak cüán;bu zi;la cūn;ac	10
 石雀胡同	shí;ak cüè;xv hú;go tòng;kk	320
 狮山新村	shī;qj shān;kl sīn;lt cūn;ac	10
 石塘徐村	shí;ak táng;tk sǘ;rm cūn;ac	10
@@ -10095,7 +10098,7 @@ sort: by_weight
 西抬头村	siī;ak tái;fk tóu;dd cūn;ac	10
 西台下村	siī;ak tái;sk xià;ab cūn;ac	10
 西太阳村	siī;ak tài;dd yáng;eo cūn;ac	10
-西台子村	siī;ak tái;sk zǐ;la cūn;ac	10
+西台子村	siī;ak tái;sk zi;la cūn;ac	10
 西滩里村	siī;ak tān;dv lǐ;tt cūn;ac	10
 西坛山村	siī;ak tán;ty shān;kl cūn;ac	10
 西坛社区	siī;ak tán;ty shè;pt qū;kx	45
@@ -11873,6 +11876,7 @@ sort: by_weight
 新霞社区	sīn;lt xiá;yy shè;pt qū;kx	4
 新鲜胡同	sīn;lt siān;yy hú;go tòng;kk	315
 新贤街村	sīn;lt xián;lb jiē;rt cūn;ac	10
+新乡长垣	sīn;lt xiāng;vp cháng;pn yuán;td	10
 新乡车站	sīn;lt xiāng;vp chē;au zhàn;lv	76
 新乡东站	sīn;lt xiāng;vp dōng;ax zhàn;lv	243
 新香坊村	sīn;lt xiāng;ho fāng;tf cūn;ac	10
@@ -11890,7 +11894,6 @@ sort: by_weight
 新乡新乡	sīn;lt xiāng;vp sīn;lt xiāng;vp	10
 新乡延津	sīn;lt xiāng;vp yán;zv zīn;dy	10
 新乡原阳	sīn;lt xiāng;vp yuán;ix yáng;eo	10
-新乡长垣	sīn;lt xiāng;vp zhǎng;pn yuán;td	10
 新小寨村	sīn;lt siǎo;lb zhài;ba cūn;ac	10
 辛辛板村	sīn;lu sīn;lu bǎn;ay cūn;ac	10
 新新公园	sīn;lt sīn;lt gōng;bs yuán;wy	117
@@ -14583,7 +14586,6 @@ sort: by_weight
 全球市值最高	cüán;rw qiú;wq shì;wj zhí;rq zuì;oy gāo;wk	378
 泉山森林公园	cüán;bu shān;kl sēn;aa lín;aa gōng;bs yuán;wy	10
 泉州市安溪县	cüán;bu zhōu;dl shì;wj ān;bn xī;dd xiàn;qs	10
-泉州市石狮市	cüán;bu zhōu;dl shì;wj dàn;ak shī;qj shì;wj	10
 泉州市德化县	cüán;bu zhōu;dl shì;wj dé;rx huà;rb xiàn;qs	10
 泉州市丰泽区	cüán;bu zhōu;dl shì;wj fēng;sl zé;df qū;kx	10
 泉州市惠安县	cüán;bu zhōu;dl shì;wj huì;ix ān;bn xiàn;qs	10
@@ -14593,6 +14595,7 @@ sort: by_weight
 泉州市洛江区	cüán;bu zhōu;dl shì;wj luò;dk jiāng;dg qū;kx	10
 泉州市南安市	cüán;bu zhōu;dl shì;wj nán;ug ān;bn shì;wj	10
 泉州市泉港区	cüán;bu zhōu;dl shì;wj cüán;bu gǎng;ds qū;kx	10
+泉州市石狮市	cüán;bu zhōu;dl shì;wj shí;ak shī;qj shì;wj	10
 全州市完山区	cüán;rw zhōu;dl shì;wj wán;by shān;kl qū;kx	10
 泉州市永春县	cüán;bu zhōu;dl shì;wj yǒng;du chūn;io xiàn;qs	10
 日喀则谢通门	rì;wa kā;kk zé;bd siè;yc tōng;zy mén;dv	10
@@ -14887,7 +14890,6 @@ sort: by_weight
 新北市八里区	sīn;lt běi;lb shì;wj bā;pn lǐ;tt qū;kx	10
 新北市板桥区	sīn;lt běi;lb shì;wj bǎn;ay qiáo;al qū;kx	10
 新北市石碇区	sīn;lt běi;lb shì;wj dàn;ak dìng;uz qū;kx	10
-新北市石门区	sīn;lt běi;lb shì;wj dàn;ak mén;dv qū;kx	10
 新北市淡水区	sīn;lt běi;lb shì;wj dàn;dh shuǐ;ln qū;kx	10
 新北市贡寮区	sīn;lt běi;lb shì;wj gòng;gb liáo;bx qū;kx	10
 新北市金山区	sīn;lt běi;lb shì;wj jīn;rb shān;kl qū;kx	10
@@ -14900,6 +14902,7 @@ sort: by_weight
 新北市三峡区	sīn;lt běi;lb shì;wj sān;ae xiá;uj qū;kx	10
 新北市三芝区	sīn;lt běi;lb shì;wj sān;ae zhī;cv qū;kx	10
 新北市深坑区	sīn;lt běi;lb shì;wj shēn;da kēng;tj qū;kx	10
+新北市石门区	sīn;lt běi;lb shì;wj shí;ak mén;dv qū;kx	10
 新北市树林区	sīn;lt běi;lb shì;wj shù;ac lín;aa qū;kx	10
 新北市双溪区	sīn;lt běi;lb shì;wj shuāng;yy xī;dd qū;kx	10
 新北市泰山区	sīn;lt běi;lb shì;wj tài;iu shān;kl qū;kx	10
@@ -15492,7 +15495,7 @@ sort: by_weight
 锡林郭勒北路街道	siī;jw lín;aa guō;we lè;cl běi;lb lù;zk jiē;rt dào;zz	10
 锡林郭勒盟阿巴嘎	siī;jw lín;aa guō;we lè;cl méng;om ā;ek bā;sl gā;kg	10
 锡林郭勒盟多伦县	siī;jw lín;aa guō;we lè;cl méng;om duō;xx lún;rl xiàn;qs	10
-锡林郭勒盟太仆寺	siī;jw lín;aa guō;we lè;cl méng;om tài;dd pū;rb sì;tc	10
+锡林郭勒盟太仆寺	siī;jw lín;aa guō;we lè;cl méng;om tài;dd pú;rb sì;tc	10
 锡林郭勒盟镶黄旗	siī;jw lín;aa guō;we lè;cl méng;om siāng;jf huáng;cb qí;fb	10
 锡林郭勒盟正蓝旗	siī;jw lín;aa guō;we lè;cl méng;om zhèng;av lán;cm qí;fb	10
 西太湖生态休闲区	siī;ak tài;dd hú;do shēng;pf tài;tx xiū;ra xián;ma qū;kx	10

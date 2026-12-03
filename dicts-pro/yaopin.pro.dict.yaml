@@ -3817,7 +3817,6 @@ sort: by_weight
 降钙素原	jiàng;ef gài;jg sù;fx yuán;ix	25
 降酶胶囊	jiàng;ef méi;ym jiāo;of náng;gy	45
 降酶颗粒	jiàng;ef méi;ym kē;gy lì;ml	45
-降粘胶囊	jiàng;ef nián;mv jiāo;of náng;gy	45
 降舒灵片	jiàng;ef shū;ry líng;eh piàn;pv	45
 降糖甲片	jiàng;ef táng;mk jiǎ;ol piàn;pv	76
 降糖胶囊	jiàng;ef táng;mk jiāo;of náng;gy	292
@@ -3827,6 +3826,7 @@ sort: by_weight
 降压颗粒	jiàng;ef yā;id kē;gy lì;ml	4
 降压乐片	jiàng;ef yā;id lè;px piàn;pv	45
 降压平片	jiàng;ef yā;id píng;au piàn;pv	189
+降粘胶囊	jiàng;ef zhān;mv jiāo;of náng;gy	45
 降脂胶囊	jiàng;ef zhī;oo jiāo;of náng;gy	76
 降脂胶丸	jiàng;ef zhī;oo jiāo;of wán;jd	45
 降脂灵片	jiàng;ef zhī;oo líng;eh piàn;pv	4
@@ -4335,8 +4335,8 @@ sort: by_weight
 龙虎人丹	lóng;yp hǔ;hj rén;pn dān;kd	302
 龙鹿胶囊	lóng;yp lù;gb jiāo;of náng;gy	4
 癃清胶囊	lóng;bu qīng;do jiāo;of náng;gy	45
-龙血竭片	lóng;yp xiě;pm jié;lr piàn;pv	4
-龙血竭散	lóng;yp xiě;pm jié;lr sàn;cw	45
+龙血竭片	lóng;yp xuè;pm jié;lr piàn;pv	4
+龙血竭散	lóng;yp xuè;pm jié;lr sàn;cw	45
 龙枣胶囊	lóng;yp zǎo;ud jiāo;of náng;gy	45
 龙蛭胶囊	lóng;yp zhì;it jiāo;of náng;gy	45
 龙珠软膏	lóng;yp zhū;ww ruǎn;iq gāo;wo	9
@@ -6555,6 +6555,7 @@ sort: by_weight
 壮血药酒	zhuàng;lt xuè;pm yào;cu jiǔ;dy	45
 追风胶囊	zhuī;zl fēng;jx jiāo;of náng;gy	4
 追风药酒	zhuī;zl fēng;jx yào;cu jiǔ;dy	4
+紫参汤方	zǐ;vx cān;sp tāng;dp fāng;wv	45
 紫癜颗粒	zǐ;vx diàn;bu kē;gy lì;ml	45
 紫河车粉	zǐ;vx hé;dk chē;au fěn;mf	207
 紫河车散	zǐ;vx hé;dk chē;au sàn;cw	45
@@ -6562,7 +6563,6 @@ sort: by_weight
 自力霉素	zì;po lì;vp méi;ym sù;fx	50
 紫苓胶囊	zǐ;vx líng;cs jiāo;of náng;gy	117
 紫龙金片	zǐ;vx lóng;yp jīn;rb piàn;pv	76
-紫参汤方	zǐ;vx shēn;sp tāng;dp fāng;wv	45
 紫苏霉素	zǐ;vx sū;cb méi;ym sù;fx	50
 自体菌苗	zì;po tǐ;rb jūn;ch miáo;ct	45
 自体疫苗	zì;po tǐ;rb yì;bu miáo;ct	162
@@ -6890,7 +6890,7 @@ sort: by_weight
 保幼化风丹	bǎo;ra yòu;yl huà;rb fēng;jx dān;kd	10
 宝珍橡胶膏	bǎo;by zhēn;wp xiàng;au jiāo;of gāo;wo	10
 倍醋美沙朵	bèi;rk cù;yo měi;yd shā;du duǒ;ja	10
-倍恩分散片	bèi;rk ēn;yx fēn;bd sǎn;cw piàn;pv	10
+倍恩分散片	bèi;rk ēn;yx fēn;bd sàn;cw piàn;pv	10
 贝伐珠单抗	bèi;kr fá;rg zhū;ww dān;bu kàng;fj	10
 贝卡普勒明	bèi;kr kǎ;ub pǔ;bo lè;cl míng;oo	10
 倍美力软膏	bèi;rk měi;yd lì;vp ruǎn;iq gāo;wo	10
@@ -7068,8 +7068,6 @@ sort: by_weight
 参精固本丸	cān;sp jīng;mo gù;wg běn;aa wán;jd	10
 参精止渴丸	cān;sp jīng;mo zhǐ;bl kě;dr wán;jd	10
 参蓝口服液	cān;sp lán;cm kǒu;la fú;oy yè;dw	10
-参苓健儿膏	cān;sp líng;cs jiàn;ry ér;pv gāo;wo	10
-参苓健体粉	cān;sp líng;cs jiàn;ry tǐ;rb fěn;mf	10
 参灵蓝胶囊	cān;sp líng;eh lán;cm jiāo;of náng;gy	10
 参龙养血膏	cān;sp lóng;yp yǎng;yl xuè;pm gāo;wo	10
 蚕鹿口服液	cán;ti lù;gb kǒu;la fú;oy yè;dw	10
@@ -7082,7 +7080,6 @@ sort: by_weight
 参杞降糖丸	cān;sp qǐ;aj jiàng;ef táng;mk wán;jd	10
 参杞全鹿丸	cān;sp qǐ;aj quán;rw lù;gb wán;jd	10
 参七散结丸	cān;sp qī;av sàn;cw jié;sk wán;jd	10
-参芪益肺丸	cān;sp qí;cu yì;bm fèi;oj wán;jd	10
 参芩白术散	cān;sp qín;cv bái;po zhú;ad sǎn;cw	10
 参蓉健腰酒	cān;sp róng;cg jiàn;ry yāo;on jiǔ;dy	10
 参三七伤药	cān;sp sān;ae qī;av shāng;rl yào;cu	10
@@ -7208,7 +7205,7 @@ sort: by_weight
 沉香降气丸	chén;dj xiāng;ho jiàng;ef qì;pv wán;jd	10
 沉香利气丸	chén;dj xiāng;ho lì;hd qì;pv wán;jd	10
 沉香理气丸	chén;dj xiāng;ho lǐ;wl qì;pv wán;jd	10
-陈香露白露	chén;ed xiāng;ho lòu;yk bái;po lù;yk	10
+陈香露白露	chén;ed xiāng;ho lù;yk bái;po lù;yk	10
 沉香十七味	chén;dj xiāng;ho shí;al qī;av wèi;kw	10
 沉香舒气丸	chén;dj xiāng;ho shū;ry qì;pv wán;jd	10
 沉香舒郁片	chén;dj xiāng;ho shū;ry yù;ue piàn;pv	10
@@ -8340,7 +8337,7 @@ sort: by_weight
 花芪芎颗粒	huā;cb qí;cu xiōng;cg kē;gy lì;ml	10
 华容口服液	huá;ru róng;bg kǒu;la fú;oy yè;dw	10
 华沙利胆丸	huá;ru shā;du lì;hd dǎn;od wán;jd	10
-华山参滴丸	huá;ru shān;kl shēn;sp dī;dg wán;jd	10
+华山参滴丸	huà;ru shān;kl cān;sp dī;dg wán;jd	10
 花生沙参汤	huā;cb shēng;pf shā;du shēn;sp tāng;dp	10
 花生枣蜜汤	huā;cb shēng;pf zǎo;ud mì;bi tāng;dp	10
 滑石白鱼散	huá;do shí;ak bái;po yú;da sàn;cw	10
@@ -9597,7 +9594,7 @@ sort: by_weight
 牡荆油滴丸	mǔ;nt jīng;cd yóu;dy dī;dg wán;jd	10
 牡荆油胶丸	mǔ;nt jīng;cd yóu;dy jiāo;of wán;jd	10
 牡蛎泽泻散	mǔ;nt lì;iw zé;df xiè;dy sàn;cw	10
-木香槟榔丸	mù;ur xiāng;ho bīn;ab láng;ae wán;jd	10
+木香槟榔丸	mù;ur xiāng;ho bīng;ab láng;ae wán;jd	10
 木香理气片	mù;ur xiāng;ho lǐ;wl qì;pv piàn;pv	10
 木香理气丸	mù;ur xiāng;ho lǐ;wl qì;pv wán;jd	10
 木香顺气丸	mù;ur xiāng;ho shùn;iy qì;pv wán;jd	10
@@ -10463,8 +10460,10 @@ sort: by_weight
 参苓白术散	shēn;sp líng;cs bái;po zhú;ad sàn;cw	10
 参苓白术丸	shēn;sp líng;cs bái;po zhú;ad wán;jd	10
 参苓归元膏	shēn;sp líng;cs guī;le yuán;aw gāo;wo	10
+参苓健儿膏	shēn;sp líng;cs jiàn;ry ér;pv gāo;wo	10
 参苓健脾丸	shēn;sp líng;cs jiàn;ry pí;ou wán;jd	10
 参苓健脾胃	shēn;sp líng;cs jiàn;ry pí;ou wèi;to	10
+参苓健体粉	shēn;sp líng;cs jiàn;ry tǐ;rb fěn;mf	10
 参苓口服液	shēn;sp líng;cs kǒu;la fú;oy yè;dw	10
 参苓益肾酒	shēn;sp líng;cs yì;bm shèn;lo jiǔ;dy	10
 肾宁散胶囊	shèn;lo níng;bd sàn;cw jiāo;of náng;gy	10
@@ -10481,6 +10480,7 @@ sort: by_weight
 参芪十一味	shēn;sp qí;cu shí;al yī;aa wèi;kw	10
 参芪温阳栓	shēn;sp qí;cu wēn;dm yáng;eo shuān;aw	10
 参芪五味子	shēn;sp qí;cu wǔ;aw wèi;kw zǐ;la	10
+参芪益肺丸	shēn;sp qí;cu yì;bm fèi;oj wán;jd	10
 参芪益气酒	shēn;sp qí;cu yì;bm qì;pv jiǔ;dy	10
 参芪育发酊	shēn;sp qí;cu yù;wo fā;fy dīng;yd	10
 参芪鱼肝油	shēn;sp qí;cu yú;da gān;og yóu;dy	10
@@ -12147,7 +12147,7 @@ sort: by_weight
 右美沙芬片	yòu;uk měi;yd shā;du fēn;cf piàn;pv	10
 优泌林中效	yōu;ry mì;db lín;aa zhōng;kl xiào;ww	10
 邮票状皮片	yóu;ye piào;xu zhuàng;lq pí;py piàn;pv	10
-有效成分片	yǒu;uo xiào;ww chéng;gv fèn;bd piàn;pv	10
+有效成分片	yǒu;uo xiào;ww chéng;gv fēn;bd piàn;pv	10
 幼泻宁冲剂	yòu;yl xiè;dy níng;bd chōng;dv jì;qd	10
 幼泻宁颗粒	yòu;yl xiè;dy níng;bd kē;gy lì;ml	10
 油性凝胶剂	yóu;dy xìng;xu níng;dz jiāo;of jì;qd	10
@@ -12173,7 +12173,7 @@ sort: by_weight
 鱼金注射液	yú;da jīn;rb zhù;dv shè;uc yè;dw	10
 玉林清火片	yù;wd lín;aa qīng;do huǒ;br piàn;pv	10
 玉苓消渴茶	yù;wd líng;cs xiāo;do kě;dr chá;cm	10
-愈美分散片	yù;rx měi;yd fēn;bd sǎn;cw piàn;pv	10
+愈美分散片	yù;rx měi;yd fēn;bd sàn;cw piàn;pv	10
 愈美缓释片	yù;rx měi;yd huǎn;sy shì;mf piàn;pv	10
 愈美甲麻敏	yù;rx měi;yd jiǎ;ol má;ga mǐn;pw	10
 玉盘消渴片	yù;wd pán;vm xiāo;do kě;dr piàn;pv	10
@@ -12648,7 +12648,7 @@ sort: by_weight
 奥沙利铂冻干	ào;pd shā;du lì;hd bó;jb dòng;dd gān;au	10
 奥沙普嗪胶囊	ào;pd shā;du pǔ;bo qín;kh jiāo;of náng;gy	10
 奥司他韦胶囊	ào;pd sī;vk tā;ry wéi;fv jiāo;of náng;gy	10
-奥硝唑分散片	ào;pd xiāo;uo zuò;kr fēn;bd sǎn;cw piàn;pv	10
+奥硝唑分散片	ào;pd xiāo;uo zuò;kr fēn;bd sàn;cw piàn;pv	10
 奥硝唑葡萄糖	ào;pd xiāo;uo zuò;kr pú;cf tao;cf táng;mk	10
 奥硝唑阴道栓	ào;pd xiāo;uo zuò;kr yīn;eo dào;zz shuān;aw	10
 奥硝唑注射液	ào;pd xiāo;uo zuò;kr zhù;dv shè;uc yè;dw	10
@@ -12743,7 +12743,7 @@ sort: by_weight
 贝莫苏拜单抗	bèi;kr mò;cd sū;cb bài;uf dān;bu kàng;fj	10
 贝母花流浸膏	bèi;kr mǔ;md huā;cb liú;di jìn;dy gāo;wo	10
 倍诺喜滴眼液	bèi;rk nuò;yk xǐ;tk dī;dg yǎn;og yè;dw	10
-贝诺酯分散片	bèi;kr nuò;yk zhǐ;yo fēn;bd sǎn;cw piàn;pv	10
+贝诺酯分散片	bèi;kr nuò;yk zhǐ;yo fēn;bd sàn;cw piàn;pv	10
 贝诺酯咀嚼片	bèi;kr nuò;yk zhǐ;yo jǔ;kq jué;kc piàn;pv	10
 贝诺酯维颗粒	bèi;kr nuò;yk zhǐ;yo wéi;sv kē;gy lì;ml	10
 北芪精口服液	běi;lb qí;cu jīng;mo kǒu;la fú;oy yè;dw	10
@@ -12829,7 +12829,7 @@ sort: by_weight
 布桂嗪注射液	bù;uj guì;at qín;kh zhù;dv shè;uc yè;dw	10
 不换金正气散	bú;ab huàn;fr jīn;rb zhèng;av qì;pv sàn;cw	10
 补黄钠铝胶囊	bǔ;pb huáng;cb nà;jn lǚ;jk jiāo;of náng;gy	10
-布洛芬分散片	bù;uj luò;dk fēn;cf fēn;bd sǎn;cw piàn;pv	10
+布洛芬分散片	bù;uj luò;dk fēn;cf fēn;bd sàn;cw piàn;pv	10
 布洛芬缓释片	bù;uj luò;dk fēn;cf huǎn;sy shì;mf piàn;pv	10
 布洛芬混悬剂	bù;uj luò;dk fēn;cf hùn;db xuán;qx jì;qd	10
 布洛芬混悬液	bù;uj luò;dk fēn;cf hùn;db xuán;qx yè;dw	10
@@ -12892,7 +12892,6 @@ sort: by_weight
 参南星口服液	cān;sp nán;ug xīng;ou kǒu;la fú;oy yè;dw	10
 参七脑康胶囊	cān;sp qī;av nǎo;ox kāng;gl jiāo;of náng;gy	10
 参七心疏胶囊	cān;sp qī;av xīn;dd shū;vi jiāo;of náng;gy	10
-参芪益母颗粒	cān;sp qí;cu yì;bm mǔ;md kē;gy lì;ml	10
 参杞益脑胶囊	cān;sp qǐ;aj yì;bm nǎo;ox jiāo;of náng;gy	10
 参茜固经颗粒	cān;sp qiàn;cx gù;wg jīng;sj kē;gy lì;ml	10
 蚕茸柱天胶囊	cán;ti róng;ce zhù;av tiān;ad jiāo;of náng;gy	10
@@ -12950,7 +12949,7 @@ sort: by_weight
 车前番泻颗粒	chē;au qián;bd fān;mt xiè;dy kē;gy lì;ml	10
 陈夏六君子丸	chén;ed xià;bw liù;wb jūn;yk zǐ;la wán;jd	10
 沉香化气胶囊	chén;dj xiāng;ho huà;rb qì;pv jiāo;of náng;gy	10
-陈香露白露片	chén;ed xiāng;ho lòu;yk bái;po lù;yk piàn;pv	10
+陈香露白露片	chén;ed xiāng;ho lù;yk bái;po lù;yk piàn;pv	10
 沉香十七味丸	chén;dj xiāng;ho shí;al qī;av wèi;kw wán;jd	10
 赤丹退黄颗粒	chì;tb dān;kd tuì;zg huáng;cb kē;gy lì;ml	10
 吃六味地黄丸	chī;kv liù;wb wèi;kw dì;ty huáng;cb wán;jd	10
@@ -13164,7 +13163,7 @@ sort: by_weight
 独活止痛搽剂	dú;qi huó;du zhǐ;bl tòng;by chá;fm jì;qd	10
 肚痛健胃整肠	dù;ot tòng;by jiàn;ry wèi;to zhěng;uv cháng;op	10
 毒性中药饮片	dú;fm xìng;xu zhōng;kl yào;cu yǐn;uq piàn;pv	10
-独一味分散片	dú;qi yí;aa wèi;kw fēn;bd sǎn;cw piàn;pv	10
+独一味分散片	dú;qi yí;aa wèi;kw fēn;bd sàn;cw piàn;pv	10
 独一味咀嚼片	dú;qi yí;aa wèi;kw jǔ;kq jué;kc piàn;pv	10
 独一味软胶囊	dú;qi yí;aa wèi;kw ruǎn;iq jiāo;of náng;gy	10
 杜仲补天素片	dù;at zhòng;rv bǔ;pb tiān;ad sù;fx piàn;pv	10
@@ -13688,7 +13687,7 @@ sort: by_weight
 妇康宝煎膏剂	fù;ne kāng;gl bǎo;by jiān;bh gāo;wo jì;qd	10
 妇康宝口服液	fù;ne kāng;gl bǎo;by kǒu;la fú;oy yè;dw	10
 妇康丸水蜜丸	fù;ne kāng;gl wán;jd shuǐ;ln mì;bi wán;jd	10
-氟康唑分散片	fú;qf kāng;gl zuò;kr fēn;bd sǎn;cw piàn;pv	10
+氟康唑分散片	fú;qf kāng;gl zuò;kr fēn;bd sàn;cw piàn;pv	10
 氟康唑气雾剂	fú;qf kāng;gl zuò;kr qì;pv wù;yl jì;qd	10
 氟康唑注射液	fú;qf kāng;gl zuò;kr zhù;dv shè;uc yè;dw	10
 妇科千金胶囊	fù;ne kē;hd qiān;pu jīn;rb jiāo;of náng;gy	10
@@ -13721,7 +13720,7 @@ sort: by_weight
 呋塞米注射液	fū;kf sāi;bt mǐ;ba zhù;dv shè;uc yè;dw	10
 扶他林缓释片	fú;ff tā;ry lín;aa huǎn;sy shì;mf piàn;pv	10
 扶他林乳胶剂	fú;ff tā;ry lín;aa rǔ;vv jiāo;of jì;qd	10
-氟西汀分散片	fú;qf xī;ak tīng;dd fēn;bd sǎn;cw piàn;pv	10
+氟西汀分散片	fú;qf xī;ak tīng;dd fēn;bd sàn;cw piàn;pv	10
 腹泻宁袋泡剂	fù;ow xiè;dy níng;bd dài;ry pào;db jì;qd	10
 福辛普利钠片	fú;pt xīn;lu pǔ;bo lì;hd nà;jn piàn;pv	10
 妇炎洁泡腾片	fù;ne yán;hh jié;dk pào;db téng;om piàn;pv	10
@@ -14016,7 +14015,7 @@ sort: by_weight
 华蟾素注射液	huá;ru chán;ik sù;fx zhù;dv shè;uc yè;dw	10
 花旗牌洋参丸	huā;cb qí;fb pái;pu yáng;dy shēn;sp wán;jd	10
 花蕊石止血散	huā;cb ruǐ;cx shí;ak zhǐ;bl xuè;pm sàn;cw	10
-华山参气雾剂	huá;ru shān;kl shēn;sp qì;pv wù;yl jì;qd	10
+华山参气雾剂	huà;ru shān;kl cān;sp qì;pv wù;yl jì;qd	10
 花蛇解痒胶囊	huā;cb shé;ib jiě;dn yǎng;by jiāo;of náng;gy	10
 化食丹笑食片	huà;rb shí;rg dān;kd xiào;vy shí;rg piàn;pv	10
 华佗风痛宝片	huà;ru tuó;rb fēng;jx tòng;by bǎo;by piàn;pv	10
@@ -14143,7 +14142,7 @@ sort: by_weight
 甲酚皂消毒液	jiǎ;ol fēn;yf zào;bq xiāo;do dú;fm yè;dw	10
 甲砜霉素胶囊	jiǎ;ol fēng;uf méi;ym sù;fx jiāo;of náng;gy	10
 甲砜霉素颗粒	jiǎ;ol fēng;uf méi;ym sù;fx kē;gy lì;ml	10
-甲钴胺分散片	jiǎ;ol gǔ;jg àn;on fēn;bd sǎn;cw piàn;pv	10
+甲钴胺分散片	jiǎ;ol gǔ;jg àn;on fēn;bd sàn;cw piàn;pv	10
 甲钴胺片代芳	jiǎ;ol gǔ;jg àn;on piàn;pv dài;rg fāng;cf	10
 甲钴胺注射液	jiǎ;ol gǔ;jg àn;on zhù;dv shè;uc yè;dw	10
 甲钴铵注射液	jiǎ;ol gǔ;jg ǎn;jn zhù;dv shè;uc yè;dw	10
@@ -14316,7 +14315,7 @@ sort: by_weight
 今来利咽灵片	jīn;rv lái;aa lì;hd yān;ky líng;eh piàn;pv	10
 津力达口服液	jīn;dy lì;vp dá;zd kǒu;la fú;oy yè;dw	10
 金利油软胶囊	jīn;rb lì;hd yóu;dy ruǎn;iq jiāo;of náng;gy	10
-金莲花分散片	jīn;rb lián;ci huā;cb fēn;bd sǎn;cw piàn;pv	10
+金莲花分散片	jīn;rb lián;ci huā;cb fēn;bd sàn;cw piàn;pv	10
 金莲花咀嚼片	jīn;rb lián;ci huā;cb jǔ;kq jué;kc piàn;pv	10
 金莲花口服液	jīn;rb lián;ci huā;cb kǒu;la fú;oy yè;dw	10
 金莲花软胶囊	jīn;rb lián;ci huā;cb ruǎn;iq jiāo;of náng;gy	10
@@ -14727,7 +14726,7 @@ sort: by_weight
 硫酸锌口服液	liú;ui suān;yw xīn;jx kǒu;la fú;oy yè;dw	10
 硫酸新霉素片	liú;ui suān;yw xīn;lt méi;ym sù;fx piàn;pv	10
 硫酸亚铁含片	liú;ui suān;yw yà;ay tiě;jf hán;rk piàn;pv	10
-硫糖铝分散片	liú;ui táng;mk lǚ;jk fēn;bd sǎn;cw piàn;pv	10
+硫糖铝分散片	liú;ui táng;mk lǚ;jk fēn;bd sàn;cw piàn;pv	10
 硫糖铝咀嚼片	liú;ui táng;mk lǚ;jk jǔ;kq jué;kc piàn;pv	10
 硫糖铝口服液	liú;ui táng;mk lǚ;jk kǒu;la fú;oy yè;dw	10
 硫糖铝悬胶剂	liú;ui táng;mk lǚ;jk xuán;qx jiāo;of jì;qd	10
@@ -14763,7 +14762,7 @@ sort: by_weight
 龙牡壮骨颗粒	lóng;yp mǔ;nt zhuàng;lt gǔ;go kē;gy lì;ml	10
 龙芪溶栓胶囊	lóng;yp qí;cu róng;dg shuān;aw jiāo;of náng;gy	10
 龙香平喘胶囊	lóng;yp xiāng;ho píng;au chuǎn;ke jiāo;of náng;gy	10
-龙血竭肠溶片	lóng;yp xiě;pm jié;lr cháng;op róng;dg piàn;pv	10
+龙血竭肠溶片	lóng;yp xuè;pm jié;lr cháng;op róng;dg piàn;pv	10
 龙牙肝泰胶囊	lóng;yp yá;gp gān;og tài;iu jiāo;of náng;gy	10
 鹿鞭回春胶囊	lù;gb biān;cg huí;wk chūn;io jiāo;of náng;gy	10
 潞党参口服液	lù;dk dǎng;xx shēn;sp kǒu;la fú;oy yè;dw	10
@@ -14921,7 +14920,7 @@ sort: by_weight
 锰福地吡三钠	měng;jm fú;pt dì;ty bǐ;kb sān;ae nà;jn	10
 蒙花锚肝宁片	méng;cu huā;cb máo;jt gān;og níng;bd piàn;pv	10
 孟鲁司特钠片	mèng;zm lǔ;yo sī;vk tè;nc nà;jn piàn;pv	10
-蒙脱石分散片	méng;cu tuō;ox shí;ak fēn;bd sǎn;cw piàn;pv	10
+蒙脱石分散片	méng;cu tuō;ox shí;ak fēn;bd sàn;cw piàn;pv	10
 咪达唑仑注射	mī;km dá;zd zuò;kr lún;rb zhù;dv shè;uc	10
 米非司酮胶囊	mǐ;ba fēi;ls sī;vk tóng;yk jiāo;of náng;gy	10
 密盖息鼻喷剂	mì;bu gài;ym xī;zx bí;zw pēn;kb jì;qd	10
@@ -15223,7 +15222,7 @@ sort: by_weight
 清火养元胶囊	qīng;do huǒ;br yǎng;yl yuán;aw jiāo;of náng;gy	10
 清火栀麦胶囊	qīng;do huǒ;br zhī;av mài;fw jiāo;of náng;gy	10
 清金饮口服液	qīng;do jīn;rb yǐn;uq kǒu;la fú;oy yè;dw	10
-清开灵分散片	qīng;do kāi;ac líng;eh fēn;bd sǎn;cw piàn;pv	10
+清开灵分散片	qīng;do kāi;ac líng;eh fēn;bd sàn;cw piàn;pv	10
 清开灵口服液	qīng;do kāi;ac líng;eh kǒu;la fú;oy yè;dw	10
 清开灵泡腾片	qīng;do kāi;ac líng;eh pào;db téng;om piàn;pv	10
 清开灵软胶囊	qīng;do kāi;ac líng;eh ruǎn;iq jiāo;of náng;gy	10
@@ -15530,6 +15529,7 @@ sort: by_weight
 参芪五味子片	shēn;sp qí;cu wǔ;aw wèi;kw zǐ;la piàn;pv	10
 参芪消渴胶囊	shēn;sp qí;cu xiāo;do kě;dr jiāo;of náng;gy	10
 参芪消渴颗粒	shēn;sp qí;cu xiāo;do kě;dr kē;gy lì;ml	10
+参芪益母颗粒	shēn;sp qí;cu yì;bm mǔ;md kē;gy lì;ml	10
 参芪云芝颗粒	shēn;sp qí;cu yún;ag zhī;cv kē;gy lì;ml	10
 神曲丸磁朱丸	shén;pu qǔ;wc wán;jd cí;uy zhū;pw wán;jd	10
 参茸蛤蚧保肾	shēn;sp róng;ce gé;ik jiè;ij bǎo;ra shèn;lo	10
@@ -16259,8 +16259,8 @@ sort: by_weight
 泻肝安神胶囊	xiè;dy gān;og ān;bn shén;pu jiāo;of náng;gy	10
 蟹黄肤宁软膏	xiè;di huáng;cb fū;of níng;bd ruǎn;iq gāo;wo	10
 协日嘎四味汤	xié;ub rì;wa gā;kg sì;we wèi;kw tāng;dp	10
-缬沙坦分散片	xié;sy shā;du tǎn;td fēn;bd sǎn;cw piàn;pv	10
-心达康分散片	xīn;dd dá;zd kāng;gl fēn;bd sǎn;cw piàn;pv	10
+缬沙坦分散片	xié;sy shā;du tǎn;td fēn;bd sàn;cw piàn;pv	10
+心达康分散片	xīn;dd dá;zd kāng;gl fēn;bd sàn;cw piàn;pv	10
 新地松滴眼液	xīn;lt dì;ty sōng;ag dī;dg yǎn;og yè;dw	10
 新丁氏润通茶	xīn;lt dīng;al shì;pv rùn;dw tōng;zy chá;cm	10
 辛伐他汀滴丸	xīn;lu fá;rg tā;ry tīng;dd dī;dg wán;jd	10
@@ -16529,7 +16529,7 @@ sort: by_weight
 益肝除湿合剂	yì;bm gān;og chú;em shī;dy hé;rk jì;qd	10
 乙肝解毒胶囊	yǐ;vv gān;og jiě;dn dú;fm jiāo;of náng;gy	10
 已肝解毒胶囊	yǐ;kv gān;og jiě;dn dú;fm jiāo;of náng;gy	10
-益肝灵分散片	yì;bm gān;og líng;eh fēn;bd sǎn;cw piàn;pv	10
+益肝灵分散片	yì;bm gān;og líng;eh fēn;bd sàn;cw piàn;pv	10
 益肝灵软胶囊	yì;bm gān;og líng;eh ruǎn;iq jiāo;of náng;gy	10
 乙肝舒康胶囊	yǐ;vv gān;og shū;ry kāng;gl jiāo;of náng;gy	10
 颐和春口服液	yí;iy hé;hk chūn;io kǒu;la fú;oy yè;dw	10
@@ -16547,7 +16547,7 @@ sort: by_weight
 亿利甘草润咽	yì;rv lì;hd gān;ca cǎo;cu rùn;dw yàn;ky	10
 伊犁苦瓜清咽	yī;ry lí;hn kǔ;cg guā;in qīng;do yàn;ky	10
 宜麻黄附子汤	yí;bq má;ga huáng;cb fù;ec zǐ;la tāng;dp	10
-益脉康分散片	yì;bm mài;oy kāng;gl fēn;bd sǎn;cw piàn;pv	10
+益脉康分散片	yì;bm mài;oy kāng;gl fēn;bd sàn;cw piàn;pv	10
 益脉康软胶囊	yì;bm mài;oy kāng;gl ruǎn;iq jiāo;of náng;gy	10
 胰酶肠溶胶囊	yí;oy méi;ym cháng;op róng;dg jiāo;of náng;gy	10
 胰酶大豆肉汤	yí;oy méi;ym dà;ar dòu;ab ròu;nr tāng;dp	10
@@ -16629,7 +16629,7 @@ sort: by_weight
 益心复脉颗粒	yì;bm xīn;dd fù;pw mài;oy kē;gy lì;ml	10
 益心健脾颗粒	yì;bm xīn;dd jiàn;ry pí;ou kē;gy lì;ml	10
 益心康泰胶囊	yì;bm xīn;dd kāng;gl tài;iu jiāo;of náng;gy	10
-益心酮分散片	yì;bm xīn;dd tóng;yk fēn;bd sǎn;cw piàn;pv	10
+益心酮分散片	yì;bm xīn;dd tóng;yk fēn;bd sàn;cw piàn;pv	10
 益心通脉颗粒	yì;bm xīn;dd tōng;zy mài;oy kē;gy lì;ml	10
 益心酮软胶囊	yì;bm xīn;dd tóng;yk ruǎn;iq jiāo;of náng;gy	10
 益心阳口服液	yì;bm xīn;dd yáng;eo kǒu;la fú;oy yè;dw	10
@@ -16683,7 +16683,7 @@ sort: by_weight
 茵桅黄注射液	yīn;cy wéi;av huáng;cb zhù;dv shè;uc yè;dw	10
 银杏洋参胶囊	yín;jg xìng;ak yáng;dy shēn;sp jiāo;of náng;gy	10
 银杏洋参颗粒	yín;jg xìng;ak yáng;dy shēn;sp kē;gy lì;ml	10
-银杏叶分散片	yín;jg xìng;ak yè;ku fēn;bd sǎn;cw piàn;pv	10
+银杏叶分散片	yín;jg xìng;ak yè;ku fēn;bd sàn;cw piàn;pv	10
 银杏叶口服液	yín;jg xìng;ak yè;ku kǒu;la fú;oy yè;dw	10
 银杏叶软胶囊	yín;jg xìng;ak yè;ku ruǎn;iq jiāo;of náng;gy	10
 银杏叶丸微丸	yín;jg xìng;ak yè;ku wán;jd wēi;rj wán;jd	10
@@ -16858,7 +16858,7 @@ sort: by_weight
 众邦正骨痛贴	zhòng;rr bāng;fe zhèng;av gǔ;go tòng;by tiē;bv	10
 中风安口服液	zhòng;kl fēng;jx ān;bn kǒu;la fú;oy yè;dw	10
 中华肝灵胶囊	zhōng;kl huá;ru gān;og líng;eh jiāo;of náng;gy	10
-肿节风分散片	zhǒng;ov jié;ce fēng;jx fēn;bd sǎn;cw piàn;pv	10
+肿节风分散片	zhǒng;ov jié;ce fēng;jx fēn;bd sàn;cw piàn;pv	10
 肿节风软胶囊	zhǒng;ov jié;ce fēng;jx ruǎn;iq jiāo;of náng;gy	10
 肿节风注射液	zhǒng;ov jié;ce fēng;jx zhù;dv shè;uc yè;dw	10
 肿痛舒喷雾剂	zhǒng;ov tòng;by shū;ry pēn;kb wù;yl jì;qd	10
@@ -16995,11 +16995,11 @@ sort: by_weight
 阿米卡星注射液	ā;ek mǐ;ba kǎ;ub xīng;ou zhù;dv shè;uc yè;dw	10
 阿米三嗪萝巴新	ā;ek mǐ;ba sān;ae qín;kh luó;cx bā;sl xīn;lt	10
 阿米替林注射液	ā;ek mǐ;ba tì;fo lín;aa zhù;dv shè;uc yè;dw	10
-阿莫西林分散片	ā;ek mò;cd xī;ak lín;aa fēn;bd sǎn;cw piàn;pv	10
+阿莫西林分散片	ā;ek mò;cd xī;ak lín;aa fēn;bd sàn;cw piàn;pv	10
 阿莫西林干糖浆	ā;ek mò;cd xī;ak lín;aa gàn;au táng;mk jiāng;lu	10
 阿莫西林咀嚼片	ā;ek mò;cd xī;ak lín;aa jǔ;kq jué;kc piàn;pv	10
 阿那日十四味散	ā;ek nà;ve rì;wa shí;al sì;we wèi;kw sàn;cw	10
-阿尼西坦分散片	ā;ek ní;ub xī;ak tǎn;td fēn;bd sǎn;cw piàn;pv	10
+阿尼西坦分散片	ā;ek ní;ub xī;ak tǎn;td fēn;bd sàn;cw piàn;pv	10
 阿扑吗啡注射液	ā;ek pū;fb mǎ;km fēi;kf zhù;dv shè;uc yè;dw	10
 阿奇霉素肠溶片	ā;ek qí;dk méi;ym sù;fx cháng;op róng;dg piàn;pv	10
 阿奇霉素分散片	ā;ek qí;dk méi;ym sù;fx fēn;bd sàn;cw piàn;pv	10
@@ -17010,8 +17010,8 @@ sort: by_weight
 阿奇霉素细粒剂	ā;ek qí;dk méi;ym sù;fx xì;st lì;ml jì;qd	10
 阿奇霉素注射液	ā;ek qí;dk méi;ym sù;fx zhù;dv shè;uc yè;dw	10
 阿司匹林肠溶片	ā;ek sī;vk pǐ;ke lín;aa cháng;op róng;dg piàn;pv	10
-阿司匹林分散片	ā;ek sī;vk pǐ;ke lín;aa fēn;bd sǎn;cw piàn;pv	10
-阿斯匹林分散片	ā;ek sī;ct pǐ;ke lín;aa fēn;bd sǎn;cw piàn;pv	10
+阿司匹林分散片	ā;ek sī;vk pǐ;ke lín;aa fēn;bd sàn;cw piàn;pv	10
+阿斯匹林分散片	ā;ek sī;ct pǐ;ke lín;aa fēn;bd sàn;cw piàn;pv	10
 阿司匹林钙脲散	ā;ek sī;vk pǐ;ke lín;aa gài;jg niào;ou sàn;cw	10
 阿斯匹林钙尿素	ā;ek sī;ct pǐ;ke lín;aa gài;jg niào;uu sù;fx	10
 阿司匹林缓释片	ā;ek sī;vk pǐ;ke lín;aa huǎn;sy shì;mf piàn;pv	10
@@ -17026,12 +17026,12 @@ sort: by_weight
 阿魏麝香化积膏	ā;ek wèi;hg shè;gc xiāng;ho huà;rb jī;hv gāo;wo	10
 阿魏酸钠注射液	ā;ek wèi;hg suān;yw nà;jn zhù;dv shè;uc yè;dw	10
 阿昔洛韦滴眼液	ā;ek xī;co luò;dk wéi;fv dī;dg yǎn;og yè;dw	10
-阿昔洛韦分散片	ā;ek xī;co luò;dk wéi;fv fēn;bd sǎn;cw piàn;pv	10
+阿昔洛韦分散片	ā;ek xī;co luò;dk wéi;fv fēn;bd sàn;cw piàn;pv	10
 阿昔洛韦缓释片	ā;ek xī;co luò;dk wéi;fv huǎn;sy shì;mf piàn;pv	10
 阿昔洛韦咀嚼片	ā;ek xī;co luò;dk wéi;fv jǔ;kq jué;kc piàn;pv	10
 阿昔洛韦葡萄糖	ā;ek xī;co luò;dk wéi;fv pú;cf tao;cf táng;mk	10
 阿昔洛韦注射液	ā;ek xī;co luò;dk wéi;fv zhù;dv shè;uc yè;dw	10
-阿昔莫司分散片	ā;ek xī;co mò;cd sī;vk fēn;bd sǎn;cw piàn;pv	10
+阿昔莫司分散片	ā;ek xī;co mò;cd sī;vk fēn;bd sàn;cw piàn;pv	10
 阿珍养血口服液	ā;ek zhēn;wp yǎng;yl xuè;pm kǒu;la fú;oy yè;dw	10
 爱活尿通肠溶片	ài;vy huó;du niào;uu tōng;zy cháng;op róng;dg piàn;pv	10
 艾司洛尔注射液	ài;cx sī;vk luò;dk ěr;dx zhù;dv shè;uc yè;dw	10
@@ -17045,10 +17045,10 @@ sort: by_weight
 氨酚咖黄烷胺片	ān;qn fēn;yf kā;kk huáng;cb wán;hy àn;on piàn;pv	10
 氨酚拉明口服液	ān;qn fēn;yf lā;fl míng;oo kǒu;la fú;oy yè;dw	10
 氨酚氯汀伪麻片	ān;qn fēn;yf lǜ;qu tīng;dd wěi;rw má;ga piàn;pv	10
-氨酚氯宗分散片	ān;qn fēn;yf lǜ;qu zōng;bu fēn;bd sǎn;cw piàn;pv	10
+氨酚氯宗分散片	ān;qn fēn;yf lǜ;qu zōng;bu fēn;bd sàn;cw piàn;pv	10
 氨酚匹林咖啡因	ān;qn fēn;yf pǐ;ke lín;aa kā;kk fēi;kf yīn;wd	10
 氨酚羟考酮胶囊	ān;qn fēn;yf qiǎng;yj kǎo;lk tóng;yk jiāo;of náng;gy	10
-氨酚伪麻分散片	ān;qn fēn;yf wěi;rw má;ga fēn;bd sǎn;cw piàn;pv	10
+氨酚伪麻分散片	ān;qn fēn;yf wěi;rw má;ga fēn;bd sàn;cw piàn;pv	10
 氨酚伪麻咀嚼片	ān;qn fēn;yf wěi;rw má;ga jǔ;kq jué;kc piàn;pv	10
 氨酚伪麻氯汀片	ān;qn fēn;yf wěi;rw má;ga lǜ;qu tīng;dd piàn;pv	10
 氨酚伪麻美芬片	ān;qn fēn;yf wěi;rw má;ga měi;yd fēn;cf piàn;pv	10
@@ -17081,7 +17081,7 @@ sort: by_weight
 氨溴索缓释胶囊	ān;qn xiù;dq suǒ;ux huǎn;sy shì;mf jiāo;of náng;gy	10
 氨溴索口服溶液	ān;qn xiù;dq suǒ;ux kǒu;la fú;oy róng;dg yè;dw	10
 氨溴特罗口服液	ān;qn xiù;dq tè;nc luó;sx kǒu;la fú;oy yè;dw	10
-氨愈美麻分散片	ān;qn yù;rx měi;yd má;ga fēn;bd sǎn;cw piàn;pv	10
+氨愈美麻分散片	ān;qn yù;rx měi;yd má;ga fēn;bd sàn;cw piàn;pv	10
 安置精华散胶囊	ān;bn zhì;sq jīng;mo huá;ru sàn;cw jiāo;of náng;gy	10
 昂丹司琼注射液	áng;oe dān;kd sī;vk qióng;wx zhù;dv shè;uc yè;dw	10
 昂立一号口服液	áng;oe lì;wb yī;aa hào;kk kǒu;la fú;oy yè;dw	10
@@ -17095,8 +17095,8 @@ sort: by_weight
 奥沙利铂注射液	ào;pd shā;du lì;hd bó;jb zhù;dv shè;uc yè;dw	10
 奥沙普嗪肠溶片	ào;pd shā;du pǔ;bo qín;kh cháng;op róng;dg piàn;pv	10
 奥沙普秦肠溶片	ào;pd shā;du pǔ;bo qín;ih cháng;op róng;dg piàn;pv	10
-奥沙普嗪分散片	ào;pd shā;du pǔ;bo qín;kh fēn;bd sǎn;cw piàn;pv	10
-奥沙普秦分散片	ào;pd shā;du pǔ;bo qín;ih fēn;bd sǎn;cw piàn;pv	10
+奥沙普嗪分散片	ào;pd shā;du pǔ;bo qín;kh fēn;bd sàn;cw piàn;pv	10
+奥沙普秦分散片	ào;pd shā;du pǔ;bo qín;ih fēn;bd sàn;cw piàn;pv	10
 奥硝唑薄膜衣片	ào;pd xiāo;uo zuò;kr báo;cc mó;od yī;wy piàn;pv	10
 拔都化腐生肌药	bá;fy dōu;le huà;rb fǔ;gr shēng;pf jī;oj yào;cu	10
 疤痕止痒软化膏	bā;bb hén;bg zhǐ;bl yǎng;by ruǎn;iq huà;rb gāo;wo	10
@@ -17157,7 +17157,7 @@ sort: by_weight
 苯酰甲硝唑胶囊	běn;cb xiān;ye jiǎ;ol xiāo;uo zuò;kr jiāo;of náng;gy	10
 苯唑西林钠胶囊	běn;cb zuò;kr xī;ak lín;aa nà;jn jiāo;of náng;gy	10
 吡贝地尔缓释片	bǐ;kb bèi;kr dì;ty ěr;dx huǎn;sy shì;mf piàn;pv	10
-吡拉西坦分散片	bǐ;kb lā;fl xī;ak tǎn;td fēn;bd sǎn;cw piàn;pv	10
+吡拉西坦分散片	bǐ;kb lā;fl xī;ak tǎn;td fēn;bd sàn;cw piàn;pv	10
 吡拉西坦口服液	bǐ;kb lā;fl xī;ak tǎn;td kǒu;la fú;oy yè;dw	10
 吡拉西坦葡萄糖	bǐ;kb lā;fl xī;ak tǎn;td pú;cf tao;cf táng;mk	10
 吡拉西坦注射液	bǐ;kb lā;fl xī;ak tǎn;td zhù;dv shè;uc yè;dw	10
@@ -17207,7 +17207,7 @@ sort: by_weight
 布洛芬干混悬剂	bù;uj luò;dk fēn;cf gàn;au hùn;db xuán;qx jì;qd	10
 布洛芬缓释胶囊	bù;uj luò;dk fēn;cf huǎn;sy shì;mf jiāo;of náng;gy	10
 布洛芬混悬滴剂	bù;uj luò;dk fēn;cf hùn;db xuán;qx dī;dg jì;qd	10
-布洛伪麻分散片	bù;uj luò;dk wěi;rw má;ga fēn;bd sǎn;cw piàn;pv	10
+布洛伪麻分散片	bù;uj luò;dk wěi;rw má;ga fēn;bd sàn;cw piàn;pv	10
 布洛伪麻混悬液	bù;uj luò;dk wěi;rw má;ga hùn;db xuán;qx yè;dw	10
 布洛伪麻软胶囊	bù;uj luò;dk wěi;rw má;ga ruǎn;iq jiāo;of náng;gy	10
 布美他尼注射液	bù;uj měi;yd tā;ry ní;ub zhù;dv shè;uc yè;dw	10
@@ -17235,7 +17235,6 @@ sort: by_weight
 参龟补肾口服液	cān;sp guī;dd bǔ;pb shèn;lo kǒu;la fú;oy yè;dw	10
 参归养血口服液	cān;sp guī;le yǎng;yl xuè;pm kǒu;la fú;oy yè;dw	10
 参坤养血口服液	cān;sp kūn;tu yǎng;yl xuè;pm kǒu;la fú;oy yè;dw	10
-参苓健胃口服液	cān;sp líng;cs jiàn;ry wèi;to kǒu;la fú;oy yè;dw	10
 参鹿扶正口服液	cān;sp lù;gb fú;ff zhèng;av kǒu;la fú;oy yè;dw	10
 参鹿健肾口服液	cān;sp lù;gb jiàn;ry shèn;lo kǒu;la fú;oy yè;dw	10
 参三七伤药胶囊	cān;sp sān;ae qī;av shāng;rl yào;cu jiāo;of náng;gy	10
@@ -17256,7 +17255,7 @@ sort: by_weight
 草乌甲素注射液	cǎo;cu wū;pa jiǎ;ol sù;fx zhù;dv shè;uc yè;dw	10
 茶碱碘甘油酏剂	chá;cm jiǎn;uk diǎn;ub gān;ca yóu;dy yǐ;yy jì;qd	10
 茶碱麻黄碱胶囊	chá;cm jiǎn;uk má;ga huáng;cb jiǎn;uk jiāo;of náng;gy	10
-柴胡桂枝干姜汤	chái;va hú;go guì;at zhī;av gān;au jiāng;yn tāng;dp	10
+柴胡桂枝干姜汤	chái;va hú;go guì;at zhī;av gàn;au jiāng;yn tāng;dp	10
 柴辛感冒注射液	chái;va xīn;lu gǎn;gx mào;oo zhù;dv shè;uc yè;dw	10
 蟾龙定喘口服液	chán;ik lóng;yp dìng;bz chuǎn;ke kǒu;la fú;oy yè;dw	10
 蟾麝救心丸水丸	chán;ik shè;gc jiù;qw xīn;dd wán;jd shuǐ;ln wán;jd	10
@@ -17277,7 +17276,7 @@ sort: by_weight
 长效抗精神病药	cháng;pn xiào;ww kàng;fj jīng;mo shén;pu bìng;bn yào;cu	10
 长效口服避孕药	cháng;pn xiào;ww kǒu;la fú;oy bì;zx yùn;nz yào;cu	10
 车前番泻复合颗	chē;au qián;bd fān;mt xiè;dy fù;pw hé;rk kē;gy	10
-陈香露白露胶囊	chén;ed xiāng;ho lòu;yk bái;po lù;yk jiāo;of náng;gy	10
+陈香露白露胶囊	chén;ed xiāng;ho lù;yk bái;po lù;yk jiāo;of náng;gy	10
 赤石脂禹余粮汤	chì;tb shí;ak zhī;oo yǔ;pd yú;rm liáng;ml tāng;dp	10
 齿痛消炎灵颗粒	chǐ;vr tòng;by xiāo;do yán;hh líng;eh kē;gy lì;ml	10
 赤痛消炎灵颗粒	chì;tb tòng;by xiāo;do yán;hh líng;eh kē;gy lì;ml	10
@@ -17317,7 +17316,7 @@ sort: by_weight
 醋氨已酸锌胶囊	cù;yo ān;qn yǐ;kv suān;yw xīn;jx jiāo;of náng;gy	10
 促肝细胞生长素	cù;rz gān;og xì;st bāo;ob shēng;pf zhǎng;pn sù;fx	10
 醋氯芬酸肠溶片	cù;yo lǜ;qu fēn;cf suān;yw cháng;op róng;dg piàn;pv	10
-醋氯芬酸分散片	cù;yo lǜ;qu fēn;cf suān;yw fēn;bd sǎn;cw piàn;pv	10
+醋氯芬酸分散片	cù;yo lǜ;qu fēn;cf suān;yw fēn;bd sàn;cw piàn;pv	10
 醋酸地塞米松片	cù;yo suān;yw dì;ty sāi;bt mǐ;ba sōng;ag piàn;pv	10
 醋酸氟轻松冰片	cù;yo suān;yw fú;qf qīng;ij sōng;ag bīng;du piàn;pv	10
 醋酸氟轻松搽剂	cù;yo suān;yw fú;qf qīng;ij sōng;ag chá;fm jì;qd	10
@@ -17442,7 +17441,7 @@ sort: by_weight
 多聚糖制霉菌素	duō;xx jù;eu táng;mk zhì;nd méi;ym jūn;ch sù;fx	10
 多抗甲素口服液	duō;xx kàng;fj jiǎ;ol sù;fx kǒu;la fú;oy yè;dw	10
 多库酯钠丹蒽醌	duō;xx kù;gi zhǐ;yo nà;jn dān;kd ēn;cx kūn;yb	10
-多潘立酮分散片	duō;xx pān;dt lì;wb tóng;yk fēn;bd sǎn;cw piàn;pv	10
+多潘立酮分散片	duō;xx pān;dt lì;wb tóng;yk fēn;bd sàn;cw piàn;pv	10
 多柔比星注射液	duō;xx róu;ma bǐ;bb xīng;ou zhù;dv shè;uc yè;dw	10
 多沙普仑注射液	duō;xx shā;du pǔ;bo lún;rb zhù;dv shè;uc yè;dw	10
 多索茶碱口服液	duō;xx suǒ;ux chá;cm jiǎn;uk kǒu;la fú;oy yè;dw	10
@@ -17512,7 +17511,7 @@ sort: by_weight
 二维鱼肝油凝胶	èr;aa wéi;sv yú;da gān;og yóu;dy níng;dz jiāo;of	10
 二相气雾剂气相	èr;aa xiàng;ao qì;pv wù;yl jì;qd qì;pv xiàng;ao	10
 二溴甘露醇胶囊	èr;aa xiù;dq gān;ca lù;yk chún;yz jiāo;of náng;gy	10
-法莫替丁分散片	fǎ;dq mò;cd tì;fo dīng;al fēn;bd sǎn;cw piàn;pv	10
+法莫替丁分散片	fǎ;dq mò;cd tì;fo dīng;al fēn;bd sàn;cw piàn;pv	10
 法莫替丁缓释片	fǎ;dq mò;cd tì;fo dīng;al huǎn;sy shì;mf piàn;pv	10
 法莫替丁咀嚼片	fǎ;dq mò;cd tì;fo dīng;al jǔ;kq jué;kc piàn;pv	10
 法莫替丁葡萄糖	fǎ;dq mò;cd tì;fo dīng;al pú;cf tao;cf táng;mk	10
@@ -17535,8 +17534,8 @@ sort: by_weight
 非均质旋转色散	fēi;ls jūn;ty zhì;ib xuán;fz zhuǎn;iv sè;db sàn;cw	10
 非洛地平缓释片	fēi;ls luò;dk dì;ty píng;au huǎn;sy shì;mf piàn;pv	10
 非那根止咳糖浆	fēi;ls nà;ve gēn;ag zhǐ;bl ké;kr táng;mk jiāng;lu	10
-非那雄胺分散片	fēi;ls nà;ve xióng;uv àn;on fēn;bd sǎn;cw piàn;pv	10
-非诺贝特分散片	fēi;ls nuò;yk bèi;kr tè;nc fēn;bd sǎn;cw piàn;pv	10
+非那雄胺分散片	fēi;ls nà;ve xióng;uv àn;on fēn;bd sàn;cw piàn;pv	10
+非诺贝特分散片	fēi;ls nuò;yk bèi;kr tè;nc fēn;bd sàn;cw piàn;pv	10
 非诺贝特咀嚼片	fēi;ls nuò;yk bèi;kr tè;nc jǔ;kq jué;kc piàn;pv	10
 非诺洛芬钙胶囊	fēi;ls nuò;yk luò;dk fēn;cf gài;jg jiāo;of náng;gy	10
 肺炎链球菌疫苗	fèi;oj yán;hh liàn;ji qiú;wq jūn;ch yì;bu miáo;ct	10
@@ -17548,7 +17547,7 @@ sort: by_weight
 酚麻美敏咀嚼片	fēn;yf má;ga měi;yd mǐn;pw jǔ;kq jué;kc piàn;pv	10
 酚麻美敏口服液	fēn;yf má;ga měi;yd mǐn;pw kǒu;la fú;oy yè;dw	10
 芬太尼透皮贴剂	fēn;cf tài;dd ní;ub tòu;zn pí;py tiē;bv jì;qd	10
-酚妥拉明分散片	fēn;yf tuǒ;vn lā;fl míng;oo fēn;bd sǎn;cw piàn;pv	10
+酚妥拉明分散片	fēn;yf tuǒ;vn lā;fl míng;oo fēn;bd sàn;cw piàn;pv	10
 酚妥拉明注射液	fēn;yf tuǒ;vn lā;fl míng;oo zhù;dv shè;uc yè;dw	10
 风寒感冒宁颗粒	fēng;jx hán;bd gǎn;gx mào;oo níng;bd kē;gy lì;ml	10
 风寒双离拐胶囊	fēng;jx hán;bd shuāng;yy lí;wn guǎi;fl jiāo;of náng;gy	10
@@ -17932,7 +17931,7 @@ sort: by_weight
 妇科养荣浓缩丸	fù;ne kē;hd yǎng;yl róng;ca nóng;dy suō;sb wán;jd	10
 氟喹诺酮类药物	fú;qf kuí;kt nuò;yk tóng;yk lèi;md yào;cu wù;nw	10
 茯苓杏仁甘草汤	fú;cq líng;cs xìng;ak rén;re gān;ca cǎo;cu tāng;dp	10
-氟罗沙星分散片	fú;qf luó;sx shā;du xīng;ou fēn;bd sǎn;cw piàn;pv	10
+氟罗沙星分散片	fú;qf luó;sx shā;du xīng;ou fēn;bd sàn;cw piàn;pv	10
 氟罗沙星注射液	fú;qf luó;sx shā;du xīng;ou zhù;dv shè;uc yè;dw	10
 氟氯西林钠胶囊	fú;qf lǜ;qu xī;ak lín;aa nà;jn jiāo;of náng;gy	10
 富马酸喹硫平片	fù;bt mǎ;va suān;yw kuí;kt liú;ui píng;au piàn;pv	10
@@ -17972,7 +17971,7 @@ sort: by_weight
 甘草小麦大枣汤	gān;ca cǎo;cu xiǎo;lb mài;fw dà;ar zǎo;ud tāng;dp	10
 甘草小麦红枣汤	gān;ca cǎo;cu xiǎo;lb mài;fw hóng;sg zǎo;ud tāng;dp	10
 肝胆双清口服液	gān;og dǎn;od shuāng;yy qīng;do kǒu;la fú;oy yè;dw	10
-干姜人参半夏丸	gān;au jiāng;yn rén;pn shēn;sp bàn;bf xià;bw wán;jd	10
+干姜人参半夏丸	gān;au jiāng;yn rén;pn cān;sp bàn;bf xià;bw wán;jd	10
 甘露醇烟酸酯片	gān;ca lù;yk chún;yz yān;hy suān;yw zhǐ;yo piàn;pv	10
 甘露解热口服液	gān;ca lù;yk jiě;dn rè;fh kǒu;la fú;oy yè;dw	10
 甘露聚糖肽胶囊	gān;ca lù;yk jù;eu táng;mk tài;ot jiāo;of náng;gy	10
@@ -18004,10 +18003,10 @@ sort: by_weight
 葛根芩连口服液	gé;cr gēn;ag qín;cv lián;zi kǒu;la fú;oy yè;dw	10
 格拉司琼注射液	gé;ak lā;fl sī;vk qióng;wx zhù;dv shè;uc yè;dw	10
 葛兰心宁软胶囊	gé;cr lán;bs xīn;dd níng;bd ruǎn;iq jiāo;of náng;gy	10
-格列吡嗪分散片	gé;ak liè;dd bǐ;kb qín;kh fēn;bd sǎn;cw piàn;pv	10
+格列吡嗪分散片	gé;ak liè;dd bǐ;kb qín;kh fēn;bd sàn;cw piàn;pv	10
 格列吡嗪缓释片	gé;ak liè;dd bǐ;kb qín;kh huǎn;sy shì;mf piàn;pv	10
 格列吡嗪控释片	gé;ak liè;dd bǐ;kb qín;kh kòng;fg shì;mf piàn;pv	10
-格列齐特分散片	gé;ak liè;dd qí;wl tè;nc fēn;bd sǎn;cw piàn;pv	10
+格列齐特分散片	gé;ak liè;dd qí;wl tè;nc fēn;bd sàn;cw piàn;pv	10
 格列齐特缓释片	gé;ak liè;dd qí;wl tè;nc huǎn;sy shì;mf piàn;pv	10
 格列西隆注射液	gé;ak liè;dd xī;ak lóng;eu zhù;dv shè;uc yè;dw	10
 根痛平薄膜衣片	gēn;ag tòng;by píng;au báo;cc mó;od yī;wy piàn;pv	10
@@ -18135,7 +18134,7 @@ sort: by_weight
 黄芪三七口服液	huáng;cb qí;cu sān;ae qī;av kǒu;la fú;oy yè;dw	10
 磺酸氨氯地平片	huáng;ub suān;yw ān;qn lǜ;qu dì;ty píng;au piàn;pv	10
 磺溴酞钠注射液	huáng;ub xiù;dq tài;yt nà;jn zhù;dv shè;uc yè;dw	10
-茴拉西坦分散片	huí;ck lā;fl xī;ak tǎn;td fēn;bd sǎn;cw piàn;pv	10
+茴拉西坦分散片	huí;ck lā;fl xī;ak tǎn;td fēn;bd sàn;cw piàn;pv	10
 汇仁乌鸡白凤丸	huì;dk rén;re wū;pa jī;yn bái;po fèng;jy wán;jd	10
 汇仁氧氟沙星片	huì;dk rén;re yǎng;qy fú;qf shā;du xīng;ou piàn;pv	10
 回生第一丹胶囊	huí;wk shēng;pf dì;vd yī;aa dān;kd jiāo;of náng;gy	10
@@ -18162,7 +18161,7 @@ sort: by_weight
 甲苯咪唑咀嚼片	jiǎ;ol běn;cb mī;km zuò;kr jǔ;kq jué;kc piàn;pv	10
 加参安肺生化汤	jiā;lk cān;sp ān;bn fèi;oj shēng;pf huà;rb tāng;dp	10
 假单胞菌注射液	jiǎ;ry dān;bu bāo;ob jūn;ch zhù;dv shè;uc yè;dw	10
-甲地孕酮分散片	jiǎ;ol dì;ty yùn;nz tóng;yk fēn;bd sǎn;cw piàn;pv	10
+甲地孕酮分散片	jiǎ;ol dì;ty yùn;nz tóng;yk fēn;bd sàn;cw piàn;pv	10
 甲砜霉素肠溶片	jiǎ;ol fēng;uf méi;ym sù;fx cháng;op róng;dg piàn;pv	10
 甲磺酸溴隐亭片	jiǎ;ol huáng;ub suān;yw xiù;dq yǐn;ex tíng;wd piàn;pv	10
 甲基苯丙胺片剂	jiǎ;ol jī;ct běn;cb bǐng;an àn;on piàn;pv jì;qd	10
@@ -18188,7 +18187,7 @@ sort: by_weight
 家秘养脾消积丸	jiā;bu mì;hb yǎng;yl pí;ou xiāo;do jī;hv wán;jd	10
 家秘枳壳黄连汤	jiā;bu mì;hb zhǐ;av qiào;tj huáng;cb lián;zi tāng;dp	10
 甲泼尼龙注射液	jiǎ;ol pō;dy ní;ub lóng;yp zhù;dv shè;uc yè;dw	10
-甲羟孕酮分散片	jiǎ;ol qiǎng;yj yùn;nz tóng;yk fēn;bd sǎn;cw piàn;pv	10
+甲羟孕酮分散片	jiǎ;ol qiǎng;yj yùn;nz tóng;yk fēn;bd sàn;cw piàn;pv	10
 甲羟孕酮注射液	jiǎ;ol qiǎng;yj yùn;nz tóng;yk zhù;dv shè;uc yè;dw	10
 甲炔诺酮埋植剂	jiǎ;ol quē;hg nuò;yk tóng;yk mái;tl zhí;aq jì;qd	10
 甲胂酸钠注射液	jiǎ;ol shèn;ou suān;yw nà;jn zhù;dv shè;uc yè;dw	10
@@ -18293,7 +18292,7 @@ sort: by_weight
 金栀洁龈含漱液	jīn;rb zhī;av jié;dk kěn;vg hán;rk shù;dq yè;dw	10
 金栀咽喉袋泡茶	jīn;rb zhī;av yān;ky hóu;ku dài;ry pào;db chá;cm	10
 精蛋白锌胰岛素	jīng;mo dàn;zi bái;po xīn;jx yí;oy dǎo;nu sù;fx	10
-晶体心脏停搏液	jīng;oo tǐ;rb xīn;dd zàng;ot tíng;rd bó;fc yè;dw	10
+晶体心脏停搏液	jīng;oo tǐ;rb xīn;dd zāng;ot tíng;rd bó;fc yè;dw	10
 静心助眠口服液	jìng;fy xīn;dd zhù;ql mián;om kǒu;la fú;oy yè;dw	10
 精业本草素女散	jīng;mo yè;la běn;aa cǎo;cu sù;fx nǚ;va sàn;cw	10
 经悦白凤口服液	jīng;sj yuè;xx bái;po fèng;jy kǒu;la fú;oy yè;dw	10
@@ -18441,7 +18440,7 @@ sort: by_weight
 利巴林韦注射液	lì;hd bā;sl lín;aa wéi;fv zhù;dv shè;uc yè;dw	10
 利巴韦林滴鼻液	lì;hd bā;sl wéi;fv lín;aa dī;dg bí;zw yè;dw	10
 利巴韦林滴眼液	lì;hd bā;sl wéi;fv lín;aa dī;dg yǎn;og yè;dw	10
-利巴韦林分散片	lì;hd bā;sl wéi;fv lín;aa fēn;bd sǎn;cw piàn;pv	10
+利巴韦林分散片	lì;hd bā;sl wéi;fv lín;aa fēn;bd sàn;cw piàn;pv	10
 利巴韦林口服液	lì;hd bā;sl wéi;fv lín;aa kǒu;la fú;oy yè;dw	10
 利巴韦林喷雾剂	lì;hd bā;sl wéi;fv lín;aa pēn;kb wù;yl jì;qd	10
 利巴韦林葡萄糖	lì;hd bā;sl wéi;fv lín;aa pú;cf tao;cf táng;mk	10
@@ -18541,14 +18540,14 @@ sort: by_weight
 龙黄补血口服液	lóng;yp huáng;cb bǔ;pb xuè;pm kǒu;la fú;oy yè;dw	10
 陇马陆胃药胶囊	lǒng;el mǎ;va lù;ej wèi;to yào;cu jiāo;of náng;gy	10
 龙牡壮骨咀嚼片	lóng;yp mǔ;nt zhuàng;lt gǔ;go jǔ;kq jué;kc piàn;pv	10
-龙血竭肠溶胶囊	lóng;yp xiě;pm jié;lr cháng;op róng;dg jiāo;of náng;gy	10
-龙血竭胶囊肠溶	lóng;yp xiě;pm jié;lr jiāo;of náng;gy cháng;op róng;dg	10
+龙血竭肠溶胶囊	lóng;yp xuè;pm jié;lr cháng;op róng;dg jiāo;of náng;gy	10
+龙血竭胶囊肠溶	lóng;yp xuè;pm jié;lr jiāo;of náng;gy cháng;op róng;dg	10
 炉甘石樟脑洗剂	lú;hh gān;ca shí;ak zhāng;au nǎo;ox xǐ;de jì;qd	10
 芦根枇杷叶颗粒	lú;ch gēn;ag pí;ab pá;ab yè;ku kē;gy lì;ml	10
 鹿瓜多肽注射液	lù;gb guā;in duō;xx tài;ot zhù;dv shè;uc yè;dw	10
 芦荟康排毒胶囊	lú;ch huì;cy kāng;gl pái;ff dú;fm jiāo;of náng;gy	10
 芦康沙妥珠单抗	lú;ch kāng;gl shā;du tuǒ;vn zhū;ww dān;bu kàng;fj	10
-鹿尾巴精口服液	lù;gb wěi;um bā;sl jīng;mo kǒu;la fú;oy yè;dw	10
+鹿尾巴精口服液	lù;gb wěi;um ba;sl jīng;mo kǒu;la fú;oy yè;dw	10
 鹿仙补肾口服液	lù;gb xiān;ru bǔ;pb shèn;lo kǒu;la fú;oy yè;dw	10
 卵巢颗粒细胞瘤	luǎn;pd cháo;vg kē;gy lì;ml xì;st bāo;ob liú;bt	10
 卵磷脂薄膜衣片	luǎn;pd lín;uf zhī;oo báo;cc mó;od yī;wy piàn;pv	10
@@ -18556,7 +18555,7 @@ sort: by_weight
 卵子体外成熟液	luǎn;pd zǐ;la tǐ;rb wài;xb chéng;gv shú;wh yè;dw	10
 罗补甫克比日丸	luó;sx bǔ;pb fǔ;uy kè;ux bǐ;bb rì;wa wán;jd	10
 洛度沙胺滴眼液	luò;dk dù;gy shā;du àn;on dī;dg yǎn;og yè;dw	10
-洛伐他汀分散片	luò;dk fá;rg tā;ry tīng;dd fēn;bd sǎn;cw piàn;pv	10
+洛伐他汀分散片	luò;dk fá;rg tā;ry tīng;dd fēn;bd sàn;cw piàn;pv	10
 洛芬待因缓释片	luò;dk fēn;cf dài;rc yīn;wd huǎn;sy shì;mf piàn;pv	10
 洛芬葡锌那敏片	luò;dk fēn;cf pú;cf xīn;jx nà;ve mǐn;pw piàn;pv	10
 罗浮山风湿膏药	luó;sx fú;dz shān;kl fēng;jx shī;dy gāo;wo yào;cu	10
@@ -18566,7 +18565,7 @@ sort: by_weight
 罗汉果银花含片	luó;sx hàn;dy guǒ;ta yín;jg huā;cb hán;rk piàn;pv	10
 罗汉果玉竹颗粒	luó;sx hàn;dy guǒ;ta yù;wd zhú;gg kē;gy lì;ml	10
 罗汉果止咳糖浆	luó;sx hàn;dy guǒ;ta zhǐ;bl ké;kr táng;mk jiāng;lu	10
-罗红霉素分散片	luó;sx hóng;sg méi;ym sù;fx fēn;bd sǎn;cw piàn;pv	10
+罗红霉素分散片	luó;sx hóng;sg méi;ym sù;fx fēn;bd sàn;cw piàn;pv	10
 罗红霉素缓释片	luó;sx hóng;sg méi;ym sù;fx huǎn;sy shì;mf piàn;pv	10
 罗红霉素细粒剂	luó;sx hóng;sg méi;ym sù;fx xì;st lì;ml jì;qd	10
 裸花紫珠口服液	luǒ;pg huā;cb zǐ;vx zhū;ww kǒu;la fú;oy yè;dw	10
@@ -18595,7 +18594,7 @@ sort: by_weight
 氯膦酸二钠胶囊	lǜ;qu lìn;of suān;yw èr;aa nà;jn jiāo;of náng;gy	10
 氯霉素泼尼松片	lǜ;qu méi;ym sù;fx pō;dy ní;ub sōng;ag piàn;pv	10
 氯米帕明注射液	lǜ;qu mǐ;ba pà;jb míng;oo zhù;dv shè;uc yè;dw	10
-氯诺昔康分散片	lǜ;qu nuò;yk xī;co kāng;gl fēn;bd sǎn;cw piàn;pv	10
+氯诺昔康分散片	lǜ;qu nuò;yk xī;co kāng;gl fēn;bd sàn;cw piàn;pv	10
 氯普噻吨注射液	lǜ;qu pǔ;bo sāi;kt dūn;kt zhù;dv shè;uc yè;dw	10
 氯屈膦酸二钠片	lǜ;qu qū;ui lìn;of suān;yw èr;aa nà;jn piàn;pv	10
 铝碳酸镁混悬剂	lǚ;jk tàn;uh suān;yw měi;jd hùn;db xuán;qx jì;qd	10
@@ -18628,7 +18627,7 @@ sort: by_weight
 美宝湿润烧伤膏	měi;yd bǎo;by shī;dy rùn;dw shāo;hw shāng;rl gāo;wo	10
 玫参补肾口服液	méi;ww cān;sp bǔ;pb shèn;lo kǒu;la fú;oy yè;dw	10
 美尔福血塞通片	měi;yd ěr;dx fú;pt xuè;pm sāi;bt tōng;zy piàn;pv	10
-美洛昔康分散片	měi;yd luò;dk xī;co kāng;gl fēn;bd sǎn;cw piàn;pv	10
+美洛昔康分散片	měi;yd luò;dk xī;co kāng;gl fēn;bd sàn;cw piàn;pv	10
 美洛昔康注射液	měi;yd luò;dk xī;co kāng;gl zhù;dv shè;uc yè;dw	10
 美洛西林舒巴坦	měi;yd luò;dk xī;ak lín;aa shū;ry bā;sl tǎn;td	10
 美敏伪麻咀嚼片	měi;yd mǐn;pw wěi;rw má;ga jǔ;kq jué;kc piàn;pv	10
@@ -18661,23 +18660,23 @@ sort: by_weight
 明目上清丸水丸	míng;oo mù;we shàng;ba qīng;do wán;jd shuǐ;ln wán;jd	10
 名曰黄芪建中汤	míng;xk yuē;wa huáng;cb qí;cu jiàn;zy zhōng;kl tāng;dp	10
 膜基材透气胶带	mó;od jī;ct cái;ac tòu;zn qì;pv jiāo;of dài;cj	10
-莫沙必利分散片	mò;cd shā;du bì;xp lì;hd fēn;bd sǎn;cw piàn;pv	10
+莫沙必利分散片	mò;cd shā;du bì;xp lì;hd fēn;bd sàn;cw piàn;pv	10
 莫西沙星注射液	mò;cd xī;ak shā;du xīng;ou zhù;dv shè;uc yè;dw	10
 木瓜酶肠溶胶囊	mù;ur guā;in méi;ym cháng;op róng;dg jiāo;of náng;gy	10
 木香顺气丸水丸	mù;ur xiāng;ho shùn;iy qì;pv wán;jd shuǐ;ln wán;jd	10
 纳米银抗菌凝胶	nà;sn mǐ;ba yín;jg kàng;fj jūn;ch níng;dz jiāo;of	10
 那如三味丸水丸	nà;ve rú;nk sān;ae wèi;kw wán;jd shuǐ;ln wán;jd	10
-萘丁美酮分散片	nài;cu dīng;al měi;yd tóng;yk fēn;bd sǎn;cw piàn;pv	10
+萘丁美酮分散片	nài;cu dīng;al měi;yd tóng;yk fēn;bd sàn;cw piàn;pv	10
 萘甲唑啉滴鼻液	nài;cu jiǎ;ol zuò;kr lín;ka dī;dg bí;zw yè;dw	10
 萘甲唑啉滴眼液	nài;cu jiǎ;ol zuò;kr lín;ka dī;dg yǎn;og yè;dw	10
-萘哌地尔分散片	nài;cu pài;ky dì;ty ěr;dx fēn;bd sǎn;cw piàn;pv	10
+萘哌地尔分散片	nài;cu pài;ky dì;ty ěr;dx fēn;bd sàn;cw piàn;pv	10
 萘哌地尔片博帝	nài;cu pài;ky dì;ty ěr;dx piàn;pv bó;uc dì;wj	10
 奈普生缓释胶囊	nài;du pǔ;bo shēng;pf huǎn;sy shì;mf jiāo;of náng;gy	10
 萘普生缓释胶囊	nài;cu pǔ;bo shēng;pf huǎn;sy shì;mf jiāo;of náng;gy	10
 萘普生钠缓释片	nài;cu pǔ;bo shēng;pf nà;jn huǎn;sy shì;mf piàn;pv	10
 萘普生钠注射液	nài;cu pǔ;bo shēng;pf nà;jn zhù;dv shè;uc yè;dw	10
 奈替米星注射液	nài;du tì;fo mǐ;ba xīng;ou zhù;dv shè;uc yè;dw	10
-奈韦拉平分散片	nài;du wéi;fv lā;fl píng;au fēn;bd sǎn;cw piàn;pv	10
+奈韦拉平分散片	nài;du wéi;fv lā;fl píng;au fēn;bd sàn;cw piàn;pv	10
 南北杏仁鹌鹑汤	nán;ug běi;lb xìng;ak rén;re ān;dn chún;wn tāng;dp	10
 脑安颗粒无糖型	nǎo;ox ān;bn kē;gy lì;ml wú;ay táng;mk xíng;kt	10
 脑蛋白水解物片	nǎo;ox dàn;zi bái;po shuǐ;ln jiě;dn wù;nw piàn;pv	10
@@ -18690,9 +18689,9 @@ sort: by_weight
 尼卡地平注射液	ní;ub kǎ;ub dì;ty píng;au zhù;dv shè;uc yè;dw	10
 尼可刹米注射液	ní;ub kě;dk shā;xd mǐ;ba zhù;dv shè;uc yè;dw	10
 尼麦角林注射液	ní;ub mài;fw jiǎo;dy lín;aa zhù;dv shè;uc yè;dw	10
-尼美舒利分散片	ní;ub měi;yd shū;ry lì;hd fēn;bd sǎn;cw piàn;pv	10
+尼美舒利分散片	ní;ub měi;yd shū;ry lì;hd fēn;bd sàn;cw piàn;pv	10
 尼美舒利颗粒剂	ní;ub měi;yd shū;ry lì;hd kē;gy lì;ml jì;qd	10
-尼莫地平分散片	ní;ub mò;cd dì;ty píng;au fēn;bd sǎn;cw piàn;pv	10
+尼莫地平分散片	ní;ub mò;cd dì;ty píng;au fēn;bd sàn;cw piàn;pv	10
 尼莫地平缓释片	ní;ub mò;cd dì;ty píng;au huǎn;sy shì;mf piàn;pv	10
 尼莫地平控释片	ní;ub mò;cd dì;ty píng;au kòng;fg shì;mf piàn;pv	10
 尼莫地平软胶囊	ní;ub mò;cd dì;ty píng;au ruǎn;iq jiāo;of náng;gy	10
@@ -18749,7 +18748,7 @@ sort: by_weight
 硼酸甘油滴耳液	péng;uo suān;yw gān;ca yóu;dy dī;dg ěr;ol yè;dw	10
 硼酸酒精滴耳液	péng;uo suān;yw jiǔ;dy jīng;mo dī;dg ěr;ol yè;dw	10
 硼酸氧化锌软膏	péng;uo suān;yw yǎng;qy huà;rb xīn;jx ruǎn;iq gāo;wo	10
-匹多莫德分散片	pǐ;ke duō;xx mò;cd dé;rx fēn;bd sǎn;cw piàn;pv	10
+匹多莫德分散片	pǐ;ke duō;xx mò;cd dé;rx fēn;bd sàn;cw piàn;pv	10
 匹多莫德口服液	pǐ;ke duō;xx mò;cd dé;rx kǒu;la fú;oy yè;dw	10
 皮肤代谢抑制剂	pí;py fū;of dài;rg xiè;yc yì;fe zhì;nd jì;qd	10
 皮肤黏膜消毒液	pí;py fū;of nián;hv mó;od xiāo;do dú;fm yè;dw	10
@@ -18873,7 +18872,7 @@ sort: by_weight
 清金止嗽西瓜霜	qīng;do jīn;rb zhǐ;bl sòu;kq xī;ak guā;in shuāng;yo	10
 清凉鼻舒吸入剂	qīng;do liáng;dx bí;zw shū;ry xī;kj rù;pn jì;qd	10
 清淋颗粒无糖型	qīng;do lín;da kē;gy lì;ml wú;ay táng;mk xíng;kt	10
-青霉素钾分散片	qīng;fo méi;ym sù;fx jiǎ;jj fēn;bd sǎn;cw piàn;pv	10
+青霉素钾分散片	qīng;fo méi;ym sù;fx jiǎ;jj fēn;bd sàn;cw piàn;pv	10
 清气化痰浓缩丸	qīng;do qì;pv huà;rb tán;bh nóng;dy suō;sb wán;jd	10
 清热二十三味散	qīng;do rè;fh èr;aa shí;al sān;ae wèi;kw sàn;cw	10
 清热二十五味丸	qīng;do rè;fh èr;aa shí;al wǔ;aw wèi;kw wán;jd	10
@@ -18912,7 +18911,7 @@ sort: by_weight
 曲克芦丁注射液	qǔ;wc kè;ux lú;ch dīng;al zhù;dv shè;uc yè;dw	10
 曲马多缓释胶囊	qǔ;wc mǎ;va duō;xx huǎn;sy shì;mf jiāo;of náng;gy	10
 曲咪新复合乳膏	qǔ;wc mī;km xīn;lt fù;pw hé;rk rǔ;vv gāo;wo	10
-去羟肌苷分散片	qù;ts qiǎng;yj jī;oj gān;cg fēn;bd sǎn;cw piàn;pv	10
+去羟肌苷分散片	qù;ts qiǎng;yj jī;oj gān;cg fēn;bd sàn;cw piàn;pv	10
 去羟肌苷咀嚼片	qù;ts qiǎng;yj jī;oj gān;cg jǔ;kq jué;kc piàn;pv	10
 去炎松尿素乳膏	qù;ts yán;hh sōng;ag niào;uu sù;fx rǔ;vv gāo;wo	10
 去炎松尿素软膏	qù;ts yán;hh sōng;ag niào;uu sù;fx ruǎn;iq gāo;wo	10
@@ -18971,7 +18970,7 @@ sort: by_weight
 瑞康曲妥珠单抗	ruì;we kāng;gl qǔ;wc tuǒ;vn zhū;ww dān;bu kàng;fj	10
 瑞氏快速染色液	ruì;we shì;pv kuài;xg sù;zu rǎn;da sè;db yè;dw	10
 润肺止咳口服液	rùn;dw fèi;oj zhǐ;bl ké;kr kǒu;la fú;oy yè;dw	10
-塞克硝唑分散片	sāi;bt kè;ux xiāo;uo zuò;kr fēn;bd sǎn;cw piàn;pv	10
+塞克硝唑分散片	sāi;bt kè;ux xiāo;uo zuò;kr fēn;bd sàn;cw piàn;pv	10
 赛力西洋参含片	sài;bb lì;vp xī;ak yáng;dy shēn;sp hán;rk piàn;pv	10
 塞隆风湿软胶囊	sāi;bt lóng;eu fēng;jx shī;dy ruǎn;iq jiāo;of náng;gy	10
 塞洛唑啉滴鼻液	sāi;bt luò;dk zuò;kr lín;ka dī;dg bí;zw yè;dw	10
@@ -19063,6 +19062,7 @@ sort: by_weight
 参苓白术口服液	shēn;sp líng;cs bái;po zhú;ad kǒu;la fú;oy yè;dw	10
 参苓蛤蚧口服液	shēn;sp líng;cs gé;ik jiè;ij kǒu;la fú;oy yè;dw	10
 参苓健脾胃颗粒	shēn;sp líng;cs jiàn;ry pí;ou wèi;to kē;gy lì;ml	10
+参苓健胃口服液	shēn;sp líng;cs jiàn;ry wèi;to kǒu;la fú;oy yè;dw	10
 肾脾双补口服液	shèn;lo pí;ou shuāng;yy bǔ;pb kǒu;la fú;oy yè;dw	10
 参芪儿康口服液	shēn;sp qí;cu ér;pv kāng;gl kǒu;la fú;oy yè;dw	10
 参芪扶正注射液	shēn;sp qí;cu fú;ff zhèng;av zhù;dv shè;uc yè;dw	10
@@ -19158,10 +19158,10 @@ sort: by_weight
 双氯芬酸钠含片	shuāng;yy lǜ;qu fēn;cf suān;yw nà;jn hán;rk piàn;pv	10
 双氯芬酸钠贴片	shuāng;yy lǜ;qu fēn;cf suān;yw nà;jn tiē;bv piàn;pv	10
 双氯青霉素钠片	shuāng;yy lǜ;qu qīng;fo méi;ym sù;fx nà;jn piàn;pv	10
-双嘧达莫分散片	shuāng;yy mì;ku dá;zd mò;cd fēn;bd sǎn;cw piàn;pv	10
+双嘧达莫分散片	shuāng;yy mì;ku dá;zd mò;cd fēn;bd sàn;cw piàn;pv	10
 双嘧达膜注射液	shuāng;yy mì;ku dá;zd mó;od zhù;dv shè;uc yè;dw	10
 双嘧达莫注射液	shuāng;yy mì;ku dá;zd mò;cd zhù;dv shè;uc yè;dw	10
-双扑伪麻分散片	shuāng;yy pū;fb wěi;rw má;ga fēn;bd sǎn;cw piàn;pv	10
+双扑伪麻分散片	shuāng;yy pū;fb wěi;rw má;ga fēn;bd sàn;cw piàn;pv	10
 双扑伪麻口服液	shuāng;yy pū;fb wěi;rw má;ga kǒu;la fú;oy yè;dw	10
 双歧杆菌活菌制	shuāng;yy qí;vv gǎn;ag jūn;ch huó;du jūn;ch zhì;nd	10
 双歧三联活菌胶	shuāng;yy qí;vv sān;ae lián;et huó;du jūn;ch jiāo;of	10
@@ -19182,7 +19182,7 @@ sort: by_weight
 水杨酸复合洗剂	shuǐ;ln yáng;ap suān;yw fù;pw hé;rk xǐ;de jì;qd	10
 顺气消食化痰丸	shùn;iy qì;pv xiāo;do shí;rg huà;rb tán;bh wán;jd	10
 丝裂霉素注射液	sī;sa liè;dy méi;ym sù;fx zhù;dv shè;uc yè;dw	10
-司帕沙星分散片	sī;vk pà;jb shā;du xīng;ou fēn;bd sǎn;cw piàn;pv	10
+司帕沙星分散片	sī;vk pà;jb shā;du xīng;ou fēn;bd sàn;cw piàn;pv	10
 四乌鲗骨一茹丸	sì;we wū;pa zéi;yd gǔ;go yī;aa rú;ck wán;jd	10
 速效定喘口服液	sù;zu xiào;ww dìng;bz chuǎn;ke kǒu;la fú;oy yè;dw	10
 速效心痛气雾剂	sù;zu xiào;ww xīn;dd tòng;by qì;pv wù;yl jì;qd	10
@@ -19203,7 +19203,7 @@ sort: by_weight
 特比萘芬喷雾剂	tè;nc bǐ;bb nài;cu fēn;cf pēn;kb wù;yl jì;qd	10
 特布他林气雾剂	tè;nc bù;uj tā;ry lín;aa qì;pv wù;yl jì;qd	10
 特布他林雾化剂	tè;nc bù;uj tā;ry lín;aa wù;yl huà;rb jì;qd	10
-特非那丁分散片	tè;nc fēi;ls nà;ve dīng;al fēn;bd sǎn;cw piàn;pv	10
+特非那丁分散片	tè;nc fēi;ls nà;ve dīng;al fēn;bd sàn;cw piàn;pv	10
 特效新肤松乳膏	tè;nc xiào;ww xīn;lt fū;of sōng;ag rǔ;vv gāo;wo	10
 替尼泊苷注射液	tì;fo ní;ub pō;db gān;cg zhù;dv shè;uc yè;dw	10
 体虚感冒口服液	tǐ;rb xū;hy gǎn;gx mào;oo kǒu;la fú;oy yè;dw	10
@@ -19215,18 +19215,18 @@ sort: by_weight
 头孢氨苄缓释片	tóu;dd bāo;zb ān;qn biàn;cb huǎn;sy shì;mf piàn;pv	10
 头孢氨苄甲氧苄	tóu;dd bāo;zb ān;qn biàn;cb jiǎ;ol yǎng;qy biàn;cb	10
 头孢氨苄泡腾片	tóu;dd bāo;zb ān;qn biàn;cb pào;db téng;om piàn;pv	10
-头孢丙烯分散片	tóu;dd bāo;zb bǐng;an xī;hj fēn;bd sǎn;cw piàn;pv	10
+头孢丙烯分散片	tóu;dd bāo;zb bǐng;an xī;hj fēn;bd sàn;cw piàn;pv	10
 头孢丙烯干混悬	tóu;dd bāo;zb bǐng;an xī;hj gàn;au hùn;db xuán;qx	10
 头孢丙烯咀嚼片	tóu;dd bāo;zb bǐng;an xī;hj jǔ;kq jué;kc piàn;pv	10
-头孢地尼分散片	tóu;dd bāo;zb dì;ty ní;ub fēn;bd sǎn;cw piàn;pv	10
+头孢地尼分散片	tóu;dd bāo;zb dì;ty ní;ub fēn;bd sàn;cw piàn;pv	10
 头孢呋辛酯胶囊	tóu;dd bāo;zb fū;kf xīn;lu zhǐ;yo jiāo;of náng;gy	10
-头孢克洛分散片	tóu;dd bāo;zb kè;ux luò;dk fēn;bd sǎn;cw piàn;pv	10
+头孢克洛分散片	tóu;dd bāo;zb kè;ux luò;dk fēn;bd sàn;cw piàn;pv	10
 头孢克洛缓释片	tóu;dd bāo;zb kè;ux luò;dk huǎn;sy shì;mf piàn;pv	10
 头孢克洛混悬液	tóu;dd bāo;zb kè;ux luò;dk hùn;db xuán;qx yè;dw	10
 头孢克洛咀嚼片	tóu;dd bāo;zb kè;ux luò;dk jǔ;kq jué;kc piàn;pv	10
 头孢克罗泡腾片	tóu;dd bāo;zb kè;ux luó;sx pào;db téng;om piàn;pv	10
 头孢克洛异构体	tóu;dd bāo;zb kè;ux luò;dk yì;sc gòu;ag tǐ;rb	10
-头孢克肟分散片	tóu;dd bāo;zb kè;ux wò;ok fēn;bd sǎn;cw piàn;pv	10
+头孢克肟分散片	tóu;dd bāo;zb kè;ux wò;ok fēn;bd sàn;cw piàn;pv	10
 头孢克肟咀嚼片	tóu;dd bāo;zb kè;ux wò;ok jǔ;kq jué;kc piàn;pv	10
 头孢拉定分散片	tóu;dd bāo;zb lā;fl dìng;bz fēn;bd sàn;cw piàn;pv	10
 头孢泊肟酯胶囊	tóu;dd bāo;zb pō;db wò;ok zhǐ;yo jiāo;of náng;gy	10
@@ -19769,7 +19769,7 @@ sort: by_weight
 银杏达莫注射液	yín;jg xìng;ak dá;zd mò;cd zhù;dv shè;uc yè;dw	10
 银杏磷脂软胶囊	yín;jg xìng;ak lín;uf zhī;oo ruǎn;iq jiāo;of náng;gy	10
 银杏蜜环口服液	yín;jg xìng;ak mì;bi huán;wb kǒu;la fú;oy yè;dw	10
-银杏酮酯分散片	yín;jg xìng;ak tóng;yk zhǐ;yo fēn;bd sǎn;cw piàn;pv	10
+银杏酮酯分散片	yín;jg xìng;ak tóng;yk zhǐ;yo fēn;bd sàn;cw piàn;pv	10
 银杏叶薄膜衣片	yín;jg xìng;ak yè;ku báo;cc mó;od yī;wy piàn;pv	10
 银杏叶提取物片	yín;jg xìng;ak yè;ku tí;fz qǔ;ey wù;nw piàn;pv	10
 盈博顿克拉霉素	yíng;nm bó;uc dùn;ty kè;ux lā;fl méi;ym sù;fx	10
@@ -19785,7 +19785,7 @@ sort: by_weight
 硬脂酸红霉素片	yìng;ug zhī;oo suān;yw hóng;sg méi;ym sù;fx piàn;pv	10
 蛹虫草菌粉胶囊	yǒng;iy chóng;vd cǎo;cu jūn;ch fěn;mf jiāo;of náng;gy	10
 用六君子汤加减	yòng;kf liù;wb jūn;yk zǐ;la tāng;dp jiā;lk jiǎn;dk	10
-右美沙芬分散片	yòu;uk měi;yd shā;du fēn;cf fēn;bd sǎn;cw piàn;pv	10
+右美沙芬分散片	yòu;uk měi;yd shā;du fēn;cf fēn;bd sàn;cw piàn;pv	10
 右美沙芬缓释片	yòu;uk měi;yd shā;du fēn;cf huǎn;sy shì;mf piàn;pv	10
 右美沙芬口服液	yòu;uk měi;yd shā;du fēn;cf kǒu;la fú;oy yè;dw	10
 右美沙芬注射液	yòu;uk měi;yd shā;du fēn;cf zhù;dv shè;uc yè;dw	10
@@ -19809,7 +19809,7 @@ sort: by_weight
 鱼石脂颠茄软膏	yú;da shí;ak zhī;oo diān;uy qié;ck ruǎn;iq gāo;wo	10
 玉簪清咽十五味	yù;wd zān;vo qīng;do yàn;ky shí;al wǔ;aw wèi;kw	10
 鸢都寒痹药酒料	yuān;gn dōu;le hán;bd bì;bw yào;cu jiǔ;dy liào;md	10
-元胡止痛分散片	yuán;aw hú;go zhǐ;bl tòng;by fēn;bd sǎn;cw piàn;pv	10
+元胡止痛分散片	yuán;aw hú;go zhǐ;bl tòng;by fēn;bd sàn;cw piàn;pv	10
 元胡止痛口服液	yuán;aw hú;go zhǐ;bl tòng;by kǒu;la fú;oy yè;dw	10
 元胡止痛软胶囊	yuán;aw hú;go zhǐ;bl tòng;by ruǎn;iq jiāo;of náng;gy	10
 元秦止痛注射液	yuán;aw qín;ih zhǐ;bl tòng;by zhù;dv shè;uc yè;dw	10
@@ -19819,7 +19819,7 @@ sort: by_weight
 枣仁安神口服液	zǎo;ud rén;re ān;bn shén;pu kǒu;la fú;oy yè;dw	10
 枣椹安神口服液	zǎo;ud shèn;ab ān;bn shén;pu kǒu;la fú;oy yè;dw	10
 增智健脑口服液	zēng;to zhì;uo jiàn;ry nǎo;ox kǒu;la fú;oy yè;dw	10
-扎来普隆分散片	zhā;fv lái;aa pǔ;bo lóng;eu fēn;bd sǎn;cw piàn;pv	10
+扎来普隆分散片	zhā;fv lái;aa pǔ;bo lóng;eu fēn;bd sàn;cw piàn;pv	10
 楂曲平胃口服液	zhā;ad qǔ;wc píng;au wèi;to kǒu;la fú;oy yè;dw	10
 张大宁精昂胶囊	zhāng;gi dà;ar níng;bd jīng;mo áng;oe jiāo;of náng;gy	10
 兆誉隆祛风止痛	zhào;ed yù;xk lóng;eu qū;pq fēng;jx zhǐ;bl tòng;by	10
