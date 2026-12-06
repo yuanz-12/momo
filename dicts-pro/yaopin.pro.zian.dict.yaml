@@ -1675,7 +1675,6 @@ sort: by_weight
 滇白珠糖浆	diān;db bái;po zhū;ww táng;mk ziāng;lu	10
 碘苯酚涂剂	diǎn;ub běn;cb fēn;yf tú;dm ziì;qd	10
 碘伏消毒剂	diǎn;ub fú;rq siāo;do dú;fm ziì;qd	10
-调胃消滞丸	diào;yk wèi;to siāo;do zhì;dj wán;jd	10
 跌打榜药酒	diē;zf dǎ;fd bǎng;af yào;cu ziǔ;dy	10
 跌打风湿酒	diē;zf dǎ;fd fēng;jx shī;dy ziǔ;dy	10
 跌打七厘片	diē;zf dǎ;fd ciī;av lí;il piàn;pv	10
@@ -2080,7 +2079,6 @@ sort: by_weight
 晶珠心脑通	zīng;oo zhū;ww sīn;dd nǎo;ox tōng;zy	10
 精子分离液	zīng;mo zǐ;la fēn;bd lí;wn yè;dw	10
 精子制动液	zīng;mo zǐ;la zhì;nd dòng;yl yè;dw	10
-酒调洗肝散	ziǔ;dy diào;yk siǐ;de gān;og sàn;cw	10
 救尔心胶囊	jiù;qw ěr;dx sīn;dd jiāo;of náng;gy	10
 九归强肾酒	jiǔ;pv guī;le qiáng;gi shèn;lo ziǔ;dy	10
 酒花素搽剂	ziǔ;dy huā;cb sù;fx chá;fm ziì;qd	10
@@ -2088,6 +2086,7 @@ sort: by_weight
 酒浸牛膝丸	ziǔ;dy zìn;dy niú;pu siī;ou wán;jd	10
 九气心痛丸	jiǔ;pv qì;pv sīn;dd tòng;by wán;jd	10
 久强脑立清	jiǔ;pn qiáng;gi nǎo;ox lì;wb cīng;do	10
+酒调洗肝散	ziǔ;dy tiáo;yk siǐ;de gān;og sǎn;cw	10
 九味青鹏散	jiǔ;pv wèi;kw cīng;fo péng;on sàn;cw	10
 救心宁胶囊	jiù;qw sīn;dd níng;bd jiāo;of náng;gy	10
 酒饮服五丸	ziǔ;dy yǐn;uq fú;oy wǔ;aw wán;jd	10
@@ -2708,7 +2707,7 @@ sort: by_weight
 十全大补汤	shí;al cüán;rw dà;ar bǔ;pb tāng;dp	10
 十全大补丸	shí;al cüán;rw dà;ar bǔ;pb wán;jd	10
 十全明目片	shí;al cüán;rw míng;oo mù;we piàn;pv	10
-十三味菥蓂	shí;al sān;ae wèi;kw siī;ct míng;cl	10
+十三味菥蓂	shí;al sān;ae wèi;kw siī;ct mì;cl	10
 十三味辛夷	shí;al sān;ae wèi;kw sīn;lu yí;ar	10
 史诗爱情片	shǐ;kn shī;yc ài;vy cíng;xo piàn;pv	10
 嗜天青颗粒	shì;ko tiān;ad cīng;fo kē;gy lì;ml	10
@@ -2802,6 +2801,7 @@ sort: by_weight
 天王补心片	tiān;ad wáng;at bǔ;pb sīn;dd piàn;pv	10
 天王补心丸	tiān;ad wáng;at bǔ;pb sīn;dd wán;jd	10
 天王补心液	tiān;ad wáng;at bǔ;pb sīn;dd yè;dw	10
+调胃消滞丸	tiáo;yk wèi;to siāo;do zhì;dj wán;jd	10
 调小儿脾胃	tiáo;yk siǎo;lb ér;pv pí;ou wèi;to	10
 调中四消丸	tiáo;yk zhōng;kl sì;we siāo;do wán;jd	10
 铁帚清浊丸	tiě;jf zhǒu;ej cīng;do zhuó;di wán;jd	10
@@ -4380,7 +4380,7 @@ sort: by_weight
 三味泻痢颗粒	sān;ae wèi;kw siè;dy lì;bd kē;gy lì;ml	10
 三益新脚气膏	sān;ae yì;bm sīn;lt jiǎo;oe qì;pv gāo;wo	10
 桑菊感冒冲剂	sāng;ya jú;cm gǎn;gx mào;oo chōng;dv ziì;qd	10
-桑螵蛸酒调散	sāng;ya piāo;iu shāo;io ziǔ;dy diào;yk sàn;cw	10
+桑螵蛸酒调散	sāng;ya piāo;iu shāo;io ziǔ;dy tiáo;yk sǎn;cw	10
 杀菌止痒洗剂	shā;xa jūn;ch zhǐ;bl yǎng;by siǐ;de ziì;qd	10
 沙梅消渴胶囊	shā;du méi;am siāo;do kě;dr jiāo;of náng;gy	10
 山白消食合剂	shān;kl bái;po siāo;do shí;rg hé;rk ziì;qd	10
@@ -4435,7 +4435,7 @@ sort: by_weight
 十全大补糖浆	shí;al cüán;rw dà;ar bǔ;pb táng;mk ziāng;lu	10
 湿热清口服液	shī;dy rè;fh cīng;do kǒu;la fú;oy yè;dw	10
 十三味青兰散	shí;al sān;ae wèi;kw cīng;fo lán;bs sàn;cw	10
-十三味菥蓂丸	shí;al sān;ae wèi;kw siī;ct míng;cl wán;jd	10
+十三味菥蓂丸	shí;al sān;ae wèi;kw siī;ct mì;cl wán;jd	10
 十维铁咀嚼片	shí;al wéi;sv tiě;jf zǚ;kq züé;kc piàn;pv	10
 十味玉泉胶囊	shí;al wèi;kw yù;wd cüán;bu jiāo;of náng;gy	10
 十五制清宁丸	shí;al wǔ;aw zhì;nd cīng;do níng;bd wán;jd	10
@@ -5128,7 +5128,6 @@ sort: by_weight
 涤痰汤用竹茹星	dí;da tán;bh tāng;dp yòng;kf zhú;gg rú;ck sīng;ou	10
 低温心脏停搏液	dī;ru wēn;dm sīn;dd zàng;ot tíng;rd bó;fc yè;dw	10
 典型抗精神病药	diǎn;qb xíng;kt kàng;fj zīng;mo shén;pu bìng;bn yào;cu	10
-调胃白术泽泻散	diào;yk wèi;to bái;po zhú;ad zé;df siè;dy sàn;cw	10
 丁公藤风湿药酒	dīng;al gōng;bs téng;cu fēng;jx shī;dy yào;cu ziǔ;dy	10
 丁酰胺卡那霉素	dīng;al siān;ye àn;on kǎ;ub nà;ve méi;ym sù;fx	10
 冻干蜂王浆胶囊	dòng;dd gān;au fēng;if wáng;at ziāng;lu jiāo;of náng;gy	10
@@ -5714,6 +5713,7 @@ sort: by_weight
 特布他林气雾剂	tè;nc bù;uj tā;ry lín;aa qì;pv wù;yl ziì;qd	10
 特布他林雾化剂	tè;nc bù;uj tā;ry lín;aa wù;yl huà;rb ziì;qd	10
 特效新肤松乳膏	tè;nc xiào;ww sīn;lt fū;of sōng;ag rǔ;vv gāo;wo	10
+调胃白术泽泻散	tiáo;yk wèi;to bái;po zhú;ad zé;df siè;dy sàn;cw	10
 葶苈大枣泻肺汤	tíng;cd lì;cl dà;ar zǎo;ud siè;dy fèi;oj tāng;dp	10
 头孢氨苄干糖浆	tóu;dd bāo;zb ān;qn biàn;cb gàn;au táng;mk ziāng;lu	10
 头孢丙烯咀嚼片	tóu;dd bāo;zb bǐng;an xī;hj zǚ;kq züé;kc piàn;pv	10
@@ -5952,8 +5952,6 @@ sort: by_weight
 依诺沙星注射液	yī;ry nuò;yk shā;du sīng;ou zhù;dv shè;uc yè;dw	10
 怡瑞西沙比利片	yí;xk ruì;we siī;ak shā;du bǐ;bb lì;hd piàn;pv	10
 异山梨酯喷雾剂	yì;sc shān;kl lí;ha zhǐ;yo pēn;kb wù;yl ziì;qd	10
-异山梨酯喷雾剂	yì;sc shān;kl lí;ha zhǐ;yo pēn;kb wù;yl ziì;qd	10
-异山梨酯气雾剂	yì;sc shān;kl lí;ha zhǐ;yo qì;pv wù;yl ziì;qd	10
 异山梨酯气雾剂	yì;sc shān;kl lí;ha zhǐ;yo qì;pv wù;yl ziì;qd	10
 依替米星注射液	yī;ry tì;fo mǐ;ba sīng;ou zhù;dv shè;uc yè;dw	10
 伊维菌素咀嚼片	yī;ry wéi;sv jūn;ch sù;fx zǚ;kq züé;kc piàn;pv	10
@@ -6015,7 +6013,7 @@ sort: by_weight
 小儿氨酚烷胺颗粒	siǎo;lb ér;pv ān;qn fēn;yf wán;hy àn;on kē;gy lì;ml	10
 小儿化痰止咳颗粒	siǎo;lb ér;pv huà;rb tán;bh zhǐ;bl ké;kr kē;gy lì;ml	10
 小儿四维葡钙颗粒	siǎo;lb ér;pv sì;we wéi;sv pú;cf gài;jg kē;gy lì;ml	10
-元素的集中和分散	yuán;aw sù;fx de;bu zií;ra zhōng;kl hé;hk fēn;bd sǎn;cw	10
+元素的集中和分散	yuán;aw sù;fx de;bu zií;ra zhōng;kl hé;hk fēn;bd sàn;cw	10
 苯胺凸版印刷凝聚剂	běn;cb àn;on tū;la bǎn;py yìn;pe shuā;ud níng;dz zǜ;eu ziì;qd	10
 黄芪芍药桂枝苦酒汤	huáng;cb qí;cu sháo;cu yào;cu guì;at zhī;av kǔ;cg ziǔ;dy tāng;dp	10
 盐酸特比萘芬喷雾剂	yán;tm suān;yw tè;nc bǐ;bb nài;cu fēn;cf pēn;kb wù;yl ziì;qd	10

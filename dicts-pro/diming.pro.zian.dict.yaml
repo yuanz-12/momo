@@ -151,7 +151,7 @@ sort: by_weight
 宝泉寺	bǎo;by cüán;bu sì;tc	342
 宝泉镇	bǎo;by cüán;bu zhèn;jb	10
 趵突泉	bào;zu tū;bq cüán;bu	436
-宝相寺	bǎo;by siāng;ao sì;tc	3
+宝相寺	bǎo;by siàng;ao sì;tc	3
 包信镇	bāo;bs sìn;rk zhèn;jb	10
 宝秀镇	bǎo;by siù;hn zhèn;jb	10
 北京西	běi;lb jīng;wx siī;ak	612
@@ -5275,7 +5275,7 @@ sort: by_weight
 集仕港镇	zií;ra shì;rt gǎng;ds zhèn;jb	10
 集士公园	zií;ra shì;ua gōng;bs yuán;wy	50
 积石山县	ziī;hv shí;ak shān;kl xiàn;qs	10
-济水街道	ziì;dq shuǐ;ln jiē;rt dào;zz	10
+济水街道	ziǐ;dq shuǐ;ln jiē;rt dào;zz	10
 积水潭站	ziī;hv shuǐ;ln tán;du zhàn;lv	16
 籍田街道	zií;vo tián;wu jiē;rt dào;zz	10
 际头洋村	ziì;eu tóu;dd yáng;dy cūn;ac	10
@@ -8156,7 +8156,7 @@ sort: by_weight
 山西阳泉	shān;kl siī;ak yáng;eo cüán;bu	10
 陕西洋县	shǎn;ej siī;ak yáng;dy xiàn;qs	10
 山西营村	shān;kl siī;ak yíng;ck cūn;ac	10
-山西应县	shān;kl siī;ak yīng;ga xiàn;qs	10
+山西应县	shān;kl siī;ak yìng;ga xiàn;qs	10
 陕西榆林	shǎn;ej siī;ak yú;ad lín;aa	10
 山西运城	shān;kl siī;ak yùn;zy chéng;ti	10
 山西庄村	shān;kl siī;ak zhuāng;gt cūn;ac	10
@@ -10707,7 +10707,7 @@ sort: by_weight
 象房南村	siàng;du fáng;hf nán;ug cūn;ac	10
 象房新村	siàng;du fáng;hf sīn;lt cūn;ac	10
 祥符街道	siáng;py fú;vc jiē;rt dào;zz	10
-相府山庄	siāng;ao fǔ;gc shān;kl zhuāng;gt	10
+相府山庄	siàng;ao fǔ;gc shān;kl zhuāng;gt	10
 祥符营村	siáng;py fú;vc yíng;ck cūn;ac	10
 乡尕秀村	xiāng;vp gǎ;nx siù;hn cūn;ac	10
 香港葵青	xiāng;ho gǎng;ds kuí;ct cīng;fo	10
@@ -12569,7 +12569,7 @@ sort: by_weight
 营盘新村	yíng;ck pán;vm sīn;lt cūn;ac	10
 营前街道	yíng;ck cián;bd jiē;rt dào;zz	10
 颍西街道	yǐng;bu siī;ak jiē;rt dào;zz	10
-应县西站	yīng;ga xiàn;qs siī;ak zhàn;lv	4
+应县西站	yìng;ga xiàn;qs siī;ak zhàn;lv	4
 迎新街道	yíng;ze sīn;lt jiē;rt dào;zz	10
 营苑西村	yíng;ck yuàn;cv siī;ak cūn;ac	10
 迎园新村	yíng;ze yuán;wy sīn;lt cūn;ac	10
@@ -13125,7 +13125,7 @@ sort: by_weight
 鄂托克前旗	è;xe tuō;fq kè;ux cián;bd qí;fb	10
 二七街街道	èr;aa ciī;av jiē;rt jiē;rt dào;zz	10
 二仙桥街道	èr;aa siān;ru qiáo;al jiē;rt dào;zz	10
-法相岩街道	fǎ;dq siāng;ao yán;uu jiē;rt dào;zz	10
+法相岩街道	fǎ;dq siàng;ao yán;uu jiē;rt dào;zz	10
 粉红清真寺	fěn;mf hóng;sg cīng;do zhēn;ub sì;tc	10
 疯狂的小镇	fēng;bf kuáng;qw de;bu siǎo;lb zhèn;jb	10
 蜂须贺至镇	fēng;if sǖ;py hè;lb zhì;gt zhèn;jb	10
@@ -15163,7 +15163,7 @@ sort: by_weight
 吉林经济开发区	jí;tk lín;aa jīng;sj ziì;dq kāi;ac fā;fy qū;kx	10
 鸡西市城子河区	jī;yn siī;ak shì;wj chéng;ti zǐ;la hé;dk qū;kx	10
 济源市北海街道	ziì;dq yuán;dx shì;wj běi;lb hǎi;dm jiē;rt dào;zz	10
-济源市济水街道	ziì;dq yuán;dx shì;wj ziì;dq shuǐ;ln jiē;rt dào;zz	10
+济源市济水街道	ziì;dq yuán;dx shì;wj ziǐ;dq shuǐ;ln jiē;rt dào;zz	10
 济源市沁园街道	ziì;dq yuán;dx shì;wj cìn;dx yuán;wy jiē;rt dào;zz	10
 济源市天坛街道	ziì;dq yuán;dx shì;wj tiān;ad tán;ty jiē;rt dào;zz	10
 济源市五龙口镇	ziì;dq yuán;dx shì;wj wǔ;aw lóng;yp kǒu;la zhèn;jb	10

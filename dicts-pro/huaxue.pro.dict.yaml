@@ -1365,8 +1365,8 @@ sort: by_weight
 酚羟基	fēn;yf qiǎng;yj jī;ct	446
 吩噻嗪	fēn;kf sāi;kt qín;kh	432
 酚噻嗪	fēn;yf sāi;kt qín;kh	243
-分散黄	fēn;bd sǎn;cw huáng;cb	202
-分散蓝	fēn;bd sǎn;cw lán;cm	230
+分散黄	fēn;bd sàn;cw huáng;cb	202
+分散蓝	fēn;bd sàn;cw lán;cm	230
 粪甾醇	fèn;mg zāi;vt chún;yz	76
 粪甾烷	fèn;mg zāi;vt wán;hy	207
 分支酸	fēn;bd zhī;uy suān;yw	279
@@ -7012,7 +7012,6 @@ sort: by_weight
 碘乙酰胺	diǎn;ub yǐ;vv xiān;ye àn;on	180
 碘硬脂酸	diǎn;ub yìng;ug zhī;oo suān;yw	45
 碘正离子	diǎn;ub zhèng;av lí;wn zǐ;la	52
-调环酸钙	diào;yk huán;wb suān;yw gài;jg	52
 叠氮硅烷	dié;yq dàn;qh guī;ut wán;hy	230
 迭氮化钡	dié;zf dàn;qh huà;rb bèi;jb	90
 叠氮化钾	dié;yq dàn;qh huà;rb jiǎ;jj	220
@@ -8969,7 +8968,7 @@ sort: by_weight
 聚酯树脂	jù;eu zhǐ;yo shù;ac zhī;oo	486
 聚酯亚胺	jù;eu zhǐ;yo yà;ay àn;on	171
 聚组氨酸	jù;eu zǔ;sq ān;qn suān;yw	50
-卷须霉素	juàn;jv xū;py méi;ym sù;fx	45
+卷须霉素	juǎn;jv xū;py méi;ym sù;fx	45
 绢云母化	juàn;so yún;ag mǔ;md huà;rb	4
 绝对乙醇	jué;sb duì;yc yǐ;vv chún;yz	45
 均苯三胺	jūn;ty běn;cb sān;ae àn;on	50
@@ -9790,7 +9789,7 @@ sort: by_weight
 氯硼钠石	lǜ;qu péng;uo nà;jn shí;ak	45
 氯硼铜矿	lǜ;qu péng;uo tóng;jk kuàng;ug	45
 氯硼铜石	lǜ;qu péng;uo tóng;jk shí;ak	45
-绿片岩相	lǜ;su piàn;pv yán;uu xiāng;ao	202
+绿片岩相	lǜ;su piàn;pv yán;uu xiàng;ao	202
 氯泼尼醇	lǜ;qu pō;dy ní;ub chún;yz	45
 氯普噻吨	lǜ;qu pǔ;bo sāi;kt dūn;kt	99
 氯普唑仑	lǜ;qu pǔ;bo zuò;kr lún;rb	50
@@ -9953,7 +9952,6 @@ sort: by_weight
 美西麦角	měi;yd xī;ak mài;fw jiǎo;dy	130
 美雄诺龙	měi;yd xióng;uv nuò;yk lóng;yp	117
 镁氧水泥	měi;jd yǎng;qy shuǐ;ln ní;db	4
-没药精油	méi;du yào;cu jīng;mo yóu;dy	130
 煤制甲醇	méi;ha zhì;nd jiǎ;ol chún;yz	315
 霉紫红素	méi;ym zǐ;vx hóng;sg sù;fx	90
 孟苯醇醚	mèng;zm běn;cb chún;yz mí;ym	45
@@ -9986,6 +9984,7 @@ sort: by_weight
 莫诺苯宗	mò;cd nuò;yk běn;cb zōng;bu	99
 莫诺苷元	mò;cd nuò;yk gān;cg yuán;aw	171
 没食子酸	mò;du shí;rg zǐ;la suān;yw	540
+没药精油	mò;du yào;cu jīng;mo yóu;dy	130
 木防己碱	mù;ur fáng;ef jǐ;kv jiǎn;uk	45
 钼方钠石	mù;jo fāng;wv nà;jn shí;ak	45
 木酚素类	mù;ur fēn;yf sù;fx lèi;md	99
@@ -11272,6 +11271,7 @@ sort: by_weight
 天然硼酸	tiān;ad rán;xh péng;uo suān;yw	99
 天然石膏	tiān;ad rán;xh shí;ak gāo;wo	274
 添田霉素	tiān;dx tián;wu méi;ym sù;fx	45
+调环酸钙	tiáo;yk huán;wb suān;yw gài;jg	52
 铁氟化物	tiě;jf fú;qf huà;rb wù;nw	4
 铁氟龙管	tiě;jf fú;qf lóng;yp guǎn;vl	50
 铁硅酸盐	tiě;jf guī;ut suān;yw yán;tm	144
@@ -11990,7 +11990,7 @@ sort: by_weight
 氧化铜丝	yǎng;qy huà;rb tóng;jk sī;sa	45
 氧化物间	yǎng;qy huà;rb wù;nw jiān;mo	76
 氧化物键	yǎng;qy huà;rb wù;nw jiàn;jy	4
-氧化物相	yǎng;qy huà;rb wù;nw xiāng;ao	266
+氧化物相	yǎng;qy huà;rb wù;nw xiàng;ao	266
 氧化物盐	yǎng;qy huà;rb wù;nw yán;tm	238
 氧化洗涤	yǎng;qy huà;rb xǐ;de dí;da	4
 氧化锌版	yǎng;qy huà;rb xīn;jx bǎn;py	4
@@ -14555,8 +14555,8 @@ sort: by_weight
 酚类化合物	fēn;yf lèi;md huà;rb hé;rk wù;nw	10
 酚醚压塑粉	fēn;yf mí;ym yā;id sù;nt fěn;mf	12
 酚醛树脂液	fēn;yf quán;yw shù;ac zhī;oo yè;dw	10
-分散相内相	fēn;bd sǎn;cw xiāng;ao nèi;kr xiāng;ao	10
-分散相质点	fēn;bd sǎn;cw xiāng;ao zhì;ib diǎn;vh	10
+分散相内相	fēn;bd sàn;cw xiāng;ao nèi;kr xiāng;ao	10
+分散相质点	fēn;bd sàn;cw xiāng;ao zhì;ib diǎn;vh	10
 粉状催化剂	fěn;mf zhuàng;lq cuī;rv huà;rb jì;qd	10
 分子的构象	fēn;bd zǐ;la de;bu gòu;ag xiàng;du	10
 分子轨道法	fēn;bd zǐ;la guǐ;ij dào;zz fǎ;dq	10
@@ -14695,19 +14695,19 @@ sort: by_weight
 钙标准溶液	gài;jg biāo;au zhǔn;dv róng;dg yè;dw	10
 钙的同位素	gài;jg de;bu tóng;kk wèi;rl sù;fx	10
 钙的氧化物	gài;jg de;bu yǎng;qy huà;rb wù;nw	12
-钙调磷酸酶	gài;jg diào;yk lín;uf suān;yw méi;ym	10
 盖尔贝反应	gài;ym ěr;dx bèi;kr fǎn;iy yìng;ga	10
 钙硅酸盐岩	gài;jg guī;ut suān;yw yán;tm yán;uu	10
 钙红指示剂	gài;jg hóng;sg zhǐ;fo shì;ex jì;qd	10
 钙黄绿素蓝	gài;jg huáng;cb lǜ;su sù;fx lán;cm	10
 钙基润滑脂	gài;jg jī;ct rùn;dw huá;do zhī;oo	10
-钙碱花岗岩	gài;jg jiǎn;uk huā;cb gǎng;ux yán;uu	10
+钙碱花岗岩	gài;jg jiǎn;uk huā;cb gāng;ux yán;uu	10
 钙碱性系列	gài;jg jiǎn;uk xìng;xu xì;px liè;dd	10
 钙结合蛋白	gài;jg jié;sk hé;rk dàn;zi bái;po	10
 钙离子浓度	gài;jg lí;wn zǐ;la nóng;dy dù;gy	10
 钙镁电气石	gài;jg měi;jd diàn;ov qì;pv shí;ak	10
 钙镁指示剂	gài;jg měi;jd zhǐ;fo shì;ex jì;qd	10
 钙羧酸钠盐	gài;jg suō;yw suān;yw nà;jn yán;tm	10
+钙调磷酸酶	gài;jg tiáo;yk lín;uf suān;yw méi;ym	10
 改性共价键	gǎi;jw xìng;xu gòng;cb jià;rj jiàn;jy	10
 改性环氧类	gǎi;jw xìng;xu huán;wb yǎng;qy lèi;md	10
 改性聚丙烯	gǎi;jw xìng;xu jù;eu bǐng;an xī;hj	10
@@ -14875,7 +14875,7 @@ sort: by_weight
 谷树箭毒碱	gǔ;bk shù;ac jiàn;vd dú;fm jiǎn;uk	10
 骨肽氯化钠	gǔ;go tài;ot lǜ;qu huà;rb nà;jn	10
 固体稠化剂	gù;wg tǐ;rb chóu;hk huà;rb jì;qd	10
-固体分散物	gù;wg tǐ;rb fēn;bd sǎn;cw wù;nw	10
+固体分散物	gù;wg tǐ;rb fēn;bd sàn;cw wù;nw	10
 钴锑硫镍矿	gǔ;jg tī;jd liú;ui niè;ja kuàng;ug	10
 固相合成法	gù;wg xiàng;ao hé;rk chéng;gv fǎ;dq	10
 谷甾醇二氢	gǔ;bk zāi;vt chún;yz èr;aa qīng;qj	10
@@ -15728,7 +15728,7 @@ sort: by_weight
 碱性副品红	jiǎn;uk xìng;xu fù;ad pǐn;kk hóng;sg	10
 碱性干电池	jiǎn;uk xìng;xu gān;au diàn;ov chí;dy	10
 碱性干燥剂	jiǎn;uk xìng;xu gān;au zào;ha jì;qd	10
-碱性花岗岩	jiǎn;uk xìng;xu huā;cb gǎng;ux yán;uu	10
+碱性花岗岩	jiǎn;uk xìng;xu huā;cb gāng;ux yán;uu	10
 碱性化合物	jiǎn;uk xìng;xu huà;rb hé;rk wù;nw	10
 碱性辉长岩	jiǎn;uk xìng;xu huī;gi cháng;pn yán;uu	10
 碱性火成岩	jiǎn;uk xìng;xu huǒ;br chéng;gv yán;uu	10
@@ -19023,7 +19023,7 @@ sort: by_weight
 烟酸占替诺	yān;hy suān;yw zhàn;bw tì;fo nuò;yk	10
 盐酸组氨酸	yán;tm suān;yw zǔ;sq ān;qn suān;yw	10
 烟酰胺核糖	yān;hy xiān;ye àn;on hé;ar táng;mk	10
-岩相显微镱	yán;uu xiāng;ao xiǎn;oy wēi;rj yì;jx	10
+岩相显微镱	yán;uu xiàng;ao xiǎn;oy wēi;rj yì;jx	10
 厌氧氨氧化	yàn;iq yǎng;qy ān;qn yǎng;qy huà;rb	10
 腌制的酸菜	yān;od zhì;nd de;bu suān;yw cài;ca	10
 氧代丙二腈	yǎng;qy dài;rg bǐng;an èr;aa jīng;oo	10
@@ -19466,7 +19466,7 @@ sort: by_weight
 乙酰正丙醇	yǐ;vv xiān;ye zhèng;av bǐng;an chún;yz	10
 乙酰转移酶	yǐ;vv xiān;ye zhuǎn;iv yí;hx méi;ym	10
 乙酰组氨酸	yǐ;vv xiān;ye zǔ;sq ān;qn suān;yw	10
-异相催化剂	yì;sc xiāng;ao cuī;rv huà;rb jì;qd	10
+异相催化剂	yì;sc xiàng;ao cuī;rv huà;rb jì;qd	10
 一硝基甲苯	yī;aa xiāo;uo jī;ct jiǎ;ol běn;cb	10
 异辛酸亚铊	yì;sc xīn;lu suān;yw yà;ay tā;jb	10
 异辛酸亚锡	yì;sc xīn;lu suān;yw yà;ay xī;jw	10
@@ -20200,7 +20200,7 @@ sort: by_weight
 蓖麻油脂肪酸	bì;cb má;ga yóu;dy zhī;oo fáng;of suān;yw	10
 铋镁碳酸氢钠	bì;jb měi;jd tàn;uh suān;yw qīng;qj nà;jn	10
 比浓对数黏度	bǐ;bb nóng;dy duì;yc shù;mw nián;hv dù;gy	10
-吡效隆调吡脲	bǐ;kb xiào;ww lóng;eu diào;yk bǐ;kb niào;ou	10
+吡效隆调吡脲	bǐ;kb xiào;ww lóng;eu tiáo;yk bǐ;kb niào;ou	10
 必需微量元素	bì;xp xū;ye wēi;rj liàng;ol yuán;aw sù;fx	10
 必需脂脂肪酸	bì;xp xū;ye zhī;oo zhī;oo fáng;of suān;yw	10
 铋杂环茂二烯	bì;jb zá;ja huán;wb mào;cg èr;aa xī;hj	10
@@ -20533,7 +20533,7 @@ sort: by_weight
 单糖基环糊精	dān;bu táng;mk jī;ct huán;wb hú;mo jīng;mo	10
 单体蛋白质类	dān;bu tǐ;rb dàn;zi bái;po zhì;ib lèi;md	10
 单同位素元素	dān;bu tóng;kk wèi;rl sù;fx yuán;aw sù;fx	10
-单相分散系统	dān;bu xiàng;ao fēn;bd sǎn;cw xì;px tǒng;sy	10
+单相分散系统	dān;bu xiàng;ao fēn;bd sàn;cw xì;px tǒng;sy	10
 单斜晶系矿物	dān;bu xié;rd jīng;oo xì;px kuàng;ug wù;nw	10
 单盐酸氟西泮	dān;bu yán;tm suān;yw fú;qf xī;ak pàn;db	10
 氮氧化物排放	dàn;qh yǎng;qy huà;rb wù;nw pái;ff fàng;fw	10
@@ -20839,7 +20839,7 @@ sort: by_weight
 多索茶碱冻干	duō;xx suǒ;ux chá;cm jiǎn;uk dòng;dd gān;au	10
 多索茶碱颗粒	duō;xx suǒ;ux chá;cm jiǎn;uk kē;gy lì;ml	10
 多维乳酸菌散	duō;xx wéi;sv rǔ;vv suān;yw jūn;ch sàn;cw	10
-多相分散体系	duō;xx xiàng;ao fēn;bd sǎn;cw tǐ;rb xì;px	10
+多相分散体系	duō;xx xiàng;ao fēn;bd sàn;cw tǐ;rb xì;px	10
 多相离子平衡	duō;xx xiàng;ao lí;wn zǐ;la píng;au héng;rd	10
 惰性气体原子	duò;xo xìng;xu qì;pv tǐ;rb yuán;ix zǐ;la	10
 多元醇磷酸脂	duō;xx yuán;aw chún;yz lín;uf suān;yw zhī;oo	10
@@ -22307,8 +22307,8 @@ sort: by_weight
 呼吸通路滤器	hū;kh xī;kj tōng;zy lù;zk lǜ;dx qì;xx	10
 互作核糖核酸	hù;ah zuò;rv hé;ar táng;mk hé;ar suān;yw	10
 花粉超敏反应	huā;cb fěn;mf chāo;tk mǐn;pw fǎn;iy yìng;ga	10
-花岗岩工人肺	huā;cb gǎng;ux yán;uu gōng;aa rén;pn fèi;oj	10
-花岗岩型铀矿	huā;cb gǎng;ux yán;uu xíng;kt yóu;jy kuàng;ug	10
+花岗岩工人肺	huā;cb gāng;ux yán;uu gōng;aa rén;pn fèi;oj	10
+花岗岩型铀矿	huā;cb gāng;ux yán;uu xíng;kt yóu;jy kuàng;ug	10
 花冠状白内障	huā;cb guān;bc zhuàng;lq bái;po nèi;kr zhàng;eu	10
 花结形成细胞	huā;cb jié;sk xíng;kp chéng;gv xì;st bāo;ob	10
 花葵素葡糖苷	huā;cb kuí;ct sù;fx pú;cf táng;mk gān;cg	10
@@ -23116,7 +23116,7 @@ sort: by_weight
 胶态二氧化硅	jiāo;of tài;tx èr;aa yǎng;qy huà;rb guī;ut	10
 焦碳酸二甲酯	jiāo;rh tàn;uh suān;yw èr;aa jiǎ;ol zhǐ;yo	10
 焦碳酸二乙酯	jiāo;rh tàn;uh suān;yw èr;aa yǐ;vv zhǐ;yo	10
-胶体分散系统	jiāo;of tǐ;rb fēn;bd sǎn;cw xì;px tǒng;sy	10
+胶体分散系统	jiāo;of tǐ;rb fēn;bd sàn;cw xì;px tǒng;sy	10
 胶体酒石酸铋	jiāo;of tǐ;rb jiǔ;dy shí;ak suān;yw bì;jb	10
 交替性内斜视	jiāo;wf tì;fo xìng;xu nèi;kr xié;rd shì;pj	10
 交替性外斜视	jiāo;wf tì;fo xìng;xu wài;xb xié;rd shì;pj	10
@@ -24749,7 +24749,7 @@ sort: by_weight
 逆行轴突运输	nì;zn xíng;rd zhóu;iy tū;bq yùn;zy shū;id	10
 黏蛋白性脱发	nián;hv dàn;zi bái;po xìng;xu tuō;ox fà;fy	10
 黏度法聚合度	nián;hv dù;gy fǎ;dq jù;eu hé;rk dù;gy	10
-黏合剂分散剂	nián;hv hé;rk jì;qd fēn;bd sǎn;cw jì;qd	10
+黏合剂分散剂	nián;hv hé;rk jì;qd fēn;bd sàn;cw jì;qd	10
 黏膜免疫系统	nián;hv mó;od miǎn;de yì;bu xì;px tǒng;sy	10
 黏膜情况良好	nián;hv mó;od qíng;xo kuàng;dx liáng;dg hǎo;nz	10
 黏膜上皮细胞	nián;hv mó;od shàng;ba pí;py xì;st bāo;ob	10
@@ -24773,7 +24773,7 @@ sort: by_weight
 尿苷磷酸钠盐	niào;uu gān;cg lín;uf suān;yw nà;jn yán;tm	10
 鸟苷磷酸钠盐	niǎo;na gān;cg lín;uf suān;yw nà;jn yán;tm	10
 尿黑色素测定	niào;uu hēi;lh sè;db sù;fx cè;dd dìng;bz	10
-尿红细胞位相	niào;uu hóng;sg xì;st bāo;ob wèi;rl xiāng;ao	10
+尿红细胞位相	niào;uu hóng;sg xì;st bāo;ob wèi;rl xiàng;ao	10
 脲基甲酸乙酯	niào;ou jī;ct jiǎ;ol suān;yw yǐ;vv zhǐ;yo	10
 脲嘧啶替加氟	niào;ou mì;ku dìng;kz tì;fo jiā;lk fú;qf	10
 尿嘧啶替加氟	niào;uu mì;ku dìng;kz tì;fo jiā;lk fú;qf	10
@@ -26091,11 +26091,11 @@ sort: by_weight
 双脱氢道益酸	shuāng;yy tuō;ox qīng;qj dào;zz yì;bm suān;yw	10
 双烯加成反应	shuāng;yy xī;hj jiā;lk chéng;gv fǎn;iy yìng;ga	10
 双向扩散试验	shuāng;yy xiàng;pk kuò;fg sàn;cw shì;yg yàn;mq	10
-双相气道正压	shuāng;yy xiāng;ao qì;pv dào;zz zhèng;av yā;id	10
-双相情感障碍	shuāng;yy xiāng;ao qíng;xo gǎn;gx zhàng;eu ài;uc	10
-双相心境障碍	shuāng;yy xiāng;ao xīn;dd jìng;te zhàng;eu ài;uc	10
-双相障碍患者	shuāng;yy xiāng;ao zhàng;eu ài;uc huàn;ix zhě;lo	10
-双相障碍治疗	shuāng;yy xiāng;ao zhàng;eu ài;uc zhì;dk liáo;bl	10
+双相气道正压	shuāng;yy xiàng;ao qì;pv dào;zz zhèng;av yā;id	10
+双相情感障碍	shuāng;yy xiàng;ao qíng;xo gǎn;gx zhàng;eu ài;uc	10
+双相心境障碍	shuāng;yy xiàng;ao xīn;dd jìng;te zhàng;eu ài;uc	10
+双相障碍患者	shuāng;yy xiàng;ao zhàng;eu ài;uc huàn;ix zhě;lo	10
+双相障碍治疗	shuāng;yy xiàng;ao zhàng;eu ài;uc zhì;dk liáo;bl	10
 双硝基苯基脲	shuāng;yy xiāo;uo jī;ct běn;cb jī;ct niào;ou	10
 双亚苄基丙酮	shuāng;yy yà;ay biàn;cb jī;ct bǐng;an tóng;yk	10
 双眼矫正视力	shuāng;yy yǎn;og jiǎo;ul zhèng;av shì;pj lì;vp	10
@@ -26105,7 +26105,7 @@ sort: by_weight
 双眼视象融合	shuāng;yy yǎn;og shì;pj xiàng;du róng;gi hé;rk	10
 双眼运动疾患	shuāng;yy yǎn;og yùn;zy dòng;yl jí;bu huàn;ix	10
 双氧基阳离子	shuāng;yy yǎng;qy jī;ct yáng;eo lí;wn zǐ;la	10
-双液法调剖剂	shuāng;yy yè;dw fǎ;dq diào;yk pōu;ld jì;qd	12
+双液法调剖剂	shuāng;yy yè;dw fǎ;dq tiáo;yk pōu;ld jì;qd	12
 双叶型机械瓣	shuāng;yy yè;ku xíng;kt jī;aj xiè;ac bàn;xg	10
 双叶状种植体	shuāng;yy yè;ku zhuàng;lq zhòng;hv zhí;aq tǐ;rb	10
 双乙酸代邻氨	shuāng;yy yǐ;vv suān;yw dài;rg lín;re ān;qn	10
@@ -27959,7 +27959,7 @@ sort: by_weight
 药物的安全性	yào;cu wù;nw de;bu ān;bn quán;rw xìng;xu	10
 药物的副作用	yào;cu wù;nw de;bu fù;ad zuò;rv yòng;kf	10
 药物毒副作用	yào;cu wù;nw dú;fm fù;ad zuò;rv yòng;kf	10
-药物分散度大	yào;cu wù;nw fēn;bd sǎn;cw dù;gy dà;ar	10
+药物分散度大	yào;cu wù;nw fēn;bd sàn;cw dù;gy dà;ar	10
 药物过敏反应	yào;cu wù;nw guò;zc mǐn;pw fǎn;iy yìng;ga	10
 药物过敏试验	yào;cu wù;nw guò;zc mǐn;pw shì;yg yàn;mq	10
 药物基因组学	yào;cu wù;nw jī;ct yīn;wd zǔ;sq xué;xz	10
@@ -28485,7 +28485,7 @@ sort: by_weight
 油溶性抗氧剂	yóu;dy róng;dg xìng;xu kàng;fj yǎng;qy jì;qd	10
 右上颌颊沟区	yòu;uk shàng;ba hé;ry jiá;jy gōu;dg qū;kx	10
 右上颌结节区	yòu;uk shàng;ba hé;ry jié;sk jié;ce qū;kx	10
-右上颊系带区	yòu;uk shàng;ba jiá;jy jì;px dài;cj qū;kx	10
+右上颊系带区	yòu;uk shàng;ba jiá;jy xì;px dài;cj qū;kx	10
 右室异常肌束	yòu;uk shì;bt yì;sc cháng;xj jī;oj shù;gr	10
 右手的无名指	yòu;uk shǒu;pf de;bu wú;ay míng;xk zhǐ;fo	10
 右束传导阻滞	yòu;uk shù;gr chuán;rv dǎo;sc zǔ;eq zhì;dj	10
@@ -28498,7 +28498,7 @@ sort: by_weight
 油酸单甘油酯	yóu;dy suān;yw dān;bu gān;ca yóu;dy zhǐ;yo	10
 油酸胆甾醇酯	yóu;dy suān;yw dǎn;od zāi;vt chún;yz zhǐ;yo	10
 油酸三乙醇胺	yóu;dy suān;yw sān;ae yǐ;vv chún;yz àn;on	10
-右下颊系带区	yòu;uk xià;ab jiá;jy jì;px dài;cj qū;kx	10
+右下颊系带区	yòu;uk xià;ab jiá;jy xì;px dài;cj qū;kx	10
 有效氯指示卡	yǒu;uo xiào;ww lǜ;qu zhǐ;fo shì;ex kǎ;ub	10
 右心室跨壁压	yòu;uk xīn;dd shì;bt kuà;zk bì;ut yā;id	10
 右心室双出口	yòu;uk xīn;dd shì;bt shuāng;yy chū;uu kǒu;la	10
@@ -28983,7 +28983,7 @@ sort: by_weight
 左上颌结节区	zuǒ;ug shàng;ba hé;ry jié;sk jié;ce qū;kx	10
 左室辅助搏动	zuǒ;ug shì;bt fǔ;if zhù;ql bó;fc dòng;yl	10
 左室射血分数	zuǒ;ug shì;bt shè;uc xuè;pm fēn;bd shù;mw	10
-左下颊系带区	zuǒ;ug xià;ab jiá;jy jì;px dài;cj qū;kx	10
+左下颊系带区	zuǒ;ug xià;ab jiá;jy xì;px dài;cj qū;kx	10
 左心室跨壁压	zuǒ;ug xīn;dd shì;bt kuà;zk bì;ut yā;id	10
 左心室双出口	zuǒ;ug xīn;dd shì;bt shuāng;yy chū;uu kǒu;la	10
 左旋氨氯地平	zuǒ;ug xuán;fz ān;qn lǜ;qu dì;ty píng;au	10
@@ -29601,7 +29601,7 @@ sort: by_weight
 尺侧副韧带断裂	chǐ;un cè;rd fù;ad rèn;wd dài;cj duàn;vt liè;dy	10
 尺寸排除色谱法	chǐ;un cùn;ud pái;ff chú;em sè;db pǔ;yo fǎ;dq	10
 尺寸排阻色谱法	chǐ;un cùn;ud pái;ff zǔ;eq sè;db pǔ;yo fǎ;dq	10
-迟发相变态反应	chí;zi fā;fy xiāng;ao biàn;wy tài;tx fǎn;iy yìng;ga	10
+迟发相变态反应	chí;zi fā;fy xiàng;ao biàn;wy tài;tx fǎn;iy yìng;ga	10
 迟发相哮喘反应	chí;zi fā;fy xiāng;ao xiào;kz chuǎn;ke fǎn;iy yìng;ga	10
 迟发性成骨不全	chí;zi fā;fy xìng;xu chéng;gv gǔ;go bù;ab quán;rw	10
 迟发型皮肤反应	chí;zi fà;fy xíng;kt pí;py fū;of fǎn;iy yìng;ga	10
@@ -30296,7 +30296,7 @@ sort: by_weight
 反式十八碳烯酸	fǎn;iy shì;gg shí;al bā;pn tàn;uh xī;hj suān;yw	10
 范斯莱克测定法	fàn;cv sī;ct lái;cl kè;ux cè;dd dìng;bz fǎ;dq	10
 钒钛磁铁矿矿床	fán;jf tài;jt cí;uy tiě;jf kuàng;ug kuàng;ug chuáng;ga	10
-反相分配色谱法	fǎn;iy xiāng;ao fēn;bd pèi;yj sè;db pǔ;yo fǎ;dq	10
+反相分配色谱法	fǎn;iy xiàng;ao fēn;bd pèi;yj sè;db pǔ;yo fǎ;dq	10
 翻修膝关节假体	fān;mx xiū;rp xī;ou guān;bt jié;ce jiǎ;ry tǐ;rb	10
 翻修型股骨直柄	fān;mx xiū;rp xíng;kt gǔ;ou gǔ;go zhí;uq bǐng;an	10
 反义寡核苷酸类	fǎn;iy yì;dx guǎ;bf hé;ar gān;cg suān;yw lèi;md	10
@@ -30622,8 +30622,6 @@ sort: by_weight
 氟铀碳钾钇氧铀	fú;qf yóu;jy tàn;uh jiǎ;jj yǐ;jv yǎng;qy yóu;jy	10
 腐殖质碳酸盐土	fǔ;gr zhí;dq zhì;ib tàn;uh suān;yw yán;tm tǔ;ua	10
 伽玛刀放射外科	gā;rk mǎ;wm dāo;vp fàng;fw shè;uc wài;xb kē;hd	10
-钙调钙蛋白系统	gài;jg diào;yk gài;jg dàn;zi bái;po xì;px tǒng;sy	10
-钙调神经磷酸酶	gài;jg diào;yk shén;pu jīng;sj lín;uf suān;yw méi;ym	10
 钙二醇单加氧酶	gài;jg èr;aa chún;yz dān;bu jiā;lk yǎng;qy méi;ym	10
 盖格米勒二氏区	gài;ym gé;ak mǐ;ba lè;cl èr;aa shì;pv qū;kx	10
 钙磷脂结合蛋白	gài;jg lín;uf zhī;oo jié;sk hé;rk dàn;zi bái;po	10
@@ -30631,6 +30629,8 @@ sort: by_weight
 盖森纤维蛋白原	gài;ym sēn;aa xiān;sq wéi;sv dàn;zi bái;po yuán;ix	10
 改善胰岛素抵抗	gǎi;jw shàn;yk yí;oy dǎo;nu sù;fx dǐ;fu kàng;fj	10
 盖斯热加和定律	gài;ym sī;ct rè;fh jiā;lk hé;hk dìng;bz lǜ;ry	10
+钙调钙蛋白系统	gài;jg tiáo;yk gài;jg dàn;zi bái;po xì;px tǒng;sy	10
+钙调神经磷酸酶	gài;jg tiáo;yk shén;pu jīng;sj lín;uf suān;yw méi;ym	10
 改性氨基甲酸酯	gǎi;jw xìng;xu ān;qn jī;ct jiǎ;ol suān;yw zhǐ;yo	10
 改性变性纤维素	gǎi;jw xìng;xu biàn;wy xìng;xu xiān;sq wéi;sv sù;fx	10
 钙依赖性调节剂	gài;jg yī;ry lài;ub xìng;xu tiáo;yk jié;ce jì;qd	10
@@ -32524,7 +32524,7 @@ sort: by_weight
 心浊音界无扩大	xīn;dd zhuó;di yīn;lo jiè;tj wú;ay kuò;fg dà;ar	10
 性病支原体检测	xìng;xu bìng;bn zhī;uy yuán;ix tǐ;rb jiǎn;aq cè;dd	10
 性高潮功能障碍	xìng;xu gāo;wk cháo;do gōng;gl néng;sb zhàng;eu ài;uc	10
-性偏好多相障碍	xìng;xu piān;rc hǎo;nz duō;xx xiàng;ao zhàng;eu ài;uc	10
+性偏好多相障碍	xìng;xu piān;rc hào;nz duō;xx xiàng;ao zhàng;eu ài;uc	10
 行为观察和治疗	xíng;rd wéi;ld guān;yj chá;bu hé;hk zhì;dk liáo;bl	10
 性心理发育障碍	xìng;xu xīn;dd lǐ;wl fā;fy yù;wo zhàng;eu ài;uc	10
 星状自发性假瘢	xīng;ou zhuàng;lq zì;po fā;fy xìng;xu jiǎ;ry bān;bu	10

@@ -647,6 +647,7 @@ sort: by_weight
 吊钟	diào;kj zhōng;jv	79
 碟贝	dié;ua bèi;kr	79
 蝶参	dié;ia cān;sp	52
+螲蟷	dié;it dāng;it	88
 蝶豆	dié;ia dòu;ab	95
 蝶蝠	dié;ia fú;it	88
 蝶兰	dié;ia lán;bs	66
@@ -1677,7 +1678,7 @@ sort: by_weight
 巨猿	jù;kk yuán;qy	97
 巨藻	jù;kk zǎo;ca	66
 巨竹	jù;kk zhú;gg	78
-卷柏	juàn;jv bǎi;ab	132
+卷柏	juǎn;jv bǎi;ab	132
 绢蝶	juàn;so dié;ia	95
 卷蛾	juǎn;jv é;iw	82
 绢蛾	juàn;so é;iw	59
@@ -3464,7 +3465,7 @@ sort: by_weight
 膝螨	xī;ou mǎn;il	83
 觿茅	xī;dk máo;cm	76
 希鹛	xī;xj méi;un	76
-菥蓂	xī;ct míng;cl	88
+菥蓂	xī;ct mì;cl	88
 犀貘	xī;un mò;vd	84
 犀鸟	xī;un niǎo;na	124
 犀牛	xī;un niú;pu	87
@@ -4264,7 +4265,6 @@ sort: by_weight
 脂鲿	zhī;oo cháng;yy	61
 直翅	zhí;uq chì;vx	173
 雉鹑	zhì;uv chún;wn	97
-螲蟷	zhì;it dāng;it	88
 织蛾	zhī;sv é;iw	71
 痣蛾	zhì;bx é;iw	55
 雉鸻	zhì;uv héng;rn	81
@@ -5972,7 +5972,7 @@ sort: by_weight
 长颈鹿	cháng;pn jǐng;jy lù;gb	1
 长颈鳗	cháng;pn jǐng;jy mán;yy	5
 长颈霉	cháng;pn jǐng;jy méi;ym	7
-长卷蛾	cháng;pn juàn;jv é;iw	7
+长卷蛾	cháng;pn juǎn;jv é;iw	7
 长蕨藓	cháng;pn jué;cq xiǎn;cy	5
 长颏鳂	cháng;pn kē;wy wēi;yy	8
 长鬣蜥	cháng;pn liè;ev xī;it	248
@@ -6805,6 +6805,7 @@ sort: by_weight
 大电鲼	dà;ar diàn;ov fèn;yb	5
 大点鳟	dà;ar diǎn;vh zūn;yc	76
 大雕鸮	dà;ar diāo;kv xiāo;kn	279
+大螲蟷	dà;ar dié;it dāng;it	117
 大丁草	dà;ar dīng;al cǎo;cu	351
 大兜虫	dà;ar dōu;pe chóng;vd	446
 大豆蔻	dà;ar dòu;ab kòu;cy	2
@@ -6929,7 +6930,7 @@ sort: by_weight
 达卷蛾	dá;zd juǎn;jv é;iw	5
 大卷耳	dà;ar juàn;jv ěr;ol	141
 大鹃鵙	dà;ar juān;kn jú;bn	171
-大卷尾	dà;ar juàn;jv wěi;um	360
+大卷尾	dà;ar juǎn;jv wěi;um	360
 大绢藓	dà;ar juàn;so xiǎn;cy	76
 大蕨藓	dà;ar jué;cq xiǎn;cy	144
 大孔鳝	dà;ar kǒng;zv shàn;yk	5
@@ -7219,7 +7220,6 @@ sort: by_weight
 大爪草	dà;ar zhǎo;in cǎo;cu	153
 大针茅	dà;ar zhēn;ju máo;cm	144
 大榛子	dà;ar zhēn;ah zi;la	369
-大螲蟷	dà;ar zhì;it dāng;it	117
 大指𬶮	dà;ar zhǐ;fo xǐ;yk	6
 大钟花	dà;ar zhōng;jv huā;cb	189
 大皱蝽	dà;ar zhòu;dp chūn;io	50
@@ -7339,7 +7339,6 @@ sort: by_weight
 淡水鱼	dàn;dh shuǐ;ln yú;da	603
 单体菌	dān;bu tǐ;rb jūn;ch	5
 弹头螺	dàn;gu tóu;dd luó;ix	248
-弹涂鱼	dàn;gu tú;dm yú;da	165
 单吻鱼	dān;bu wěn;kw yú;da	50
 丹霞兰	dān;kd xiá;yy lán;bs	4
 单线鳚	dān;bu xiàn;sj wèi;yc	6
@@ -8558,7 +8557,7 @@ sort: by_weight
 蜂腰榕	fēng;if yāo;on róng;ag	230
 风夜蛾	fēng;jx yè;ww é;iw	4
 枫叶龟	fēng;af yè;ku guī;dd	212
-缝叶莺	fèng;sf yè;ku yīng;cn	333
+缝叶莺	féng;sf yè;ku yīng;cn	333
 封印木	fēng;tc yìn;pe mù;ur	16
 丰祐菌	fēng;sl yòu;pk jūn;ch	4
 蜂鼬鳚	fēng;if yòu;jy wèi;yc	7
@@ -8926,7 +8925,7 @@ sort: by_weight
 格特蛤	gé;ak tè;nc há;ik	5
 葛万藻	gé;cr wàn;av zǎo;ca	4
 格西龙	gé;ak xī;ak lóng;yp	7
-葛仙米	gé;cr xiān;ru mǐ;ba	6
+葛仙米	gě;cr xiān;ru mǐ;ba	6
 革蟹蛛	gé;cu xiè;di zhū;iw	4
 革叶荠	gé;cu yè;ku jì;cq	12
 隔贻贝	gé;eg yí;bk bèi;kr	7
@@ -9561,7 +9560,7 @@ sort: by_weight
 海盘车	hǎi;dm pán;vm chē;au	6
 海盘虫	hǎi;dm pán;vm chóng;vd	5
 海蓬子	hǎi;dm péng;cf zǐ;la	266
-海螵蛸	hǎi;dm piāo;iu shāo;io	6
+海螵蛸	hǎi;dm piāo;iu xiāo;io	6
 海葡萄	hǎi;dm pú;cf tao;cf	558
 亥普衣	hài;wr pǔ;bo yī;wy	6
 海麒麟	hǎi;dm qí;gb lín;gf	400
@@ -9890,7 +9889,7 @@ sort: by_weight
 黑角鱼	hēi;lh jiǎo;dy yú;da	93
 黑颈鹤	hēi;lh jǐng;jy hè;bn	204
 黑鹃鵙	hēi;lh juān;kn jú;bn	55
-黑卷尾	hēi;lh juàn;jv wěi;um	243
+黑卷尾	hēi;lh juǎn;jv wěi;um	243
 黑爵床	hēi;lh jué;vc chuáng;ga	7
 黑壳楠	hēi;lh ké;tj nán;ag	310
 黑孔菌	hēi;lh kǒng;zv jūn;ch	7
@@ -10655,7 +10654,7 @@ sort: by_weight
 黄荆条	huáng;cb jīng;cd tiáo;wa	225
 黄猄蚁	huáng;cb jīng;qx yǐ;iy	20
 黄荆子	huáng;cb jīng;cd zǐ;la	212
-黄卷蛾	huáng;cb juàn;jv é;iw	5
+黄卷蛾	huáng;cb juǎn;jv é;iw	5
 黄孔菌	huáng;cb kǒng;zv jūn;ch	7
 黄梨木	huáng;cb lí;ha mù;ur	10
 黄连木	huáng;cb lián;zi mù;ur	12
@@ -12115,7 +12114,7 @@ sort: by_weight
 锯足蛛	jù;jg zú;kz zhū;iw	4
 巨嘴龙	jù;kk zuǐ;ky lóng;yp	7
 巨嘴鸟	jù;kk zuǐ;ky niǎo;na	8
-卷柏藓	juàn;jv bǎi;ab xiǎn;cy	16
+卷柏藓	juǎn;jv bǎi;ab xiǎn;cy	16
 绢斑蝶	juàn;so bān;ww dié;ia	6
 卷瓣兰	juǎn;jv bàn;xg lán;bs	441
 卷胞壳	juǎn;jv bāo;ob ké;tj	6
@@ -12137,19 +12136,19 @@ sort: by_weight
 卷石蝇	juǎn;jv shí;ak yíng;id	18
 卷水螟	juǎn;jv shuǐ;ln míng;il	4
 绢丝藻	juàn;so sī;sa zǎo;ca	8
-卷尾猴	juàn;jv wěi;um hóu;qu	7
-卷尾蜥	juàn;jv wěi;um xī;it	6
+卷尾猴	juǎn;jv wěi;um hóu;qu	7
+卷尾蜥	juǎn;jv wěi;um xī;it	6
 卷蟹蛛	juǎn;jv xiè;di zhū;iw	7
 绢眼蝶	juàn;so yǎn;og dié;ia	5
-卷叶虫	juàn;jv yè;ku chóng;vd	76
-卷叶蛾	juàn;jv yè;ku é;iw	116
+卷叶虫	juǎn;jv yè;ku chóng;vd	76
+卷叶蛾	juǎn;jv yè;ku é;iw	116
 涓夜蛾	juān;do yè;ww é;iw	7
-卷叶甲	juàn;jv yè;ku jiǎ;ol	7
+卷叶甲	juǎn;jv yè;ku jiǎ;ol	7
 绢野螟	juàn;so yě;ly míng;il	8
 卷野螟	juǎn;jv yě;ly míng;il	6
-卷叶藓	juàn;jv yè;ku xiǎn;cy	5
-卷叶象	juàn;jv yè;ku xiàng;du	1
-卷叶蛛	juàn;jv yè;ku zhū;iw	6
+卷叶藓	juǎn;jv yè;ku xiǎn;cy	5
+卷叶象	juǎn;jv yè;ku xiàng;du	1
+卷叶蛛	juǎn;jv yè;ku zhū;iw	6
 卷枝藻	juǎn;jv zhī;av zǎo;ca	7
 卷轴螺	juàn;jv zhóu;iy luó;ix	6
 爵灯鱼	jué;vc dēng;hd yú;da	7
@@ -13435,11 +13434,11 @@ sort: by_weight
 龙溪蟹	lóng;yp xī;dd xiè;di	5
 龙隙蛛	lóng;yp xì;eo zhū;iw	7
 龙线虫	lóng;yp xiàn;sj chóng;vd	6
-龙血树	lóng;yp xiě;pm shù;ac	27
 龙兴云	lóng;yp xīng;xb yún;ag	1
 龙须菜	lóng;yp xū;py cài;ca	5
 龙须草	lóng;yp xū;py cǎo;cu	400
 龙须兰	lóng;yp xū;py lán;bs	6
+龙血树	lóng;yp xuè;pm shù;ac	27
 龙牙草	lóng;yp yá;gp cǎo;cu	310
 龙芽草	lóng;yp yá;cy cǎo;cu	258
 龙牙刺	lóng;yp yá;gp cì;ud	288
@@ -14258,7 +14257,6 @@ sort: by_weight
 眉眼蝶	méi;uo yǎn;og dié;ia	6
 美焰蛛	měi;yd yàn;hj zhū;iw	7
 美杨桐	měi;yd yáng;ap tóng;ak	6
-没药树	méi;du yào;cu shù;ac	320
 眉夜蛾	méi;uo yè;ww é;iw	6
 美叶藻	měi;yd yè;ku zǎo;ca	8
 美羽龙	měi;yd yǔ;xx lóng;yp	7
@@ -14470,6 +14468,7 @@ sort: by_weight
 魔星花	mó;gg xīng;ou huā;cb	6
 墨穴蛛	mò;lt xué;bb zhū;iw	7
 墨蚜蝇	mò;lt yá;iy yíng;id	8
+没药树	mò;du yào;cu shù;ac	320
 陌夜蛾	mò;eb yè;ww é;iw	7
 膜夜蛾	mó;od yè;ww é;iw	7
 墨指虫	mò;lt zhǐ;fo chóng;vd	1
@@ -16672,7 +16671,7 @@ sort: by_weight
 山乌桕	shān;kl wū;pa jiù;aj	320
 山西鳄	shān;kl xī;ak è;yk	5
 山西龙	shān;kl xī;ak lóng;yp	6
-山菥蓂	shān;kl xī;ct míng;cl	6
+山菥蓂	shān;kl xī;ct mì;cl	6
 山溪鲵	shān;kl xī;dd ní;ye	6
 山西兽	shān;kl xī;ak shòu;bk	7
 山香圆	shān;kl xiāng;ho yuán;wb	382
@@ -16891,7 +16890,7 @@ sort: by_weight
 圣甲虫	shèng;yt jiǎ;ol chóng;vd	251
 盛蛱蝶	shèng;im jiá;ij dié;ia	6
 绳菊石	shéng;sd jú;cm shí;ak	468
-生卷柏	shēng;pf juàn;jv bǎi;ab	117
+生卷柏	shēng;pf juǎn;jv bǎi;ab	117
 圣罗勒	shèng;yt luó;sx lè;cl	266
 笙珊瑚	shēng;vu shān;wc hú;wo	8
 生石花	shēng;pf shí;ak huā;cb	580
@@ -16999,7 +16998,7 @@ sort: by_weight
 始巨鳄	shǐ;nk jù;kk è;yk	7
 饰菊石	shì;uj jú;cm shí;ak	84
 始巨猪	shǐ;nk jù;kk zhū;qo	5
-石卷柏	shí;ak juàn;jv bǎi;ab	45
+石卷柏	shí;ak juǎn;jv bǎi;ab	45
 石决明	shí;ak jué;dg míng;oo	171
 始俊兽	shǐ;nk jùn;rw shòu;bk	8
 使君子	shǐ;rl jūn;yk zǐ;la	12
@@ -17992,6 +17991,7 @@ sort: by_weight
 弹跳虫	tán;gu tiào;zv chóng;vd	8
 弹跳鱼	tán;gu tiào;zv yú;da	91
 贪铜菌	tān;rb tóng;jk jūn;ch	8
+弹涂鱼	tán;gu tú;dm yú;da	165
 炭团菌	tàn;uh tuán;wc jūn;ch	194
 弹尾目	tán;gu wěi;um mù;we	297
 檀香树	tán;ad xiāng;ho shù;ac	315
@@ -19660,7 +19660,7 @@ sort: by_weight
 小节贝	xiǎo;lb jié;ce bèi;kr	6
 小锦藓	xiǎo;lb jǐn;jj xiǎn;cy	6
 小堇棕	xiǎo;lb jǐn;cw zōng;au	1
-小卷蛾	xiǎo;lb juàn;jv é;iw	1
+小卷蛾	xiǎo;lb juǎn;jv é;iw	1
 小蕨藓	xiǎo;lb jué;cq xiǎn;cy	7
 小柯基	xiǎo;lb kē;ak jī;ct	41
 小壳螺	xiǎo;lb ké;tj luó;ix	1
@@ -20219,7 +20219,7 @@ sort: by_weight
 旋毛虫	xuán;fz máo;pv chóng;vd	25
 旋木鹎	xuàn;fz mù;ur bēi;pn	6
 宣木瓜	xuān;bd mù;ur guā;in	310
-旋木雀	xuàn;fz mù;ur què;xv	27
+旋木雀	xuán;fz mù;ur què;xv	27
 旋啮虫	xuán;fz niè;kr chóng;vd	3
 旋鞘藻	xuán;fz qiào;co zǎo;ca	5
 旋鳃虫	xuán;fz sāi;yx chóng;vd	5
@@ -22849,7 +22849,7 @@ sort: by_weight
 阿华南蛙	ā;ek huá;ru nán;ug wā;it	1
 阿吉罗菌	ā;ek jí;tk luó;sx jūn;ch	1
 阿姬眼蝶	ā;ek jī;ni yǎn;og dié;ia	1
-阿卷叶蛛	ā;ek juàn;jv yè;ku zhū;iw	1
+阿卷叶蛛	ā;ek juǎn;jv yè;ku zhū;iw	1
 阿克寄蝇	ā;ek kè;ux jì;bk yíng;id	1
 阿克猎龙	ā;ek kè;ux liè;qo lóng;yp	1
 阿肯色龙	ā;ek kěn;vo sè;db lóng;yp	1
@@ -23068,7 +23068,7 @@ sort: by_weight
 暗纹叶蝉	àn;oo wén;sw yè;ku chán;iu	1
 安文翼龙	ān;bn wén;wx yì;xg lóng;yp	1
 鞍鰕虎鱼	ān;cn xiā;yy hǔ;hj yú;da	1
-桉小卷蛾	ān;an xiǎo;lb juàn;jv é;iw	1
+桉小卷蛾	ān;an xiǎo;lb juǎn;jv é;iw	1
 暗小皮伞	àn;oo xiǎo;lb pí;py sǎn;ru	1
 暗小叶蝉	àn;oo xiǎo;lb yè;ku chán;iu	1
 安彦须鳅	ān;bn yàn;wp xū;py qiū;yh	1
@@ -23430,7 +23430,7 @@ sort: by_weight
 白吻蛇鳗	bái;po wěn;kw shé;ib mán;yy	1
 白纹竹芋	bái;po wén;sw zhú;gg yù;cy	4
 白线章鱼	bái;po xiàn;sj zhāng;lu yú;da	6
-白小卷蛾	bái;po xiǎo;lb juàn;jv é;iw	1
+白小卷蛾	bái;po xiǎo;lb juǎn;jv é;iw	1
 白小叶蝉	bái;po xiǎo;lb yè;ku chán;iu	4
 柏小爪螨	bǎi;ab xiǎo;lb zhǎo;in mǎn;il	45
 白星宝螺	bái;po xīng;ou bǎo;by luó;ix	76
@@ -23710,7 +23710,7 @@ sort: by_weight
 薄叶灰木	báo;cc yè;ku huī;uh mù;ur	12
 薄叶荠苨	báo;cc yè;ku jì;cq nǐ;cb	11
 薄叶景天	báo;cc yè;ku jǐng;ox tiān;ad	7
-薄叶卷柏	báo;cc yè;ku juàn;jv bǎi;ab	13
+薄叶卷柏	báo;cc yè;ku juǎn;jv bǎi;ab	13
 苞叶龙胆	bāo;cb yè;ku lóng;yp dǎn;od	9
 苞叶木蓝	bāo;cb yè;ku mù;ur lán;cm	9
 薄叶青冈	báo;cc yè;ku qīng;fo gāng;kx	5
@@ -24121,14 +24121,14 @@ sort: by_weight
 糙身箱鲀	cāo;mk shēn;zc xiāng;vo tún;yt	1
 草五色梅	cǎo;cu wǔ;aw sè;db méi;am	76
 草席钟螺	cǎo;cu xí;gj zhōng;jv luó;ix	243
-草小卷蛾	cǎo;cu xiǎo;lb juàn;jv é;iw	1
+草小卷蛾	cǎo;cu xiǎo;lb juǎn;jv é;iw	1
 糙叶败酱	cāo;mk yè;ku bài;bw jiàng;ly	10
 糙叶杜鹃	cāo;mk yè;ku dù;at juān;kn	13
 草叶耳蕨	cǎo;cu yè;ku ěr;ol jué;cq	50
 糙叶花椒	cāo;mk yè;ku huā;cb jiāo;ay	9
 糙叶黄耆	cāo;mk yè;ku huáng;cb qí;lo	12
 糙叶黄芪	cāo;mk yè;ku huáng;cb qí;cu	10
-糙叶卷柏	cāo;mk yè;ku juàn;jv bǎi;ab	7
+糙叶卷柏	cāo;mk yè;ku juǎn;jv bǎi;ab	7
 糙叶毛蕨	cāo;mk yè;ku máo;pv jué;cq	7
 糙叶木蓼	cāo;mk yè;ku mù;ur liǎo;cp	7
 糙野青茅	cāo;mk yě;ly qīng;fo máo;cm	130
@@ -24220,11 +24220,11 @@ sort: by_weight
 叉尾斗鱼	chā;yd wěi;um dòu;ud yú;da	19
 叉尾蜂鸟	chā;yd wěi;um fēng;if niǎo;na	1
 叉尾海燕	chā;yd wěi;um hǎi;dm yàn;ch	1
-叉尾卷尾	chā;yd wěi;um juàn;jv wěi;um	117
+叉尾卷尾	chā;yd wěi;um juǎn;jv wěi;um	117
 叉吻鲂𫚒	chā;yd wěn;kw fáng;yf fú;yf	1
 叉犀金龟	chā;yd xī;un jīn;rb guī;dd	1
 叉线尺蛾	chā;yd xiàn;sj chǐ;un é;iw	1
-岔小卷蛾	chà;fu xiǎo;lb juàn;jv é;iw	1
+岔小卷蛾	chà;fu xiǎo;lb juǎn;jv é;iw	1
 茶肖叶甲	chá;cm xiāo;xo yè;ku jiǎ;ol	4
 叉胸花椿	chā;yd xiōng;ox huā;cb chūn;ao	1
 叉胸花蝽	chā;yd xiōng;ox huā;cb chūn;io	1
@@ -24513,7 +24513,7 @@ sort: by_weight
 长叶枸骨	cháng;pn yè;ku gǒu;aj gǔ;go	5
 长叶桂樱	cháng;pn yè;ku guì;at yīng;an	11
 长叶豇豆	cháng;pn yè;ku jiāng;dg dòu;ab	14
-长叶卷柏	cháng;pn yè;ku juàn;jv bǎi;ab	9
+长叶卷柏	cháng;pn yè;ku juǎn;jv bǎi;ab	9
 长叶芦荟	cháng;pn yè;ku lú;ch huì;cy	7
 长叶蕗蕨	cháng;pn yè;ku lù;ck jué;cq	5
 长叶毛茛	cháng;pn yè;ku máo;pv gèn;cg	7
@@ -24594,7 +24594,7 @@ sort: by_weight
 超级鹦鹉	chāo;tk jí;sj yīng;bn wǔ;gn	1
 朝井氏菌	cháo;uo jǐng;ac shì;pv jūn;ch	1
 朝鲜角龙	cháo;uo xiǎn;yy jiǎo;dy lóng;yp	1
-超小卷蛾	chāo;tk xiǎo;lb juàn;jv é;iw	1
+超小卷蛾	chāo;tk xiǎo;lb juǎn;jv é;iw	1
 巢穴蚜蝇	cháo;vg xué;bb yá;iy yíng;id	1
 朝阳翼龙	cháo;uo yáng;eo yì;xg lóng;yp	1
 车轱辘菜	chē;au gū;ig lù;ib cài;ca	144
@@ -24689,7 +24689,7 @@ sort: by_weight
 齿腿蚜蝇	chǐ;vr tuǐ;og yá;iy yíng;id	1
 赤尾噪鹛	chì;tb wěi;um zào;ka méi;un	153
 齿吻沙蚕	chǐ;vr wěn;kw shā;du cán;ti	256
-翅小卷蛾	chì;vx xiǎo;lb juàn;jv é;iw	1
+翅小卷蛾	chì;vx xiǎo;lb juǎn;jv é;iw	1
 齿胸长蝽	chǐ;vr xiōng;ox cháng;pn chūn;io	1
 齿胸天牛	chǐ;vr xiōng;ox tiān;ad niú;pu	1
 齿胸叶甲	chǐ;vr xiōng;ox yè;ku jiǎ;ol	1
@@ -24706,7 +24706,7 @@ sort: by_weight
 齿叶枇杷	chǐ;vr yè;ku pí;ab pá;ab	10
 齿叶溲疏	chǐ;vr yè;ku sōu;dy shū;vi	17
 齿叶橐吾	chǐ;vr yè;ku tuó;ga wú;wk	9
-齿叶菥蓂	chǐ;vr yè;ku xī;ct míng;cl	10
+齿叶菥蓂	chǐ;vr yè;ku xī;ct mì;cl	10
 齿缘牡蛎	chǐ;vr yuán;su mǔ;nt lì;iw	1
 齿缘摄龟	chǐ;vr yuán;su shè;fy guī;dd	194
 池沼公鱼	chí;dy zhǎo;dk gōng;bs yú;da	7
@@ -24892,7 +24892,7 @@ sort: by_weight
 刺尾鬣蜥	cì;ud wěi;um liè;ev xī;it	1
 刺尾雨燕	cì;ud wěi;um yǔ;ad yàn;ch	1
 刺鰕虎鱼	cì;ud xiā;yy hǔ;hj yú;da	1
-刺小卷蛾	cì;ud xiǎo;lb juàn;jv é;iw	1
+刺小卷蛾	cì;ud xiǎo;lb juǎn;jv é;iw	1
 刺新波鱼	cì;ud xīn;lt bō;dp yú;da	7
 刺胸猎蝽	cì;ud xiōng;ox liè;qo chūn;io	1
 刺须鲶鱼	cì;ud xū;py nián;yx yú;da	5
@@ -25019,7 +25019,6 @@ sort: by_weight
 大刺儿菜	dà;ar cì;ud ér;pv cài;ca	50
 大刺蛇尾	dà;ar cì;ud shé;ib wěi;um	1
 鞑靼忍冬	dá;cd dá;cd rěn;dx dōng;wd	117
-大弹涂鱼	dà;ar dàn;gu tú;dm yú;da	11
 大刀螳螂	dà;ar dāo;vp táng;it láng;ie	1
 大岛章鱼	dà;ar dǎo;nu zhāng;lu yú;da	7
 大地老虎	dà;ar dì;ty lǎo;lb hǔ;hj	4
@@ -25177,6 +25176,7 @@ sort: by_weight
 大湿原藓	dà;ar shī;dy yuán;ix xiǎn;cy	1
 大树杜鹃	dà;ar shù;ac dù;at juān;kn	320
 大穗苔草	dà;ar suì;hx tái;ck cǎo;cu	1
+大弹涂鱼	dà;ar tán;gu tú;dm yú;da	11
 大头飞鱼	dà;ar tóu;dd fēi;vd yú;da	5
 大头海蛇	dà;ar tóu;dd hǎi;dm shé;ib	1
 大头泥蜂	dà;ar tóu;dd ní;db fēng;if	1
@@ -25273,7 +25273,7 @@ sort: by_weight
 大叶金牛	dà;ar yè;ku jīn;rb niú;pu	1
 大叶金腰	dà;ar yè;ku jīn;rb yāo;on	1
 大叶榉树	dà;ar yè;ku jǔ;af shù;ac	5
-大叶卷柏	dà;ar yè;ku juàn;jv bǎi;ab	1
+大叶卷柏	dà;ar yè;ku juǎn;jv bǎi;ab	1
 大叶决明	dà;ar yè;ku jué;dg míng;oo	1
 大叶苦茶	dà;ar yè;ku kǔ;cg chá;cm	8
 大叶苦柯	dà;ar yè;ku kǔ;cg kē;ak	1
@@ -25386,7 +25386,7 @@ sort: by_weight
 带纹赤蛇	dài;cj wén;sw chì;tb shé;ib	1
 带纹狗鱼	dài;cj wén;sw gǒu;qj yú;da	6
 带𫚥虎鱼	dài;cj xiā;yy hǔ;hj yú;da	7
-带小卷蛾	dài;cj xiǎo;lb juàn;jv é;iw	1
+带小卷蛾	dài;cj xiǎo;lb juǎn;jv é;iw	1
 带叶兜兰	dài;cj yè;ku dōu;pe lán;bs	99
 单奥甲螨	dān;bu ào;pd jiǎ;ol mǎn;il	1
 单胞锈菌	dān;bu bāo;ob xiù;jn jūn;ch	1
@@ -25561,7 +25561,7 @@ sort: by_weight
 帝翁戎螺	dì;wj wēng;gx róng;gu luó;ix	1
 迪喜弄蝶	dí;zy xǐ;tk nòng;wc dié;ia	1
 地相手蟹	dì;ty xiāng;ao shǒu;pf xiè;di	1
-迪小卷蛾	dí;zy xiǎo;lb juàn;jv é;iw	1
+迪小卷蛾	dí;zy xiǎo;lb juǎn;jv é;iw	1
 地衣芽胞	dì;ty yī;wy yá;cy bāo;ob	50
 地硬毛鼠	dì;ty yìng;ug máo;pv shǔ;jv	1
 地涌金莲	dì;ty yǒng;dy jīn;rb lián;ci	13
@@ -25650,7 +25650,7 @@ sort: by_weight
 顶切叶蚁	dǐng;dy qiè;qd yè;ku yǐ;iy	1
 丁香杜鹃	dīng;al xiāng;ho dù;at juān;kn	153
 丁香天蛾	dīng;al xiāng;ho tiān;ad é;iw	130
-顶小卷蛾	dǐng;dy xiǎo;lb juàn;jv é;iw	1
+顶小卷蛾	dǐng;dy xiǎo;lb juǎn;jv é;iw	1
 丁字灰蝶	dīng;al zì;bz huī;uh dié;ia	1
 冬孢菌纲	dōng;wd bāo;zb jūn;ch gāng;sx	4
 动孢囊菌	dòng;yl bāo;zb náng;gy jūn;ch	1
@@ -25717,7 +25717,7 @@ sort: by_weight
 兜唇石斛	dōu;pe chún;ik shí;ak hú;dd	76
 豆大蓟马	dòu;ab dà;ar jì;cd mǎ;va	52
 豆荚野螟	dòu;ab jiá;cj yě;ly míng;il	99
-豆卷叶螟	dòu;ab juàn;jv yè;ku míng;il	50
+豆卷叶螟	dòu;ab juǎn;jv yè;ku míng;il	50
 豆科绿肥	dòu;ab kē;hd lǜ;su féi;ob	117
 豆科植物	dòu;ab kē;hd zhí;aq wù;nw	97
 斗毛眼蝶	dòu;ud máo;pv yǎn;og dié;ia	76
@@ -25727,7 +25727,7 @@ sort: by_weight
 豆食心虫	dòu;ab shí;rg xīn;dd chóng;vd	1
 豆纹尺蛾	dòu;ab wén;sw chǐ;un é;iw	171
 斗吻角龙	dòu;ud wěn;kw jiǎo;dy lóng;yp	1
-豆小卷蛾	dòu;ab xiǎo;lb juàn;jv é;iw	1
+豆小卷蛾	dòu;ab xiǎo;lb juǎn;jv é;iw	1
 豆肖叶甲	dòu;ab xiāo;xo yè;ku jiǎ;ol	1
 豆形拳蟹	dòu;ab xíng;kp quán;ju xiè;di	1
 陡胸瓢虫	dǒu;ez xiōng;ox piáo;xg chóng;vd	1
@@ -25911,7 +25911,7 @@ sort: by_weight
 短线脂鲤	duǎn;ub xiàn;sj zhī;oo lǐ;yl	1
 断线脂鲤	duàn;vt xiàn;sj zhī;oo lǐ;yl	1
 短腺脂鲤	duǎn;ub xiàn;ou zhī;oo lǐ;yl	1
-端小卷蛾	duān;le xiǎo;lb juàn;jv é;iw	1
+端小卷蛾	duān;le xiǎo;lb juǎn;jv é;iw	1
 短胸姬蜂	duǎn;ub xiōng;ox jī;ni fēng;if	1
 短胸叶蝉	duǎn;ub xiōng;ox yè;ku chán;iu	1
 短须弓鱼	duǎn;ub xū;py gōng;vv yú;da	5
@@ -26008,7 +26008,7 @@ sort: by_weight
 钝叶黄檀	dùn;jt yè;ku huáng;cb tán;ad	31
 钝叶菹草	dùn;jt yè;ku jū;cq cǎo;cu	15
 盾叶苣苔	dùn;io yè;ku jù;cj tái;ck	5
-钝叶卷柏	dùn;jt yè;ku juàn;jv bǎi;ab	9
+钝叶卷柏	dùn;jt yè;ku juǎn;jv bǎi;ab	9
 钝叶绢藓	dùn;jt yè;ku juàn;so xiǎn;cy	7
 钝叶毛兰	dùn;jt yè;ku máo;pv lán;bs	7
 钝叶蒲桃	dùn;jt yè;ku pú;cf táo;av	9
@@ -26152,7 +26152,7 @@ sort: by_weight
 二段海鞘	èr;aa duàn;pu hǎi;dm qiào;co	1
 二峨苔草	èr;aa é;uw tái;ck cǎo;cu	1
 洱海弓鱼	ěr;de hǎi;dm gōng;vv yú;da	22
-耳基卷柏	ěr;ol jī;ct juàn;jv bǎi;ab	76
+耳基卷柏	ěr;ol jī;ct juǎn;jv bǎi;ab	76
 耳孔甲鲶	ěr;ol kǒng;zv jiǎ;ol nián;yx	1
 耳孔蜈蚣	ěr;ol kǒng;zv wú;it gōng;ig	1
 二棱大麦	èr;aa léng;aw dà;ar mài;fw	230
@@ -26169,7 +26169,7 @@ sort: by_weight
 二尾蛱蝶	èr;aa wěi;um jiá;ij dié;ia	189
 二尾舟蛾	èr;aa wěi;um zhōu;pd é;iw	162
 耳纹珊瑚	ěr;ol wén;sw shān;wc hú;wo	1
-二形卷柏	èr;aa xíng;kp juàn;jv bǎi;ab	76
+二形卷柏	èr;aa xíng;kp juǎn;jv bǎi;ab	76
 二星网蛾	èr;aa xīng;ou wǎng;kx é;iw	1
 二星叶蝉	èr;aa xīng;ou yè;ku chán;iu	1
 二星舟蛾	èr;aa xīng;ou zhōu;pd é;iw	1
@@ -26196,7 +26196,7 @@ sort: by_weight
 法蜂麻蝇	fǎ;dq fēng;if má;ga yíng;id	1
 发秆嵩草	fā;fy gǎn;hg sōng;uk cǎo;cu	50
 发秆苔草	fā;fy gǎn;hg tái;ck cǎo;cu	12
-发冠卷尾	fà;fy guān;bc juàn;jv wěi;um	320
+发冠卷尾	fà;fy guān;bc juǎn;jv wěi;um	320
 发光动物	fā;fy guāng;xe dòng;yl wù;nw	76
 发光柔鱼	fā;fy guāng;xe róu;ma yú;da	5
 发光细菌	fā;fy guāng;xe xì;st jūn;ch	243
@@ -26315,7 +26315,7 @@ sort: by_weight
 肥尾跳鼠	féi;ob wěi;um tiào;zv shǔ;jv	1
 肺吸虫病	fèi;oj xī;kj chóng;vd bìng;bn	13
 斐小飞鱼	fěi;fw xiǎo;lb fēi;vd yú;da	8
-菲小卷蛾	fēi;cf xiǎo;lb juàn;jv é;iw	1
+菲小卷蛾	fēi;cf xiǎo;lb juǎn;jv é;iw	1
 绯胸鹦鹉	fēi;sf xiōng;ox yīng;bn wǔ;gn	284
 肥叶碱蓬	féi;ob yè;ku jiǎn;uk péng;cf	50
 肺鱼亚纲	fèi;oj yú;da yà;ay gāng;sx	189
@@ -26475,7 +26475,7 @@ sort: by_weight
 副带腭鱼	fù;ad dài;cj è;ok yú;da	5
 副单棘鲀	fù;ad dān;bu jí;uu tún;yt	1
 副单鳍鱼	fù;ad dān;bu qí;yo yú;da	10
-伏地卷柏	fú;rq dì;ty juàn;jv bǎi;ab	130
+伏地卷柏	fú;rq dì;ty juǎn;jv bǎi;ab	130
 𫚒杜父鱼	fú;yf dù;at fù;bx yú;da	1
 副短吻鳄	fù;ad duǎn;ub wěn;kw è;yk	1
 副楯齿龙	fù;ad dùn;ao chǐ;vr lóng;yp	1
@@ -26915,7 +26915,7 @@ sort: by_weight
 古冠企鹅	gǔ;uk guān;bc qǐ;rv é;wn	1
 古环企鹅	gǔ;uk huán;wb qǐ;rv é;wn	1
 古寄居蟹	gǔ;uk jì;bk jū;ug xiè;di	1
-古卷叶蛛	gǔ;uk juàn;jv yè;ku zhū;iw	76
+古卷叶蛛	gǔ;uk juǎn;jv yè;ku zhū;iw	76
 古空棘鱼	gǔ;uk kōng;bg jí;uu yú;da	12
 古叩头虫	gǔ;uk kòu;ke tóu;dd chóng;vd	1
 古棱齿象	gǔ;uk léng;aw chǐ;vr xiàng;du	1
@@ -27230,7 +27230,7 @@ sort: by_weight
 旱麦瓶草	hàn;og mài;fw píng;bw cǎo;cu	4
 汉诺威马	hàn;dy nuò;yk wēi;gn mǎ;va	288
 汉普夏猪	hàn;dy pǔ;bo xià;bw zhū;qo	220
-旱生卷柏	hàn;og shēng;pf juàn;jv bǎi;ab	76
+旱生卷柏	hàn;og shēng;pf juǎn;jv bǎi;ab	76
 汉苏斯龙	hàn;dy sū;cb sī;ct lóng;yp	1
 含羞云实	hán;rk xiū;yi yún;ag shí;bd	76
 汉逊酵母	hàn;dy xùn;zx jiào;yz mǔ;md	1
@@ -27334,8 +27334,8 @@ sort: by_weight
 褐纤孔菌	hè;pr xiān;sq kǒng;zv jūn;ch	1
 核纤孔菌	hé;ar xiān;sq kǒng;zv jūn;ch	1
 褐小灰蝶	hè;pr xiǎo;lb huī;uh dié;ia	1
-褐小卷蛾	hè;pr xiǎo;lb juàn;jv é;iw	1
-河小卷蛾	hé;dk xiǎo;lb juàn;jv é;iw	1
+褐小卷蛾	hè;pr xiǎo;lb juǎn;jv é;iw	1
+河小卷蛾	hé;dk xiǎo;lb juǎn;jv é;iw	1
 和谐瓢虫	hé;hk xié;yb piáo;xg chóng;vd	1
 褐胁雀鹛	hè;pr xié;ob què;xv méi;un	18
 何信禄龙	hé;rk xìn;rk lù;pu lóng;yp	1
@@ -27553,7 +27553,7 @@ sort: by_weight
 黑线岩鲈	hēi;lh xiàn;sj yán;uu lú;yu	1
 黑线银鲛	hēi;lh xiàn;sj yín;jg jiāo;yf	99
 黑小灰蝶	hēi;lh xiǎo;lb huī;uh dié;ia	50
-黑小卷蛾	hēi;lh xiǎo;lb juàn;jv é;iw	1
+黑小卷蛾	hēi;lh xiǎo;lb juǎn;jv é;iw	1
 黑星宝螺	hēi;lh xīng;ou bǎo;by luó;ix	99
 黑星笛鲷	hēi;lh xīng;ou dí;vy diāo;yk	117
 黑星灰蝶	hēi;lh xīng;ou huī;uh dié;ia	50
@@ -28087,7 +28087,7 @@ sort: by_weight
 华象白蚁	huá;ru xiàng;du bái;po yǐ;iy	1
 华相手蟹	huá;ru xiāng;ao shǒu;pf xiè;di	1
 华小翅螳	huá;ru xiǎo;lb chì;vx táng;it	1
-花小卷蛾	huā;cb xiǎo;lb juàn;jv é;iw	1
+花小卷蛾	huā;cb xiǎo;lb juǎn;jv é;iw	1
 华小藤壶	huá;ru xiǎo;lb téng;cu hú;ty	1
 华须芒草	huá;ru xū;py máng;cw cǎo;cu	76
 花须鼬鳚	huā;cb xū;py yòu;jy wèi;yc	1
@@ -28361,7 +28361,7 @@ sort: by_weight
 灰翅噪鹛	huī;uh chì;vx zào;ka méi;un	194
 灰刺盖鱼	huī;uh cì;ud gài;ym yú;da	1
 灰短脚鹎	huī;uh duǎn;ub jiǎo;oe bēi;pn	171
-灰缝叶莺	huī;uh fèng;sf yè;ku yīng;cn	4
+灰缝叶莺	huī;uh féng;sf yè;ku yīng;cn	4
 灰腹蜂鸟	huī;uh fù;ow fēng;if niǎo;na	1
 灰腹角雉	huī;uh fù;ow jiǎo;dy zhì;uv	180
 灰腹绿锦	huī;uh fù;ow lǜ;su jǐn;jj	162
@@ -28420,7 +28420,7 @@ sort: by_weight
 灰纹卷蛾	huī;uh wén;sw juǎn;jv é;iw	1
 灰卧孔菌	huī;uh wò;ib kǒng;zv jūn;ch	1
 灰吸口鱼	huī;uh xī;kj kǒu;la yú;da	8
-灰小卷蛾	huī;uh xiǎo;lb juàn;jv é;iw	1
+灰小卷蛾	huī;uh xiǎo;lb juǎn;jv é;iw	1
 灰胁噪鹛	huī;uh xié;ob zào;ka méi;un	153
 灰胸鹪莺	huī;uh xiōng;ox jiāo;rn yīng;cn	130
 灰胸薮鹛	huī;uh xiōng;ox sǒu;cw méi;un	162
@@ -28895,7 +28895,7 @@ sort: by_weight
 箭叶堇菜	jiàn;vd yè;ku jǐn;cw cài;ca	50
 尖叶堇菜	jiān;xd yè;ku jǐn;cw cài;ca	10
 尖叶景天	jiān;xd yè;ku jǐng;ox tiān;ad	10
-剑叶卷柏	jiàn;qd yè;ku juàn;jv bǎi;ab	9
+剑叶卷柏	jiàn;qd yè;ku juǎn;jv bǎi;ab	9
 尖叶卤蕨	jiān;xd yè;ku lǔ;bx jué;cq	10
 尖叶罗伞	jiān;xd yè;ku luó;sx sǎn;ru	7
 坚叶毛蕨	jiān;lt yè;ku máo;pv jué;cq	50
@@ -28943,7 +28943,7 @@ sort: by_weight
 匠丽体鱼	jiàng;kt lì;ad tǐ;rb yú;da	6
 缰矛丽鱼	jiāng;sj máo;yp lì;ad yú;da	8
 酱焖鲫鱼	jiàng;ly mèn;hx jì;ye yú;da	11
-江南卷柏	jiāng;dg nán;ug juàn;jv bǎi;ab	76
+江南卷柏	jiāng;dg nán;ug juǎn;jv bǎi;ab	76
 江南桤木	jiāng;dg nán;ug qī;aj mù;ur	76
 江南星蕨	jiāng;dg nán;ug xīng;ou jué;cq	153
 江南油杉	jiāng;dg nán;ug yóu;dy shān;ap	76
@@ -28955,7 +28955,7 @@ sort: by_weight
 桨头叶蝉	jiǎng;la tóu;dd yè;ku chán;iu	1
 缰鰕虎鱼	jiāng;sj xiā;yy hǔ;hj yú;da	1
 降香黄檀	jiàng;ef xiāng;ho huáng;cb tán;ad	60
-江小卷蛾	jiāng;dg xiǎo;lb juàn;jv é;iw	1
+江小卷蛾	jiāng;dg xiǎo;lb juǎn;jv é;iw	1
 江之白鱼	jiāng;dg zhī;dn bái;po yú;da	8
 缰猪齿鱼	jiāng;sj zhū;qo chǐ;vr yú;da	7
 角瓣舟蛾	jiǎo;dy bàn;xg zhōu;pd é;iw	1
@@ -29060,7 +29060,7 @@ sort: by_weight
 截吻海蛇	jié;gv wěn;kw hǎi;dm shé;ib	12
 介螅水母	jiè;rl xī;ix shuǐ;ln mǔ;md	1
 捷鰕虎鱼	jié;fz xiā;yy hǔ;hj yú;da	1
-节小卷蛾	jié;ce xiǎo;lb juàn;jv é;iw	1
+节小卷蛾	jié;ce xiǎo;lb juǎn;jv é;iw	1
 截形嵩草	jié;gv xíng;kp sōng;uk cǎo;cu	50
 介形亚纲	jiè;rl xíng;kp yà;ay gāng;sx	153
 节胸蜈蚣	jié;ce xiōng;ox wú;it gōng;ig	1
@@ -29365,8 +29365,8 @@ sort: by_weight
 𬶋鰕虎鱼	jū;yj xiā;yy hǔ;hj yú;da	1
 锯线钩蛾	jù;jg xiàn;sj gōu;jg é;iw	1
 巨暹罗鲤	jù;kk xiān;zv luó;sx lǐ;yl	52
-巨小卷蛾	jù;kk xiǎo;lb juàn;jv é;iw	1
-距小卷蛾	jù;zj xiǎo;lb juàn;jv é;iw	1
+巨小卷蛾	jù;kk xiǎo;lb juǎn;jv é;iw	1
+距小卷蛾	jù;zj xiǎo;lb juǎn;jv é;iw	1
 桔小实蝇	jú;ak xiǎo;lb shí;bd yíng;id	194
 巨型蝙蝠	jù;kk xíng;kt biān;ic fú;it	270
 巨型鳄鱼	jù;kk xíng;kt è;yk yú;da	25
@@ -29437,14 +29437,14 @@ sort: by_weight
 卷毛野猪	juǎn;jv máo;pv yě;ly zhū;qo	144
 绢丝野螟	juàn;so sī;sa yě;ly míng;il	1
 绢网海绵	juàn;so wǎng;kx hǎi;dm mián;sj	1
-卷尾豪猪	juàn;jv wěi;um háo;wu zhū;qo	1
-卷尾鬣蜥	juàn;jv wěi;um liè;ev xī;it	1
+卷尾豪猪	juǎn;jv wěi;um háo;wu zhū;qo	1
+卷尾鬣蜥	juǎn;jv wěi;um liè;ev xī;it	1
 卷心莴苣	juǎn;jv xīn;dd wō;cn jù;cj	50
 绢须野螟	juàn;so xū;py yě;ly míng;il	1
-卷叶碱茅	juàn;jv yè;ku jiǎn;uk máo;cm	7
-卷叶冷蕨	juàn;jv yè;ku lěng;ds jué;cq	9
-卷叶绵蚜	juàn;jv yè;ku mián;sj yá;iy	1
-卷叶野螟	juàn;jv yè;ku yě;ly míng;il	20
+卷叶碱茅	juǎn;jv yè;ku jiǎn;uk máo;cm	7
+卷叶冷蕨	juǎn;jv yè;ku lěng;ds jué;cq	9
+卷叶绵蚜	juǎn;jv yè;ku mián;sj yá;iy	1
+卷叶野螟	juǎn;jv yè;ku yě;ly míng;il	20
 卷羽鹈鹕	juǎn;jv yǔ;xx tí;bn hú;gn	410
 卷肢溪蟹	juǎn;jv zhī;ov xī;dd xiè;di	1
 掘颌翼龙	jué;fi hé;ry yì;xg lóng;yp	1
@@ -30020,7 +30020,7 @@ sort: by_weight
 丽金小蜂	lì;ad jīn;rb xiǎo;lb fēng;if	1
 栗颈噪鹛	lì;xa jǐng;jy zào;ka méi;un	130
 犁锯鳞鱼	lí;hn jù;jg lín;yf yú;da	8
-丽卷叶蛛	lì;ad juàn;jv yè;ku zhū;iw	1
+丽卷叶蛛	lì;ad juǎn;jv yè;ku zhū;iw	1
 立克次体	lì;wb kè;ux cì;dq tǐ;rb	25
 栎枯叶蛾	lì;al kū;ag yè;ku é;iw	99
 李枯叶蛾	lǐ;az kū;ag yè;ku é;iw	1
@@ -30145,14 +30145,14 @@ sort: by_weight
 联体病毒	lián;et tǐ;rb bìng;bn dú;fm	4
 镰尾露螽	lián;jj wěi;um lù;yk zhōng;di	9
 连窝阎甲	lián;zi wō;bn yán;mj jiǎ;ol	1
-连小卷蛾	lián;zi xiǎo;lb juàn;jv é;iw	1
+连小卷蛾	lián;zi xiǎo;lb juǎn;jv é;iw	1
 镰须夜蛾	lián;jj xū;py yè;ww é;iw	1
 连药金牛	lián;zi yào;cu jīn;rb niú;pu	1
 镰叶虫实	lián;jj yè;ku chóng;vd shí;bd	7
 镰叶耳蕨	lián;jj yè;ku ěr;ol jué;cq	11
 镰叶碱蓬	lián;jj yè;ku jiǎn;uk péng;cf	9
 莲叶九蕊	lián;ci yè;ku jiǔ;pv ruǐ;cx	1
-镰叶卷柏	lián;jj yè;ku juàn;jv bǎi;ab	7
+镰叶卷柏	lián;jj yè;ku juǎn;jv bǎi;ab	7
 镰叶茜草	lián;jj yè;ku qiàn;cx cǎo;cu	19
 镰叶前胡	lián;jj yè;ku qián;bd hú;go	7
 镰叶肾蕨	lián;jj yè;ku shèn;lo jué;cq	9
@@ -30410,7 +30410,7 @@ sort: by_weight
 瘤尾守宫	liú;bt wěi;um shǒu;bc gōng;bk	52
 瘤胃细菌	liú;bt wèi;to xì;st jūn;ch	117
 六线凤鳚	liù;wb xiàn;sj fèng;jy wèi;yc	4
-柳小卷蛾	liǔ;ae xiǎo;lb juàn;jv é;iw	1
+柳小卷蛾	liǔ;ae xiǎo;lb juǎn;jv é;iw	1
 流星蛱蝶	liú;di xīng;ou jiá;ij dié;ia	1
 六须鲶鱼	liù;wb xū;py nián;yx yú;da	1
 六眼飞鱼	liù;wb yǎn;og fēi;vd yú;da	13
@@ -30556,7 +30556,7 @@ sort: by_weight
 轮唇脂鲤	lún;il chún;ik zhī;oo lǐ;yl	1
 轮刺猎蝽	lún;il cì;ud liè;qo chūn;io	1
 轮回刺蛾	lún;il huí;wk cì;ud é;iw	1
-轮小卷蛾	lún;il xiǎo;lb juàn;jv é;iw	1
+轮小卷蛾	lún;il xiǎo;lb juǎn;jv é;iw	1
 轮叶白前	lún;il yè;ku bái;po qián;bd	1
 轮叶党参	lún;il yè;ku dǎng;xx shēn;sp	1
 轮叶黑藻	lún;il yè;ku hēi;lh zǎo;ca	19
@@ -30709,7 +30709,7 @@ sort: by_weight
 绿尾红雉	lǜ;su wěi;um hóng;sg zhì;uv	99
 绿纹霸鹟	lǜ;su wén;sw bà;yo wēng;gn	1
 绿纹尺蛾	lǜ;su wén;sw chǐ;un é;iw	1
-绿小卷蛾	lǜ;su xiǎo;lb juàn;jv é;iw	1
+绿小卷蛾	lǜ;su xiǎo;lb juǎn;jv é;iw	1
 绿星球藻	lǜ;su xīng;ou qiú;wq zǎo;ca	1
 绿旋蜜雀	lǜ;su xuán;fz mì;bi què;xv	1
 绿叶地锦	lǜ;su yè;ku dì;ty jǐn;jj	76
@@ -30909,7 +30909,7 @@ sort: by_weight
 毛接骨木	máo;pv jiē;fn gǔ;go mù;ur	117
 毛锦香草	máo;pv jǐn;jj xiāng;ho cǎo;cu	189
 毛胫夜蛾	máo;pv jìng;oj yè;ww é;iw	4
-猫卷叶蛛	māo;qt juàn;jv yè;ku zhū;iw	50
+猫卷叶蛛	māo;qt juǎn;jv yè;ku zhū;iw	50
 毛柯利犬	máo;pv kē;ak lì;hd quǎn;dd	252
 毛壳麝香	máo;pv ké;tj shè;gc xiāng;ho	144
 毛懒甲螨	máo;pv lǎn;xb jiǎ;ol mǎn;il	1
@@ -31012,7 +31012,7 @@ sort: by_weight
 矛叶荩草	máo;yp yè;ku jìn;cd cǎo;cu	17
 毛叶九节	máo;pv yè;ku jiǔ;pv jié;ce	1
 毛叶菊酯	máo;pv yè;ku jú;cm zhǐ;yo	15
-毛叶卷柏	máo;pv yè;ku juàn;jv bǎi;ab	7
+毛叶卷柏	máo;pv yè;ku juǎn;jv bǎi;ab	7
 毛叶拷栗	máo;pv yè;ku kǎo;fk lì;xa	5
 毛叶梾木	máo;pv yè;ku lái;al mù;ur	7
 毛叶藜芦	máo;pv yè;ku lí;cu lú;ch	10
@@ -31299,7 +31299,7 @@ sort: by_weight
 冥河水母	míng;bl hé;dk shuǐ;ln mǔ;md	1
 明开夜合	míng;oo kāi;ac yè;ww hé;rk	212
 明仁鰕虎	míng;oo rén;re xiā;yy hǔ;hj	1
-明小卷蛾	míng;oo xiǎo;lb juàn;jv é;iw	1
+明小卷蛾	míng;oo xiǎo;lb juǎn;jv é;iw	1
 名珍灯鱼	míng;xk zhēn;wp dēng;hd yú;da	9
 莫阿布龙	mò;cd ā;ek bù;uj lóng;yp	1
 漠斑牙鲆	mò;dd bān;ww yá;gp píng;yp	99
@@ -31348,7 +31348,7 @@ sort: by_weight
 磨牙脂鲤	mó;gu yá;gp zhī;oo lǐ;yl	1
 膜叶贯众	mó;od yè;ku guàn;mb zhòng;rr	10
 膜叶荆芥	mó;od yè;ku jīng;cd jiè;cj	9
-膜叶卷柏	mó;od yè;ku juàn;jv bǎi;ab	11
+膜叶卷柏	mó;od yè;ku juǎn;jv bǎi;ab	11
 膜叶冷蕨	mó;od yè;ku lěng;ds jué;cq	7
 膜叶荨麻	mó;od yè;ku qián;cc má;ga	5
 膜叶星蕨	mó;od yè;ku xīng;ou jué;cq	21
@@ -31659,8 +31659,8 @@ sort: by_weight
 拟锯齿蛤	nǐ;fr jù;jg chǐ;vr há;ik	1
 尼拘律树	ní;ub jū;fj lǜ;ry shù;ac	130
 拟巨膝蛛	nǐ;fr jù;kk xī;ou zhū;iw	1
-拟卷柏藓	nǐ;fr juàn;jv bǎi;ab xiǎn;cy	1
-拟卷叶蛾	nǐ;fr juàn;jv yè;ku é;iw	1
+拟卷柏藓	nǐ;fr juǎn;jv bǎi;ab xiǎn;cy	1
+拟卷叶蛾	nǐ;fr juǎn;jv yè;ku é;iw	1
 拟凯刺蛾	nǐ;fr kǎi;uj cì;ud é;iw	1
 拟康吉鳗	nǐ;fr kāng;gl jí;tk mán;yy	1
 拟可可鲉	nǐ;fr kě;dk kě;dk yóu;yy	1
@@ -32262,7 +32262,7 @@ sort: by_weight
 前王齿兽	qián;bd wáng;at chǐ;vr shòu;bk	1
 前卫虫螈	qián;bd wèi;ea chóng;vd yuán;ix	1
 前微线虫	qián;bd wēi;rj xiàn;sj chóng;vd	1
-钱叶卷柏	qián;jj yè;ku juàn;jv bǎi;ab	76
+钱叶卷柏	qián;jj yè;ku juǎn;jv bǎi;ab	76
 前殖吸虫	qián;bd zhí;dq xī;kj chóng;vd	1
 千足蜈蚣	qiān;pu zú;kz wú;it gōng;ig	266
 强柄姬蜂	qiáng;gi bǐng;an jī;ni fēng;if	1
@@ -32291,7 +32291,7 @@ sort: by_weight
 俏丽灰蝶	qiào;ro lì;ad huī;uh dié;ia	1
 锹农炮虫	qiāo;jh nóng;by pào;hb chóng;vd	130
 鞘群海葵	qiào;co qún;yy hǎi;dm kuí;ct	1
-鞘舌卷柏	qiào;co shé;qk juàn;jv bǎi;ab	76
+鞘舌卷柏	qiào;co shé;qk juǎn;jv bǎi;ab	76
 鞘状菌托	qiào;co zhuàng;lq jūn;ch tuō;fq	45
 翘嘴巴鱼	qiào;yx zuǐ;ky ba;sl yú;da	7
 翘嘴蜂鸟	qiào;yx zuǐ;ky fēng;if niǎo;na	1
@@ -32321,7 +32321,6 @@ sort: by_weight
 青翅飞虱	qīng;fo chì;vx fēi;vd shī;vi	1
 青川箭竹	qīng;fo chuān;pl jiàn;vd zhú;gg	99
 氢单胞菌	qīng;qj dān;bu bāo;ob jūn;ch	1
-青弹涂鱼	qīng;fo dàn;gu tú;dm yú;da	23
 青岛藨草	qīng;fo dǎo;nu biāo;ch cǎo;cu	50
 清道夫鱼	qīng;do dào;zz fū;er yú;da	24
 清炖甲鱼	qīng;do dùn;ht jiǎ;ol yú;da	17
@@ -32350,6 +32349,7 @@ sort: by_weight
 清水石楠	qīng;do shuǐ;ln shí;ak nán;ag	50
 清水翔鱼	qīng;do shuǐ;ln xiáng;yx yú;da	7
 清水圆柏	qīng;do shuǐ;ln yuán;wb bǎi;ab	117
+青弹涂鱼	qīng;fo tán;gu tú;dm yú;da	23
 青头潜鸭	qīng;fo tóu;dd qián;do yā;jn	468
 青头鹦鹉	qīng;fo tóu;dd yīng;bn wǔ;gn	52
 青阳苔草	qīng;fo yáng;eo tái;ck cǎo;cu	11
@@ -32413,7 +32413,7 @@ sort: by_weight
 球穗苔草	qiú;wq suì;hx tái;ck cǎo;cu	12
 球穗香薷	qiú;wq suì;hx xiāng;ho rú;ce	130
 球吻鼻鱼	qiú;wq wěn;kw bí;zw yú;da	7
-球小卷蛾	qiú;wq xiǎo;lb juàn;jv é;iw	1
+球小卷蛾	qiú;wq xiǎo;lb juǎn;jv é;iw	1
 球肖叶甲	qiú;wq xiāo;xo yè;ku jiǎ;ol	1
 球胸虎甲	qiú;wq xiōng;ox hǔ;hj jiǎ;ol	1
 球胸天牛	qiú;wq xiōng;ox tiān;ad niú;pu	1
@@ -32452,7 +32452,7 @@ sort: by_weight
 曲纹唇鱼	qǔ;wc wén;sw chún;ik yú;da	21
 曲纹珊瑚	qǔ;wc wén;sw shān;wc hú;wo	1
 鼩吻松鼠	qú;jj wěn;kw sōng;ag shǔ;jv	1
-曲小卷蛾	qǔ;wc xiǎo;lb juàn;jv é;iw	1
+曲小卷蛾	qǔ;wc xiǎo;lb juǎn;jv é;iw	1
 区域菊石	qū;kx yù;ta jú;cm shí;ak	1
 曲玉瘤蛾	qǔ;wc yù;wd liú;bt é;iw	1
 曲爪姬蜂	qǔ;wc zhǎo;in jī;ni fēng;if	1
@@ -33032,7 +33032,7 @@ sort: by_weight
 上树南星	shàng;ba shù;ac nán;ug xīng;ou	1
 上树蜈蚣	shàng;ba shù;ac wú;it gōng;ig	130
 上项鳍鲇	shàng;ba xiàng;gy qí;yo nián;yv	1
-上相手蟹	shàng;ba xiàng;ao shǒu;pf xiè;di	1
+上相手蟹	shàng;ba xiāng;ao shǒu;pf xiè;di	1
 上新海象	shàng;ba xīn;lt hǎi;dm xiàng;du	1
 上新蹄兔	shàng;ba xīn;lt tí;zj tù;dd	1
 少耙白鱼	shǎo;xp bà;lb bái;po yú;da	6
@@ -33051,7 +33051,7 @@ sort: by_weight
 少鳍海龙	shǎo;xp qí;yo hǎi;dm lóng;yp	1
 少蕊败酱	shǎo;xp ruǐ;cx bài;bw jiàng;ly	76
 少穗苔草	shǎo;xp suì;hx tái;ck cǎo;cu	11
-梢小卷蛾	shāo;ao xiǎo;lb juàn;jv é;iw	1
+梢小卷蛾	shāo;ao xiǎo;lb juǎn;jv é;iw	1
 少牙斑鲆	shǎo;xp yá;gp bān;ww píng;yp	76
 少叶黄杞	shǎo;xp yè;ku huáng;cb qǐ;aj	12
 少叶龙胆	shǎo;xp yè;ku lóng;yp dǎn;od	9
@@ -33285,8 +33285,8 @@ sort: by_weight
 食蜥王龙	shí;rg xī;it wáng;at lóng;yp	1
 石隙紫堇	shí;ak xì;eo zǐ;vx jǐn;cw	50
 饰线鸟蛤	shì;uj xiàn;sj niǎo;na há;ik	1
-释小卷蛾	shì;mf xiǎo;lb juàn;jv é;iw	1
-实小卷蛾	shí;bd xiǎo;lb juàn;jv é;iw	1
+释小卷蛾	shì;mf xiǎo;lb juǎn;jv é;iw	1
+实小卷蛾	shí;bd xiǎo;lb juǎn;jv é;iw	1
 始小翼鸟	shǐ;nk xiǎo;lb yì;xg niǎo;na	1
 食蟹海豹	shí;rg xiè;di hǎi;dm bào;vu	1
 始新尺蛾	shǐ;nk xīn;lt chǐ;un é;iw	1
@@ -33419,7 +33419,7 @@ sort: by_weight
 树形蕨藓	shù;ac xíng;kp jué;cq xiǎn;cy	5
 树眼镜蛇	shù;ac yǎn;og jìng;je shé;ib	202
 疏叶杜鹃	shū;vi yè;ku dù;at juān;kn	10
-疏叶卷柏	shū;vi yè;ku juàn;jv bǎi;ab	28
+疏叶卷柏	shū;vi yè;ku juǎn;jv bǎi;ab	28
 疏叶崖豆	shū;vi yè;ku yá;ut dòu;ab	10
 鼠疫杆菌	shǔ;jv yì;bu gǎn;ag jūn;ch	129
 鼠疫菌苗	shǔ;jv yì;bu jūn;ch miáo;ct	76
@@ -34060,7 +34060,7 @@ sort: by_weight
 条纹虾鱼	tiáo;wa wén;sw xiā;ix yú;da	6
 条纹小鲃	tiáo;wa wén;sw xiǎo;lb bā;yb	1
 条纹噪鹛	tiáo;wa wén;sw zào;ka méi;un	153
-条小卷蛾	tiáo;wa xiǎo;lb juàn;jv é;iw	1
+条小卷蛾	tiáo;wa xiǎo;lb juǎn;jv é;iw	1
 条胸蚜蝇	tiáo;wa xiōng;ox yá;iy yíng;id	1
 跳岩企鹅	tiào;zv yán;uu qǐ;rv é;wn	52
 条叶百合	tiáo;wa yè;ku bǎi;ab hé;rk	16
@@ -34184,7 +34184,7 @@ sort: by_weight
 突吻丽鱼	tū;bq wěn;kw lì;ad yú;da	1
 突吻潜鱼	tū;bq wěn;kw qián;do yú;da	1
 突吻脂鲤	tū;bq wěn;kw zhī;oo lǐ;yl	1
-突小卷蛾	tū;bq xiǎo;lb juàn;jv é;iw	1
+突小卷蛾	tū;bq xiǎo;lb juǎn;jv é;iw	1
 兔形动物	tù;dd xíng;kp dòng;yl wù;nw	99
 突牙甲鲶	tū;bq yá;gp jiǎ;ol nián;yx	1
 突眼长蝽	tū;bq yǎn;og cháng;pn chūn;io	1
@@ -34451,9 +34451,9 @@ sort: by_weight
 微小按蚊	wēi;rj xiǎo;lb àn;fn wén;iw	180
 微小粉衣	wēi;rj xiǎo;lb fěn;mf yī;wy	1
 微小粪蝇	wēi;rj xiǎo;lb fèn;mg yíng;id	1
-尾小卷蛾	wěi;um xiǎo;lb juàn;jv é;iw	1
-微小卷蛾	wēi;rj xiǎo;lb juàn;jv é;iw	1
-维小卷蛾	wéi;sv xiǎo;lb juàn;jv é;iw	1
+尾小卷蛾	wěi;um xiǎo;lb juǎn;jv é;iw	1
+微小卷蛾	wēi;rj xiǎo;lb juǎn;jv é;iw	1
+维小卷蛾	wéi;sv xiǎo;lb juǎn;jv é;iw	1
 微小牛蜱	wēi;rj xiǎo;lb niú;pu pí;iu	99
 围胸电鳗	wéi;ww xiōng;ox diàn;ov mán;yy	1
 微胸翼鱼	wēi;rj xiōng;ox yì;xg yú;da	8
@@ -34882,7 +34882,7 @@ sort: by_weight
 吸鰕虎鱼	xī;kj xiā;yy hǔ;hj yú;da	1
 细狭口蛙	xì;st xiá;qj kǒu;la wā;it	1
 西峡爪龙	xī;ak xiá;uj zhǎo;in lóng;yp	1
-细小卷蛾	xì;st xiǎo;lb juàn;jv é;iw	1
+细小卷蛾	xì;st xiǎo;lb juǎn;jv é;iw	1
 细形苔草	xì;st xíng;kp tái;ck cǎo;cu	12
 膝形涡蛛	xī;ou xíng;kp wō;dn zhū;iw	50
 蜥形脂鲤	xī;it xíng;kp zhī;oo lǐ;yl	1
@@ -34919,7 +34919,7 @@ sort: by_weight
 细叶黄耆	xì;st yè;ku huáng;cb qí;lo	5
 细叶棘豆	xì;st yè;ku jí;uu dòu;ab	3
 细叶景天	xì;st yè;ku jǐng;ox tiān;ad	9
-细叶卷柏	xì;st yè;ku juàn;jv bǎi;ab	51
+细叶卷柏	xì;st yè;ku juǎn;jv bǎi;ab	51
 细叶卷耳	xì;st yè;ku juǎn;jv ěr;ol	16
 细叶楷木	xì;st yè;ku kǎi;ab mù;ur	3
 细叶苦荬	xì;st yè;ku kǔ;cg mǎi;cd	5
@@ -35049,7 +35049,7 @@ sort: by_weight
 狭叶姬蕨	xiá;qj yè;ku jī;ni jué;cq	9
 狭叶豇豆	xiá;qj yè;ku jiāng;dg dòu;ab	5
 狭叶芥荆	xiá;qj yè;ku jiè;cj jīng;cd	7
-狭叶卷柏	xiá;qj yè;ku juàn;jv bǎi;ab	28
+狭叶卷柏	xiá;qj yè;ku juǎn;jv bǎi;ab	28
 狭叶卷耳	xiá;qj yè;ku juǎn;jv ěr;ol	7
 狭叶爵床	xiá;qj yè;ku jué;vc chuáng;ga	7
 狭叶咖啡	xiá;qj yè;ku kā;kk fēi;kf	19
@@ -35179,7 +35179,7 @@ sort: by_weight
 纤细隐鱼	xiān;sq xì;st yǐn;ex yú;da	6
 衔鰕虎鱼	xián;rj xiā;yy hǔ;hj yú;da	1
 涎腺病毒	xián;dv xiàn;ou bìng;bn dú;fm	10
-线小卷蛾	xiàn;sj xiǎo;lb juàn;jv é;iw	1
+线小卷蛾	xiàn;sj xiǎo;lb juǎn;jv é;iw	1
 线形动物	xiàn;sj xíng;kp dòng;yl wù;nw	328
 线形嵩草	xiàn;sj xíng;kp sōng;uk cǎo;cu	50
 线形线虫	xiàn;sj xíng;kp xiàn;sj chóng;vd	1
@@ -35252,7 +35252,7 @@ sort: by_weight
 项链线虫	xiàng;gy liàn;ji xiàn;sj chóng;vd	1
 香鳞毛蕨	xiāng;ho lín;yf máo;pv jué;cq	117
 香鳞始蕨	xiāng;ho lín;yf shǐ;nk jué;cq	1
-香龙血树	xiāng;ho lóng;yp xiě;pm shù;ac	369
+香龙血树	xiāng;ho lóng;yp xuè;pm shù;ac	369
 响蜜䴕科	xiǎng;kk mì;bi liè;dn kē;hd	52
 响蜜䴕属	xiǎng;kk mì;bi liè;dn shǔ;uy	52
 香柠檬油	xiāng;ho níng;ad méng;au yóu;dy	207
@@ -35663,7 +35663,7 @@ sort: by_weight
 斜纹夜蛾	xié;rd wén;sw yè;ww é;iw	279
 斜线天蛾	xié;rd xiàn;sj tiān;ad é;iw	1
 斜线网蛾	xié;rd xiàn;sj wǎng;kx é;iw	1
-蝎小卷蛾	xiē;ir xiǎo;lb juàn;jv é;iw	1
+蝎小卷蛾	xiē;ir xiǎo;lb juǎn;jv é;iw	1
 楔形斧蛤	xiē;ad xíng;kp fǔ;ft há;ik	76
 楔形毛蕨	xiē;ad xíng;kp máo;pv jué;cq	50
 斜眼长蝽	xié;rd yǎn;og cháng;pn chūn;io	1
@@ -35791,7 +35791,7 @@ sort: by_weight
 新鰕虎鱼	xīn;lt xiā;yy hǔ;hj yú;da	1
 新项鳍鲉	xīn;lt xiàng;gy qí;yo yóu;yy	1
 新相手蟹	xīn;lt xiāng;ao shǒu;pf xiè;di	1
-新小卷蛾	xīn;lt xiǎo;lb juàn;jv é;iw	1
+新小卷蛾	xīn;lt xiǎo;lb juǎn;jv é;iw	1
 新小绥螨	xīn;lt xiǎo;lb suí;sn mǎn;il	1
 心形海胆	xīn;dd xíng;kp hǎi;dm dǎn;od	202
 新形弄蝶	xīn;lt xíng;kp nòng;wc dié;ia	1
@@ -36077,7 +36077,7 @@ sort: by_weight
 亚卧孔菌	yà;ay wò;ib kǒng;zv jūn;ch	1
 崖县球兰	yá;ut xiàn;qs qiú;wq lán;bs	50
 亚硝化菌	yà;ay xiāo;uo huà;rb jūn;ch	117
-芽小卷蛾	yá;cy xiǎo;lb juàn;jv é;iw	1
+芽小卷蛾	yá;cy xiǎo;lb juǎn;jv é;iw	1
 亚星盘衣	yà;ay xīng;ou pán;vm yī;wy	1
 蚜蝇姬蜂	yá;iy yíng;id jī;ni fēng;if	1
 亚硬孔菌	yà;ay yìng;ug kǒng;zv jūn;ch	1
@@ -36095,7 +36095,7 @@ sort: by_weight
 亚洲龙鱼	yà;ay zhōu;dv lóng;yp yú;da	8
 亚洲鹰雕	yà;ay zhōu;dv yīng;gn diāo;kv	1
 鸭嘴冰鱼	yā;jn zuǐ;ky bīng;du yú;da	8
-鸦嘴卷尾	yā;yn zuǐ;ky juàn;jv wěi;um	130
+鸦嘴卷尾	yā;yn zuǐ;ky juǎn;jv wěi;um	130
 岩芭蕉螺	yán;uu bā;cb jiāo;ch luó;ix	1
 烟白齿菌	yān;hy bái;po chǐ;vr jūn;ch	1
 眼斑躄鱼	yǎn;og bān;ww bì;uz yú;da	6
@@ -36169,7 +36169,7 @@ sort: by_weight
 眼纹噪鹛	yǎn;og wén;sw zào;ka méi;un	144
 岩吸蜜鸟	yán;uu xī;kj mì;bi niǎo;na	1
 岩相手蟹	yán;uu xiāng;ao shǒu;pf xiè;di	1
-艳小卷蛾	yàn;fb xiǎo;lb juàn;jv é;iw	1
+艳小卷蛾	yàn;fb xiǎo;lb juǎn;jv é;iw	1
 岩新蝎鱼	yán;uu xīn;lt xiē;ir yú;da	7
 鼹形鼠亚	yǎn;jn xíng;kp shǔ;jv yà;ay	1
 鼹形田鼠	yǎn;jn xíng;kp tián;wu shǔ;jv	1
@@ -36182,7 +36182,7 @@ sort: by_weight
 胭脂虫红	yān;oy zhī;oo chóng;vd hóng;sg	6
 胭脂树橙	yān;oy zhī;oo shù;ac chéng;ab	76
 胭脂树红	yān;oy zhī;oo shù;ac hóng;sg	306
-兖州卷柏	yǎn;ly zhōu;dl juàn;jv bǎi;ab	50
+兖州卷柏	yǎn;ly zhōu;dl juǎn;jv bǎi;ab	50
 盐渍鲭鱼	yán;tm zì;db qīng;yo yú;da	8
 洋常春藤	yáng;dy cháng;xj chūn;io téng;cu	189
 洋车前子	yáng;dy chē;au qián;bd zǐ;la	450
@@ -36302,7 +36302,7 @@ sort: by_weight
 椰象鼻虫	yē;ae xiàng;du bí;zw chóng;vd	1
 夜香木兰	yè;ww xiāng;ho mù;ur lán;bs	117
 野香橼花	yě;ly xiāng;ho yuán;au huā;cb	99
-叶小卷蛾	yè;ku xiǎo;lb juàn;jv é;iw	1
+叶小卷蛾	yè;ku xiǎo;lb juǎn;jv é;iw	1
 椰心叶甲	yē;ae xīn;dd yè;ku jiǎ;ol	13
 叶形海龙	yè;ku xíng;kp hǎi;dm lóng;yp	3
 叶芽南芥	yè;ku yá;cy nán;ug jiè;cj	4
@@ -36451,7 +36451,7 @@ sort: by_weight
 缢身长蝽	yì;sm shēn;zc cháng;pn chūn;io	1
 翼石首鱼	yì;xg shí;ak shǒu;bz yú;da	1
 异饰尾螽	yì;sc shì;uj wěi;um zhōng;di	1
-异穗卷柏	yì;sc suì;hx juàn;jv bǎi;ab	117
+异穗卷柏	yì;sc suì;hx juǎn;jv bǎi;ab	117
 异穗苔草	yì;sc suì;hx tái;ck cǎo;cu	12
 蚁唐纳雀	yǐ;iy táng;gk nà;sn què;xv	1
 异天竺鲷	yì;sc tiān;ad zhú;ve diāo;yk	1
@@ -36635,7 +36635,7 @@ sort: by_weight
 印西耳蕨	yìn;pe xī;ak ěr;ol jué;cq	99
 银吸口鱼	yín;jg xī;kj kǒu;la yú;da	7
 银线灰蝶	yín;jg xiàn;sj huī;uh dié;ia	1
-隐小卷蛾	yǐn;ex xiǎo;lb juàn;jv é;iw	1
+隐小卷蛾	yǐn;ex xiǎo;lb juǎn;jv é;iw	1
 印小绥螨	yìn;pe xiǎo;lb suí;sn mǎn;il	1
 银胸斧鱼	yín;jg xiōng;ox fǔ;ft yú;da	5
 隐序南星	yǐn;ex xù;gy nán;ug xīng;ou	50
@@ -36719,7 +36719,7 @@ sort: by_weight
 鹦鹉螺亚	yīng;bn wǔ;gn luó;ix yà;ay	1
 鹦鹉嘴龙	yīng;bn wǔ;gn zuǐ;ky lóng;yp	1
 英系可卡	yīng;cy xì;px kě;dk kǎ;ub	76
-缨小卷蛾	yīng;sn xiǎo;lb juàn;jv é;iw	1
+缨小卷蛾	yīng;sn xiǎo;lb juǎn;jv é;iw	1
 硬叶葱草	yìng;ug yè;ku cōng;cx cǎo;cu	10
 硬叶丹桂	yìng;ug yè;ku dān;kd guì;at	20
 硬叶冬青	yìng;ug yè;ku dōng;wd qīng;fo	9
@@ -37013,7 +37013,7 @@ sort: by_weight
 缘毛红豆	yuán;su máo;pv hóng;sg dòu;ab	130
 缘毛棘豆	yuán;su máo;pv jí;uu dòu;ab	76
 缘毛景天	yuán;su máo;pv jǐng;ox tiān;ad	76
-缘毛卷柏	yuán;su máo;pv juàn;jv bǎi;ab	76
+缘毛卷柏	yuán;su máo;pv juǎn;jv bǎi;ab	76
 缘毛卷耳	yuán;su máo;pv juǎn;jv ěr;ol	50
 缘毛南星	yuán;su máo;pv nán;ug xīng;ou	50
 缘毛苔草	yuán;su máo;pv tái;ck cǎo;cu	12
@@ -37077,7 +37077,7 @@ sort: by_weight
 原狭蚌虫	yuán;ix xiá;qj bàng;if chóng;vd	1
 圆鰕虎鱼	yuán;wb xiā;yy hǔ;hj yú;da	1
 原小翅螳	yuán;ix xiǎo;lb chì;vx táng;it	1
-原小卷蛾	yuán;ix xiǎo;lb juàn;jv é;iw	1
+原小卷蛾	yuán;ix xiǎo;lb juǎn;jv é;iw	1
 原新鬣兽	yuán;ix xīn;lt liè;ev shòu;bk	1
 圆形线虫	yuán;wb xíng;kp xiàn;sj chóng;vd	45
 圆胸姬蜂	yuán;wb xiōng;ox jī;ni fēng;if	1
@@ -37243,7 +37243,7 @@ sort: by_weight
 云南卫矛	yún;ag nán;ug wèi;ea máo;yp	76
 云南五加	yún;ag nán;ug wǔ;aw jiā;lk	50
 云南梧桐	yún;ag nán;ug wú;ak tóng;ak	117
-云南菥蓂	yún;ag nán;ug xī;ct míng;cl	117
+云南菥蓂	yún;ag nán;ug xī;ct mì;cl	117
 云南香青	yún;ag nán;ug xiāng;ho qīng;fo	76
 云南香橼	yún;ag nán;ug xiāng;ho yuán;au	50
 云南崖豆	yún;ag nán;ug yá;ut dòu;ab	76
@@ -37433,7 +37433,7 @@ sort: by_weight
 樟木箭竹	zhāng;au mù;ur jiàn;vd zhú;gg	76
 胀囊苔草	zhàng;oi náng;gy tái;ck cǎo;cu	12
 张氏树蛙	zhāng;gi shì;pv shù;ac wā;it	1
-樟小卷蛾	zhāng;au xiǎo;lb juàn;jv é;iw	1
+樟小卷蛾	zhāng;au xiǎo;lb juǎn;jv é;iw	1
 樟肖叶甲	zhāng;au xiāo;xo yè;ku jiǎ;ol	1
 长牙蝰鱼	zhǎng;pn yá;gp kuí;it yú;da	7
 长眼柄蟹	zhǎng;pn yǎn;og bǐng;an xiè;di	1
@@ -37529,8 +37529,8 @@ sort: by_weight
 褶纹冠蚌	zhě;pb wén;sw guān;bc bàng;if	207
 折线尺蛾	zhé;ft xiàn;sj chǐ;un é;iw	1
 折线灰蝶	zhé;ft xiàn;sj huī;uh dié;ia	99
-赭小卷蛾	zhě;io xiǎo;lb juàn;jv é;iw	1
-蔗小卷蛾	zhè;ch xiǎo;lb juàn;jv é;iw	1
+赭小卷蛾	zhě;io xiǎo;lb juǎn;jv é;iw	1
+蔗小卷蛾	zhè;ch xiǎo;lb juǎn;jv é;iw	1
 赭胸蚁鸫	zhě;io xiōng;ox yǐ;iy dōng;dn	1
 折咽线虫	zhé;ft yàn;ky xiàn;sj chóng;vd	1
 褶叶珊瑚	zhě;pb yè;ku shān;wc hú;wo	1
@@ -37730,7 +37730,7 @@ sort: by_weight
 直线蛇鲭	zhí;uq xiàn;sj shé;ib qīng;yo	1
 直线脂鲤	zhí;uq xiàn;sj zhī;oo lǐ;yl	1
 栉小粪蝇	zhì;ae xiǎo;lb fèn;mg yíng;id	1
-支小卷蛾	zhī;uy xiǎo;lb juàn;jv é;iw	1
+支小卷蛾	zhī;uy xiǎo;lb juǎn;jv é;iw	1
 植形动物	zhí;aq xíng;kp dòng;yl wù;nw	162
 蛭形轮虫	zhì;it xíng;kp lún;il chóng;vd	238
 直形马陆	zhí;uq xíng;kp mǎ;va lù;ej	1
@@ -39067,7 +39067,7 @@ sort: by_weight
 白斑唐纳雀	bái;po bān;ww táng;gk nà;sn què;xv	1
 白斑天竺鲷	bái;po bān;ww tiān;ad zhú;ve diāo;yk	1
 白斑下美鮨	bái;po bān;ww xià;ab měi;yd yì;yo	1
-白斑小卷蛾	bái;po bān;ww xiǎo;lb juàn;jv é;iw	1
+白斑小卷蛾	bái;po bān;ww xiǎo;lb juǎn;jv é;iw	1
 白斑蟹守螺	bái;po bān;ww xiè;di shǒu;bc luó;ix	1
 白斑鹦哥鱼	bái;po bān;ww yīng;bn gē;kk yú;da	1
 白斑鹦嘴鱼	bái;po bān;ww yīng;bn zuǐ;ky yú;da	1
@@ -39392,7 +39392,7 @@ sort: by_weight
 白色双珠螺	bái;po sè;db shuāng;yy zhū;ww luó;ix	1
 白色玄珠螺	bái;po sè;db xuán;wy zhū;ww luó;ix	1
 白色雪候鸟	bái;po sè;db xuě;ye hòu;ru niǎo;na	1
-白色知更鸟	bái;po sè;db zhī;uk gèng;an niǎo;na	1
+白色知更鸟	bái;po sè;db zhī;uk gēng;an niǎo;na	1
 百山祖冷杉	bǎi;ab shān;kl zǔ;pq lěng;ds shān;ap	10
 白梢蝴蝶鱼	bái;po shāo;ao hú;io dié;ia yú;da	1
 白舌尾甲鲹	bái;po shé;qk wěi;um jiǎ;ol shēn;yp	10
@@ -39415,7 +39415,7 @@ sort: by_weight
 白条拟花鮨	bái;po tiáo;wa nǐ;fr huā;cb yì;yo	1
 白条湿鹦鲷	bái;po tiáo;wa shī;dy yīng;bn diāo;yk	1
 白条双锯鱼	bái;po tiáo;wa shuāng;yy jù;jg yú;da	1
-白条小卷蛾	bái;po tiáo;wa xiǎo;lb juàn;jv é;iw	1
+白条小卷蛾	bái;po tiáo;wa xiǎo;lb juǎn;jv é;iw	1
 白头金足草	bái;po tóu;dd jīn;rb zú;kz cǎo;cu	1
 白头山苔草	bái;po tóu;dd shān;kl tái;ck cǎo;cu	1
 白头鰕虎鱼	bái;po tóu;dd xiā;yy hǔ;hj yú;da	1
@@ -39587,7 +39587,7 @@ sort: by_weight
 斑箭天竺鲷	bān;ww jiàn;vd tiān;ad zhú;ve diāo;yk	1
 瓣结碘泡虫	bàn;xg jié;sk diǎn;ub pào;db chóng;vd	1
 斑节杨桃螺	bān;ww jié;ce yáng;ap táo;av luó;ix	1
-斑卷尾袋貂	bān;ww juàn;jv wěi;um dài;ry diāo;vk	1
+斑卷尾袋貂	bān;ww juǎn;jv wěi;um dài;ry diāo;vk	1
 斑孔花蟹蛛	bān;ww kǒng;zv huā;cb xiè;di zhū;iw	1
 斑块毛鼻鲶	bān;ww kuài;tg máo;pv bí;zw nián;yx	1
 半肋卷管螺	bàn;bf lèi;ol juǎn;jv guǎn;vl luó;ix	1
@@ -41060,7 +41060,7 @@ sort: by_weight
 长花蓝钟花	cháng;pn huā;cb lán;cm zhōng;jv huā;cb	1
 长花链珠藤	cháng;pn huā;cb liàn;ji zhū;ww téng;cu	1
 长花流苏树	cháng;pn huā;cb liú;di sū;cb shù;ac	1
-长花龙血树	cháng;pn huā;cb lóng;yp xiě;pm shù;ac	1
+长花龙血树	cháng;pn huā;cb lóng;yp xuè;pm shù;ac	1
 长花马先蒿	cháng;pn huā;cb mǎ;va xiān;ne hāo;ck	1
 长花牛鞭草	cháng;pn huā;cb niú;pu biān;cg cǎo;cu	1
 长花鼠尾草	cháng;pn huā;cb shǔ;jv wěi;um cǎo;cu	1
@@ -41298,7 +41298,7 @@ sort: by_weight
 长尾大眼鲷	cháng;pn wěi;um dà;ar yǎn;og diāo;yk	1
 长尾粉背蕨	cháng;pn wěi;um fěn;mf bèi;bo jué;cq	1
 长尾凤尾蕨	cháng;pn wěi;um fèng;jy wěi;um jué;cq	1
-长尾缝叶莺	cháng;pn wěi;um fèng;sf yè;ku yīng;cn	10
+长尾缝叶莺	cháng;pn wěi;um féng;sf yè;ku yīng;cn	10
 长尾颌吻鳗	cháng;pn wěi;um hé;ry wěn;kw mán;yy	1
 长尾蹶鼠亚	cháng;pn wěi;um jué;zq shǔ;jv yà;ay	1
 长尾阔峡鲶	cháng;pn wěi;um kuò;mu xiá;uj nián;yx	1
@@ -41930,7 +41930,7 @@ sort: by_weight
 粗腿厚纹蟹	cū;mq tuǐ;og hòu;iz wén;sw xiè;di	1
 粗腿透翅蛾	cū;mq tuǐ;og tòu;zn chì;vx é;iw	1
 粗尾穿山甲	cū;mq wěi;um chuān;by shān;kl jiǎ;ol	10
-粗尾卷尾鼠	cū;mq wěi;um juàn;jv wěi;um shǔ;jv	1
+粗尾卷尾鼠	cū;mq wěi;um juǎn;jv wěi;um shǔ;jv	1
 粗尾毛鼻鲶	cū;mq wěi;um máo;pv bí;zw nián;yx	1
 粗尾下口鲶	cū;mq wěi;um xià;ab kǒu;la nián;yx	1
 粗纹顶盖螺	cū;mq wén;sw dǐng;dy gài;ym luó;ix	1
@@ -42097,7 +42097,7 @@ sort: by_weight
 大棘足躄鱼	dà;ar jí;uu zú;kz bì;uz yú;da	1
 大棘钻嘴鱼	dà;ar jí;uu zuān;jv zuǐ;ky yú;da	1
 大颊隐鳍鲶	dà;ar jiá;jy yǐn;ex qí;yo nián;yx	1
-大卷叶野螟	dà;ar juàn;jv yè;ku yě;ly míng;il	1
+大卷叶野螟	dà;ar juǎn;jv yè;ku yě;ly míng;il	1
 大颏尖唇鱼	dà;ar kē;wy jiān;xd chún;ik yú;da	1
 大孔粗盔鲶	dà;ar kǒng;zv cū;mq kuī;um nián;yx	1
 大孔颌吻鳗	dà;ar kǒng;zv hé;ry wěn;kw mán;yy	1
@@ -42179,7 +42179,7 @@ sort: by_weight
 大鳍蠕蛇鳗	dà;ar qí;yo rú;ie shé;ib mán;yy	1
 大鳍珍灯鱼	dà;ar qí;yo zhēn;wp dēng;hd yú;da	1
 大鳍锥首鱼	dà;ar qí;yo zhuī;jv shǒu;bz yú;da	1
-大青弹涂鱼	dà;ar qīng;fo dàn;gu tú;dm yú;da	1
+大青弹涂鱼	dà;ar qīng;fo tán;gu tú;dm yú;da	1
 大蠕形海葵	dà;ar rú;ie xíng;kp hǎi;dm kuí;ct	1
 达氏蝙蝠鱼	dá;zd shì;pv biān;ic fú;it yú;da	1
 达氏副丽鱼	dá;zd shì;pv fù;ad lì;ad yú;da	1
@@ -42515,7 +42515,7 @@ sort: by_weight
 单花新麦草	dān;bu huā;cb xīn;lt mài;fw cǎo;cu	1
 淡黄花百合	dàn;dh huáng;cb huā;cb bǎi;ab hé;rk	10
 淡黄捷泳鲶	dàn;dh huáng;cb jié;fz yǒng;dy nián;yx	1
-淡黄卷管螺	dàn;dh huáng;cb juàn;jv guǎn;vl luó;ix	1
+淡黄卷管螺	dàn;dh huáng;cb juǎn;jv guǎn;vl luó;ix	1
 淡灰眉岩鹀	dàn;dh huī;uh méi;uo yán;uu wú;gn	10
 单棘立旗鲷	dān;bu jí;uu lì;wb qí;fb diāo;yk	1
 单棘烛光鱼	dān;bu jí;uu zhú;hi guāng;xe yú;da	1
@@ -42650,7 +42650,7 @@ sort: by_weight
 岛屿肖叶甲	dǎo;nu yǔ;uy xiāo;xo yè;ku jiǎ;ol	1
 岛屿银汉鱼	dǎo;nu yǔ;uy yín;jg hàn;dy yú;da	1
 倒锥花龙胆	dào;rd zhuī;jv huā;cb lóng;yp dǎn;od	10
-稻纵卷叶螟	dào;hj zòng;sr juàn;jv yè;ku míng;il	10
+稻纵卷叶螟	dào;hj zòng;sr juǎn;jv yè;ku míng;il	10
 刀嘴凤冠雉	dāo;vp zuǐ;ky fèng;jy guān;bc zhì;uv	10
 德宾瑙脂鲤	dé;rx bīn;bb nǎo;wx zhī;oo lǐ;yl	1
 德布氏盲鳗	dé;rx bù;uj shì;pv máng;wo mán;yy	1
@@ -43509,7 +43509,7 @@ sort: by_weight
 短嘴金丝燕	duǎn;ub zuǐ;ky jīn;rb sī;sa yàn;ch	10
 短嘴山椒鸟	duǎn;ub zuǐ;ky shān;kl jiāo;ay niǎo;na	1
 短嘴旋木鹎	duǎn;ub zuǐ;ky xuàn;fz mù;ur bēi;pn	1
-短嘴旋木雀	duǎn;ub zuǐ;ky xuàn;fz mù;ur què;xv	1
+短嘴旋木雀	duǎn;ub zuǐ;ky xuán;fz mù;ur què;xv	1
 短嘴圆尾鹱	duǎn;ub zuǐ;ky yuán;wb wěi;um hù;ny	10
 对称丽脂鲤	duì;yc chèn;hx lì;ad zhī;oo lǐ;yl	1
 对称曲腹蛛	duì;yc chèn;hx qǔ;wc fù;ow zhū;iw	1
@@ -44458,7 +44458,7 @@ sort: by_weight
 分歧碘泡虫	fēn;bd qí;vv diǎn;ub pào;db chóng;vd	1
 粉髯林蜂鸟	fěn;mf rán;er lín;aa fēng;if niǎo;na	1
 粉软卧孔菌	fěn;mf ruǎn;iq wò;ib kǒng;zv jūn;ch	1
-分散光毛蟹	fēn;bd sǎn;cw guāng;xe máo;pv xiè;di	1
+分散光毛蟹	fēn;bd sàn;cw guāng;xe máo;pv xiè;di	1
 分生孢子梗	fēn;bd shēng;pf bāo;zb zǐ;la gěng;ag	10
 芬氏慈丽鱼	fēn;cf shì;pv cí;bx lì;ad yú;da	1
 芬氏花仙螺	fēn;cf shì;pv huā;cb xiān;ru luó;ix	1
@@ -44529,7 +44529,7 @@ sort: by_weight
 副柄臂胶鳚	fù;ad bǐng;an bì;uo jiāo;of wèi;yc	1
 副伯克氏菌	fù;ad bó;rb kè;ux shì;pv jūn;ch	1
 副伯纳特兽	fù;ad bó;rb nà;sn tè;nc shòu;bk	1
-副超小卷蛾	fù;ad chāo;tk xiǎo;lb juàn;jv é;iw	1
+副超小卷蛾	fù;ad chāo;tk xiǎo;lb juǎn;jv é;iw	1
 副齿边眼甲	fù;ad chǐ;vr biān;zl yǎn;og jiǎ;ol	1
 复齿铁角蕨	fù;pw chǐ;vr tiě;jf jiǎo;dy jué;cq	1
 腹唇凤仙花	fù;ow chún;ik fèng;jy xiān;ru huā;cb	1
@@ -44869,7 +44869,7 @@ sort: by_weight
 高山通泉草	gāo;wk shān;kl tōng;zy quán;bu cǎo;cu	1
 高山勿忘草	gāo;wk shān;kl wù;bp wàng;wx cǎo;cu	1
 高山小米草	gāo;wk shān;kl xiǎo;lb mǐ;ba cǎo;cu	1
-高山旋木雀	gāo;wk shān;kl xuàn;fz mù;ur què;xv	1
+高山旋木雀	gāo;wk shān;kl xuán;fz mù;ur què;xv	1
 高山丫蕊花	gāo;wk shān;kl yā;bl ruǐ;cx huā;cb	1
 高山鸭嘴鲶	gāo;wk shān;kl yā;jn zuǐ;ky nián;yx	1
 高山野丁香	gāo;wk shān;kl yě;ly dīng;al xiāng;ho	10
@@ -45237,7 +45237,7 @@ sort: by_weight
 光灿下口鲶	guāng;xe càn;hu xià;ab kǒu;la nián;yx	1
 广翅鲎亚纲	guǎng;di chì;vx hòu;xy yà;ay gāng;sx	10
 广翅鲎亚目	guǎng;di chì;vx hòu;xy yà;ay mù;we	10
-广翅小卷蛾	guǎng;di chì;vx xiǎo;lb juàn;jv é;iw	1
+广翅小卷蛾	guǎng;di chì;vx xiǎo;lb juǎn;jv é;iw	1
 广翅眼天牛	guǎng;di chì;vx yǎn;og tiān;ad niú;pu	1
 光唇碘泡虫	guāng;xe chún;ik diǎn;ub pào;db chóng;vd	1
 光唇两极虫	guāng;xe chún;ik liǎng;ar jí;aj chóng;vd	1
@@ -45247,7 +45247,6 @@ sort: by_weight
 光刺兔唇花	guāng;xe cì;ud tù;dd chún;ik huā;cb	1
 光带烛光鱼	guāng;xe dài;cj zhú;hi guāng;xe yú;da	1
 广德真厚螺	guǎng;di dé;rx zhēn;ub hòu;iz luó;ix	1
-广东弹涂鱼	guǎng;di dōng;ax dàn;gu tú;dm yú;da	1
 广东凤尾蕨	guǎng;di dōng;ax fèng;jy wěi;um jué;cq	1
 广东凤丫蕨	guǎng;di dōng;ax fèng;jy yā;bl jué;cq	1
 广东金钱草	guǎng;di dōng;ax jīn;rb qián;jj cǎo;cu	1
@@ -45258,6 +45257,7 @@ sort: by_weight
 广东清溪蟹	guǎng;di dōng;ax qīng;do xī;dd xiè;di	1
 广东球孢虫	guǎng;di dōng;ax qiú;wq bāo;zb chóng;vd	1
 广东水莎草	guǎng;di dōng;ax shuǐ;ln suō;cu cǎo;cu	1
+广东弹涂鱼	guǎng;di dōng;ax tán;gu tú;dm yú;da	1
 广东团扇蕨	guǎng;di dōng;ax tuán;wc shàn;hx jué;cq	1
 广东万年青	guǎng;di dōng;ax wàn;av nián;pf qīng;fo	1
 广东尾孢虫	guǎng;di dōng;ax wěi;um bāo;zb chóng;vd	1
@@ -45581,7 +45581,7 @@ sort: by_weight
 褐斑刺尾鱼	hè;pr bān;ww cì;ud wěi;um yú;da	1
 褐斑裸胸鳝	hè;pr bān;ww luǒ;pg xiōng;ox shàn;yk	1
 褐斑铁甲虫	hè;pr bān;ww tiě;jf jiǎ;ol chóng;vd	1
-褐斑小卷蛾	hè;pr bān;ww xiǎo;lb juàn;jv é;iw	1
+褐斑小卷蛾	hè;pr bān;ww xiǎo;lb juǎn;jv é;iw	1
 荷包山桂花	hé;ck bāo;bs shān;kl guì;at huā;cb	1
 河北碘泡虫	hé;dk běi;lb diǎn;ub pào;db chóng;vd	1
 河北对囊蕨	hé;dk běi;lb duì;yc náng;gy jué;cq	1
@@ -45925,7 +45925,7 @@ sort: by_weight
 黑合蹄盖蕨	hēi;lh hé;rk tí;zj gài;ym jué;cq	1
 黑横带锦鱼	hēi;lh héng;ab dài;cj jǐn;jj yú;da	1
 黑红阔嘴鸟	hēi;lh hóng;sg kuò;mu zuǐ;ky niǎo;na	1
-黑喉缝叶莺	hēi;lh hóu;ku fèng;sf yè;ku yīng;cn	1
+黑喉缝叶莺	hēi;lh hóu;ku féng;sf yè;ku yīng;cn	1
 黑喉辉蜂鸟	hēi;lh hóu;ku huī;gi fēng;if niǎo;na	1
 黑喉毛脚燕	hēi;lh hóu;ku máo;pv jiǎo;oe yàn;ch	1
 黑喉苇鹪鹩	hēi;lh hóu;ku wěi;cw jiāo;rn liáo;dn	1
@@ -45971,7 +45971,7 @@ sort: by_weight
 黑鳞轴脉蕨	hēi;lh lín;yf zhóu;iy mài;oy jué;cq	1
 黑绿烙铁头	hēi;lh lǜ;su lào;hk tiě;jf tóu;dd	1
 黑脉金斑蝶	hēi;lh mài;oy jīn;rb bān;ww dié;ia	1
-黑脉小卷蛾	hēi;lh mài;oy xiǎo;lb juàn;jv é;iw	1
+黑脉小卷蛾	hēi;lh mài;oy xiǎo;lb juǎn;jv é;iw	1
 黑毛毛壳蟹	hēi;lh máo;pv máo;pv ké;tj xiè;di	1
 黑毛四照花	hēi;lh máo;pv sì;we zhào;oh huā;cb	1
 黑眉辉蜂鸟	hēi;lh méi;uo huī;gi fēng;if niǎo;na	1
@@ -46156,7 +46156,7 @@ sort: by_weight
 黑指波纹蟹	hēi;lh zhǐ;fo bō;dp wén;sw xiè;di	1
 黑痣凤凰螺	hēi;lh zhì;bx fèng;jy huáng;jw luó;ix	1
 黑肢朴丽鱼	hēi;lh zhī;ov pǔ;ab lì;ad yú;da	1
-黑痣小卷蛾	hēi;lh zhì;bx xiǎo;lb juàn;jv é;iw	1
+黑痣小卷蛾	hēi;lh zhì;bx xiǎo;lb juǎn;jv é;iw	1
 黑轴凤丫蕨	hēi;lh zhóu;iy fèng;jy yā;bl jué;cq	1
 黑壮象鼻鱼	hēi;lh zhuàng;lt xiàng;du bí;zw yú;da	1
 黑紫彩叶草	hēi;lh zǐ;vx cǎi;vp yè;ku cǎo;cu	1
@@ -46468,7 +46468,7 @@ sort: by_weight
 红胸龙鳗鳅	hóng;sg xiōng;ox lóng;yp mán;yy qiū;yh	1
 红胸秋沙鸭	hóng;sg xiōng;ox qiū;hh shā;du yā;jn	10
 红胸太阳鱼	hóng;sg xiōng;ox tài;dd yáng;eo yú;da	1
-红胸知更鸟	hóng;sg xiōng;ox zhī;uk gèng;an niǎo;na	1
+红胸知更鸟	hóng;sg xiōng;ox zhī;uk gēng;an niǎo;na	1
 红胸啄花鸟	hóng;sg xiōng;ox zhuó;ku huā;cb niǎo;na	1
 红袖凤凰螺	hóng;sg xiù;py fèng;jy huáng;jw luó;ix	1
 红牙棘茄鱼	hóng;sg yá;gp jí;uu qié;ck yú;da	1
@@ -46532,7 +46532,7 @@ sort: by_weight
 喉肛狮子鱼	hóu;ku gāng;og shī;qj zi;la yú;da	1
 后光虹灯鱼	hòu;ik guāng;xe hóng;ig dēng;hd yú;da	1
 后光眶灯鱼	hòu;ik guāng;xe kuàng;ow dēng;hd yú;da	1
-后黑小卷蛾	hòu;ik hēi;lh xiǎo;lb juàn;jv é;iw	1
+后黑小卷蛾	hòu;ik hēi;lh xiǎo;lb juǎn;jv é;iw	1
 厚棘六枪虫	hòu;iz jí;uu liù;wb qiāng;av chóng;vd	1
 后剑纹夜蛾	hòu;ik jiàn;qd wén;sw yè;ww é;iw	1
 厚壳碘泡虫	hòu;iz ké;tj diǎn;ub pào;db chóng;vd	1
@@ -46730,7 +46730,7 @@ sort: by_weight
 华彩背叶虫	huá;ru cǎi;vp bèi;bo yè;ku chóng;vd	1
 滑翅卵沫蝉	huá;do chì;vx luǎn;pd mò;dw chán;iu	1
 花翅山椒鸟	huā;cb chì;vx shān;kl jiāo;ay niǎo;na	1
-花翅小卷蛾	huā;cb chì;vx xiǎo;lb juàn;jv é;iw	1
+花翅小卷蛾	huā;cb chì;vx xiǎo;lb juǎn;jv é;iw	1
 花带格粒螺	huā;cb dài;cj gé;ak lì;ml luó;ix	1
 花蜑马蹄螺	huā;cb dàn;zi mǎ;va tí;zj luó;ix	1
 花点石斑鱼	huā;cb diǎn;vh shí;ak bān;ww yú;da	1
@@ -47203,7 +47203,7 @@ sort: by_weight
 灰斑鮨丽鱼	huī;uh bān;ww yì;yo lì;ad yú;da	1
 灰背叉柱花	huī;uh bèi;bo chā;yd zhù;av huā;cb	1
 灰背大鼯鼠	huī;uh bèi;bo dà;ar wú;jk shǔ;jv	1
-灰背缝叶莺	huī;uh bèi;bo fèng;sf yè;ku yīng;cn	1
+灰背缝叶莺	huī;uh bèi;bo féng;sf yè;ku yīng;cn	1
 灰背节肢蕨	huī;uh bèi;bo jié;ce zhī;ov jué;cq	1
 灰背老鹳草	huī;uh bèi;bo lǎo;lb guàn;cn cǎo;cu	1
 灰背瘤足蕨	huī;uh bèi;bo liú;bt zú;kz jué;cq	1
@@ -47212,7 +47212,7 @@ sort: by_weight
 灰背铁线蕨	huī;uh bèi;bo tiě;jf xiàn;sj jué;cq	1
 灰扁隆头鱼	huī;uh biǎn;hc lóng;eu tóu;dd yú;da	1
 灰边宅泥鱼	huī;uh biān;zl zhái;bq ní;db yú;da	1
-灰翅小卷蛾	huī;uh chì;vx xiǎo;lb juàn;jv é;iw	1
+灰翅小卷蛾	huī;uh chì;vx xiǎo;lb juǎn;jv é;iw	1
 灰翅印加雀	huī;uh chì;vx yìn;pe jiā;lk què;xv	1
 会东两极虫	huì;ry dōng;ax liǎng;ar jí;aj chóng;vd	1
 灰短嘴澳鸦	huī;uh duǎn;ub zuǐ;ky ào;dd yā;yn	1
@@ -47588,7 +47588,7 @@ sort: by_weight
 夹竹桃天蛾	jiā;ar zhú;gg táo;av tiān;ad é;iw	10
 假紫万年青	jiǎ;ry zǐ;vx wàn;av nián;pf qīng;fo	1
 尖阿蹄盖蕨	jiān;xd ā;ek tí;zj gài;ym jué;cq	1
-肩白卷管螺	jiān;ho bái;po juàn;jv guǎn;vl luó;ix	1
+肩白卷管螺	jiān;ho bái;po juǎn;jv guǎn;vl luó;ix	1
 肩斑玻璃鱼	jiān;ho bān;ww bō;wp li;wn yú;da	1
 肩斑刺尾鲷	jiān;ho bān;ww cì;ud wěi;um diāo;yk	1
 肩斑刺尾鱼	jiān;ho bān;ww cì;ud wěi;um yú;da	1
@@ -47618,7 +47618,7 @@ sort: by_weight
 剑齿蛇根草	jiàn;qd chǐ;vr shé;ib gēn;ag cǎo;cu	1
 尖齿铁角蕨	jiān;xd chǐ;vr tiě;jf jiǎo;dy jué;cq	1
 尖齿兔脂鲤	jiān;xd chǐ;vr tù;dd zhī;oo lǐ;yl	1
-尖翅小卷蛾	jiān;xd chì;vx xiǎo;lb juàn;jv é;iw	1
+尖翅小卷蛾	jiān;xd chì;vx xiǎo;lb juǎn;jv é;iw	1
 尖翅星弄蝶	jiān;xd chì;vx xīng;ou nòng;wc dié;ia	1
 尖翅银灰蝶	jiān;xd chì;vx yín;jg huī;uh dié;ia	1
 简触花蟹蛛	jiǎn;vo chù;di huā;cb xiè;di zhū;iw	1
@@ -47632,7 +47632,7 @@ sort: by_weight
 剪刀手螃蟹	jiǎn;bd dāo;vp shǒu;pf páng;if xiè;di	1
 建德西红花	jiàn;zy dé;rx xī;ak hóng;sg huā;cb	1
 尖顶滑鸟蛤	jiān;xd dǐng;dy huá;do niǎo;na há;ik	10
-尖顶小卷蛾	jiān;xd dǐng;dy xiǎo;lb juàn;jv é;iw	1
+尖顶小卷蛾	jiān;xd dǐng;dy xiǎo;lb juǎn;jv é;iw	1
 尖顶织纹螺	jiān;xd dǐng;dy zhī;sv wén;sw luó;ix	1
 监督吸蜜鸟	jiān;lm dū;uo xī;kj mì;bi niǎo;na	1
 尖萼佛甲草	jiān;xd è;ck fó;rf jiǎ;ol cǎo;cu	1
@@ -47772,7 +47772,7 @@ sort: by_weight
 尖叶莲座蕨	jiān;xd yè;ku lián;ci zuò;gr jué;cq	1
 剑叶鳞始蕨	jiàn;qd yè;ku lín;yf shǐ;nk jué;cq	1
 箭叶陵齿蕨	jiàn;vd yè;ku líng;ew chǐ;vr jué;cq	1
-剑叶龙血树	jiàn;qd yè;ku lóng;yp xiě;pm shù;ac	1
+剑叶龙血树	jiàn;qd yè;ku lóng;yp xuè;pm shù;ac	1
 尖叶螺序草	jiān;xd yè;ku luó;ix xù;gy cǎo;cu	1
 尖叶拟绢藓	jiān;xd yè;ku nǐ;fr juàn;so xiǎn;cy	1
 尖叶拟蕨藓	jiān;xd yè;ku nǐ;fr jué;cq xiǎn;cy	1
@@ -48319,9 +48319,9 @@ sort: by_weight
 绢毛蝇子草	juàn;so máo;pv yíng;id zi;la cǎo;cu	1
 绢茸火绒草	juàn;so róng;ce huǒ;br róng;su cǎo;cu	1
 鹃三宝鸟目	juān;kn sān;ae bǎo;by niǎo;na mù;we	10
-卷须寄生鲶	juàn;jv xū;py jì;bk shēng;pf nián;yx	1
-卷须视星鲶	juàn;jv xū;py shì;pj xīng;ou nián;yx	1
-卷叶象鼻虫	juàn;jv yè;ku xiàng;du bí;zw chóng;vd	1
+卷须寄生鲶	juǎn;jv xū;py jì;bk shēng;pf nián;yx	1
+卷须视星鲶	juǎn;jv xū;py shì;pj xīng;ou nián;yx	1
+卷叶象鼻虫	juǎn;jv yè;ku xiàng;du bí;zw chóng;vd	1
 绢叶旋覆花	juàn;so yè;ku xuán;fz fù;xw huā;cb	1
 卷折馒头蟹	juǎn;jv zhé;ft mán;uy tou;dd xiè;di	1
 卷柱头苔草	juǎn;jv zhù;av tóu;dd tái;ck cǎo;cu	1
@@ -49282,7 +49282,7 @@ sort: by_weight
 恋爱豆腐果	liàn;wx ài;vy dòu;ab fu;gr guǒ;ta	1
 镰瓣凤仙花	lián;jj bàn;xg fèng;jy xiān;ru huā;cb	1
 镰翅绿尺蛾	lián;jj chì;vx lǜ;su chǐ;un é;iw	10
-镰翅小卷蛾	lián;jj chì;vx xiǎo;lb juàn;jv é;iw	1
+镰翅小卷蛾	lián;jj chì;vx xiǎo;lb juǎn;jv é;iw	1
 镰翅羊耳蒜	lián;jj chì;vx yáng;bf ěr;ol suàn;cu	10
 镰刀束腰蟹	lián;jj dāo;vp shù;gr yāo;on xiè;di	1
 镰萼凤仙花	lián;jj è;ck fèng;jy xiān;ru huā;cb	1
@@ -50453,7 +50453,7 @@ sort: by_weight
 毛足陆方蟹	máo;pv zú;kz lù;ej fāng;wv xiè;di	1
 毛足铁线蕨	máo;pv zú;kz tiě;jf xiàn;sj jué;cq	1
 毛足圆轴蟹	máo;pv zú;kz yuán;wb zhóu;iy xiè;di	1
-美斑小卷蛾	měi;yd bān;ww xiǎo;lb juàn;jv é;iw	1
+美斑小卷蛾	měi;yd bān;ww xiǎo;lb juǎn;jv é;iw	1
 美带朴丽鱼	měi;yd dài;cj pǔ;ab lì;ad yú;da	1
 梅杜莎角龙	méi;am dù;at shā;cu jiǎo;dy lóng;yp	1
 梅尔蝴蝶鱼	méi;am ěr;dx hú;io dié;ia yú;da	1
@@ -51066,7 +51066,7 @@ sort: by_weight
 拟单宫线虫	nǐ;fr dān;bu gōng;bk xiàn;sj chóng;vd	1
 拟单性木兰	nǐ;fr dān;bu xìng;xu mù;ur lán;bs	1
 拟刀角瓢虫	nǐ;fr dāo;vp jiǎo;dy piáo;xg chóng;vd	1
-拟顶小卷蛾	nǐ;fr dǐng;dy xiǎo;lb juàn;jv é;iw	1
+拟顶小卷蛾	nǐ;fr dǐng;dy xiǎo;lb juǎn;jv é;iw	1
 拟斗牛犬蚁	nǐ;fr dòu;ud niú;pu quǎn;dd yǐ;iy	1
 拟短棘海鲂	nǐ;fr duǎn;ub jí;uu hǎi;dm fáng;yf	1
 拟短体线虫	nǐ;fr duǎn;ub tǐ;rb xiàn;sj chóng;vd	1
@@ -51850,7 +51850,7 @@ sort: by_weight
 浅色天竺鲷	qiǎn;dj sè;db tiān;ad zhú;ve diāo;yk	1
 铅色云南虫	qiān;jk sè;db yún;ag nán;ug chóng;vd	1
 千山山梅花	qiān;pu shān;kl shān;kl méi;am huā;cb	1
-钱氏卷尾鼠	qián;jj shì;pv juàn;jv wěi;um shǔ;jv	1
+钱氏卷尾鼠	qián;jj shì;pv juǎn;jv wěi;um shǔ;jv	1
 钱氏陵齿蕨	qián;jj shì;pv líng;ew chǐ;vr jué;cq	1
 纤手梭子蟹	qiàn;sq shǒu;pf suō;aw zi;la xiè;di	1
 浅水光蟾鱼	qiǎn;dj shuǐ;ln guāng;xe chán;ik yú;da	1
@@ -51860,7 +51860,7 @@ sort: by_weight
 迁徙的候鸟	qiān;zq xǐ;rz de;bu hòu;ru niǎo;na	10
 前小派伦螨	qián;bd xiǎo;lb pài;dy lún;rl mǎn;il	1
 浅叶贝绵蟹	qiǎn;dj yè;ku bèi;kr mián;sj xiè;di	1
-潜叶小卷蛾	qián;do yè;ku xiǎo;lb juàn;jv é;iw	1
+潜叶小卷蛾	qián;do yè;ku xiǎo;lb juǎn;jv é;iw	1
 潜蝇姬小蜂	qián;do yíng;id jī;ni xiǎo;lb fēng;if	1
 前原鹅观草	qián;bd yuán;ix é;wn guān;yj cǎo;cu	1
 千针万线草	qiān;pu zhēn;ju wàn;av xiàn;sj cǎo;cu	1
@@ -52049,7 +52049,7 @@ sort: by_weight
 球萼蝇子草	qiú;wq è;ck yíng;id zi;la cǎo;cu	1
 球根老鹳草	qiú;wq gēn;ag lǎo;lb guàn;cn cǎo;cu	1
 球果牧根草	qiú;wq guǒ;ta mù;nw gēn;ag cǎo;cu	1
-球果小卷蛾	qiú;wq guǒ;ta xiǎo;lb juàn;jv é;iw	1
+球果小卷蛾	qiú;wq guǒ;ta xiǎo;lb juǎn;jv é;iw	1
 毬果植物门	qiú;mq guǒ;ta zhí;aq wù;nw mén;dv	10
 球果植物门	qiú;wq guǒ;ta zhí;aq wù;nw mén;dv	10
 俅江苍山蕨	qiú;rq jiāng;dg cāng;cv shān;kl jué;cq	1
@@ -53269,7 +53269,7 @@ sort: by_weight
 瘦大牙鲸鲶	shòu;by dà;ar yá;gp jīng;yx nián;yx	1
 手盗龙形类	shǒu;pf dào;dm lóng;yp xíng;kp lèi;md	10
 瘦棍腿天牛	shòu;by gùn;ab tuǐ;og tiān;ad niú;pu	1
-瘦花小卷蛾	shòu;by huā;cb xiǎo;lb juàn;jv é;iw	1
+瘦花小卷蛾	shòu;by huā;cb xiǎo;lb juǎn;jv é;iw	1
 兽脚类恐龙	shòu;bk jiǎo;oe lèi;md kǒng;gx lóng;yp	1
 狩猎巨蟹蛛	shòu;qc liè;qo jù;kk xiè;di zhū;iw	1
 守门寄居蟹	shǒu;bc mén;dv jì;bk jū;ug xiè;di	1
@@ -53424,7 +53424,7 @@ sort: by_weight
 双齿相手蟹	shuāng;yy chǐ;vr xiāng;ao shǒu;pf xiè;di	1
 双刺寄居蟹	shuāng;yy cì;ud jì;bk jū;ug xiè;di	1
 双刺龙泉虫	shuāng;yy cì;ud lóng;yp quán;bu chóng;vd	1
-双刺小卷蛾	shuāng;yy cì;ud xiǎo;lb juàn;jv é;iw	1
+双刺小卷蛾	shuāng;yy cì;ud xiǎo;lb juǎn;jv é;iw	1
 双簇花蟹蛛	shuāng;yy cù;vu huā;cb xiè;di zhū;iw	1
 双带副绯鲤	shuāng;yy dài;cj fù;ad fēi;sf lǐ;yl	1
 双带海鲱鲤	shuāng;yy dài;cj hǎi;dm fēi;yf lǐ;yl	1
@@ -54655,7 +54655,7 @@ sort: by_weight
 弯叶日中花	wān;wg yè;ku rì;wa zhōng;kl huā;cb	1
 弯羽鳞毛蕨	wān;wg yǔ;xx lín;yf máo;pv jué;cq	1
 弯月蝴蝶鱼	wān;wg yuè;ke hú;io dié;ia yú;da	1
-弯月小卷蛾	wān;wg yuè;ke xiǎo;lb juàn;jv é;iw	1
+弯月小卷蛾	wān;wg yuè;ke xiǎo;lb juǎn;jv é;iw	1
 万载华溪蟹	wàn;av zǎi;gi huá;ru xī;dd xiè;di	1
 弯折猪笼草	wān;wg zhé;ft zhū;qo lóng;vl cǎo;cu	1
 弯柱唐松草	wān;wg zhù;av táng;gk sōng;ag cǎo;cu	1
@@ -55684,7 +55684,7 @@ sort: by_weight
 狭翅铁角蕨	xiá;qj chì;vx tiě;jf jiǎo;dy jué;cq	1
 狭翅兔儿风	xiá;qj chì;vx tù;dd er;pv fēng;jx	10
 狭翅兔耳风	xiá;qj chì;vx tù;dd ěr;ol fēng;jx	10
-狭翅小卷蛾	xiá;qj chì;vx xiǎo;lb juàn;jv é;iw	1
+狭翅小卷蛾	xiá;qj chì;vx xiǎo;lb juǎn;jv é;iw	1
 狭翅羊耳蒜	xiá;qj chì;vx yáng;bf ěr;ol suàn;cu	10
 狭顶鳞毛蕨	xiá;qj dǐng;dy lín;yf máo;pv jué;cq	1
 狭萼冠唇花	xiá;qj è;ck guān;bc chún;ik huā;cb	1
@@ -55812,7 +55812,7 @@ sort: by_weight
 线虫捕食菌	xiàn;sj chóng;vd bǔ;ff shí;rg jūn;ch	10
 线虫动物门	xiàn;sj chóng;vd dòng;yl wù;nw mén;dv	10
 腺刺马银花	xiàn;ou cì;ud mǎ;va yín;jg huā;cb	1
-仙达龙血树	xiān;ru dá;zd lóng;yp xiě;pm shù;ac	10
+仙达龙血树	xiān;ru dá;zd lóng;yp xuè;pm shù;ac	10
 线带天竺鲷	xiàn;sj dài;cj tiān;ad zhú;ve diāo;yk	1
 线带鹦竺鲷	xiàn;sj dài;cj yīng;bn zhú;ve diāo;yk	1
 腺顶突吸虫	xiàn;ou dǐng;dy tū;bq xī;kj chóng;vd	1
@@ -56375,7 +56375,7 @@ sort: by_weight
 小嘴下口鲶	xiǎo;lb zuǐ;ky xià;ab kǒu;la nián;yx	1
 蟹螯织纹螺	xiè;di áo;fi zhī;sv wén;sw luó;ix	1
 斜斑普提鱼	xié;rd bān;ww pǔ;bo tí;fz yú;da	1
-斜斑小卷蛾	xié;rd bān;ww xiǎo;lb juàn;jv é;iw	1
+斜斑小卷蛾	xié;rd bān;ww xiǎo;lb juǎn;jv é;iw	1
 楔斑猪齿鱼	xiē;ad bān;ww zhū;qo chǐ;vr yú;da	1
 楔孢黑粉菌	xiē;ad bāo;zb hēi;lh fěn;mf jūn;ch	1
 楔苞楼梯草	xiē;ad bāo;cb lóu;an tī;ad cǎo;cu	1
@@ -56417,7 +56417,7 @@ sort: by_weight
 斜纹晃盖螺	xié;rd wén;sw huǎng;og gài;ym luó;ix	1
 斜纹朴丽鱼	xié;rd wén;sw pǔ;ab lì;ad yú;da	1
 斜吻溪脂鲤	xié;rd wěn;kw xī;dd zhī;oo lǐ;yl	1
-斜纹小卷蛾	xié;rd wén;sw xiǎo;lb juàn;jv é;iw	1
+斜纹小卷蛾	xié;rd wén;sw xiǎo;lb juǎn;jv é;iw	1
 斜纹夜盗虫	xié;rd wén;sw yè;ww dào;dm chóng;vd	1
 斜下假瘤蕨	xié;rd xià;ab jiǎ;ry liú;bt jué;cq	1
 楔形副棘鳅	xiē;ad xíng;kp fù;ad jí;uu qiū;yh	1
@@ -56886,7 +56886,7 @@ sort: by_weight
 眼镜啄花鸟	yǎn;og jìng;je zhuó;ku huā;cb niǎo;na	1
 岩居点地梅	yán;uu jū;ug diǎn;vh dì;ty méi;am	10
 岩居马先蒿	yán;uu jū;ug mǎ;va xiān;ne hāo;ck	10
-岩卷尾袋貂	yán;uu juàn;jv wěi;um dài;ry diāo;vk	1
+岩卷尾袋貂	yán;uu juǎn;jv wěi;um dài;ry diāo;vk	1
 眼眶牛尾鱼	yǎn;og kuàng;ow niú;pu wěi;um yú;da	1
 艳丽齿唇兰	yàn;fb lì;ad chǐ;vr chún;ik lán;bs	10
 岩鲤碘泡虫	yán;uu lǐ;yl diǎn;ub pào;db chóng;vd	1
@@ -57216,7 +57216,7 @@ sort: by_weight
 蚁形金小蜂	yǐ;iy xíng;kp jīn;rb xiǎo;lb fēng;if	1
 鮨形朴丽鱼	yì;yo xíng;kp pǔ;ab lì;ad yú;da	1
 异形尾孢虫	yì;sc xíng;kp wěi;um bāo;zb chóng;vd	1
-异形小卷蛾	yì;sc xíng;kp xiǎo;lb juàn;jv é;iw	1
+异形小卷蛾	yì;sc xíng;kp xiǎo;lb juǎn;jv é;iw	1
 异型蝎舵鱼	yì;sc xíng;kt xiē;ir duò;vb yú;da	1
 异形藻片蟹	yì;sc xíng;kp zǎo;ca piàn;pv xiè;di	1
 异型粘体虫	yì;sc xíng;kt zhān;mv tǐ;rb chóng;vd	1
@@ -57328,9 +57328,9 @@ sort: by_weight
 银色突吻鳗	yín;jg sè;db tū;bq wěn;kw mán;yy	1
 银色新银鱼	yín;jg sè;db xīn;lt yín;jg yú;da	1
 银色耶光鱼	yín;jg sè;db yé;ee guāng;xe yú;da	1
-银身弹涂鱼	yín;jg shēn;zc dàn;gu tú;dm yú;da	1
 银身红娘鱼	yín;jg shēn;zc hóng;sg niáng;nl yú;da	1
 银身蝴蝶鱼	yín;jg shēn;zc hú;io dié;ia yú;da	1
+银身弹涂鱼	yín;jg shēn;zc tán;gu tú;dm yú;da	1
 荫生冷水花	yīn;co shēng;pf lěng;ds shuǐ;ln huā;cb	1
 荫生鼠尾草	yīn;co shēng;pf shǔ;jv wěi;um cǎo;cu	1
 阴生沿阶草	yīn;eo shēng;pf yán;dk jiē;ej cǎo;cu	1
@@ -57346,7 +57346,7 @@ sort: by_weight
 银纹红袖蝶	yín;jg wén;sw hóng;sg xiù;py dié;ia	1
 隐纹花松鼠	yǐn;ex wén;sw huā;cb sōng;ag shǔ;jv	10
 蚓纹石斑鱼	yǐn;il wén;sw shí;ak bān;ww yú;da	1
-银线弹涂鱼	yín;jg xiàn;sj dàn;gu tú;dm yú;da	1
+银线弹涂鱼	yín;jg xiàn;sj tán;gu tú;dm yú;da	1
 印小祈祷螳	yìn;pe xiǎo;lb qí;pt dǎo;pc táng;it	1
 银胸斧脂鲤	yín;jg xiōng;ox fǔ;ft zhī;oo lǐ;yl	1
 银胸阔嘴鸟	yín;jg xiōng;ox kuò;mu zuǐ;ky niǎo;na	1
@@ -57575,7 +57575,7 @@ sort: by_weight
 圆斑方瓢虫	yuán;wb bān;ww fāng;wv piáo;xg chóng;vd	1
 圆瓣虎耳草	yuán;wb bàn;xg hǔ;hj ěr;ol cǎo;cu	1
 圆瓣冷水花	yuán;wb bàn;xg lěng;ds shuǐ;ln huā;cb	1
-圆斑小卷蛾	yuán;wb bān;ww xiǎo;lb juàn;jv é;iw	1
+圆斑小卷蛾	yuán;wb bān;ww xiǎo;lb juǎn;jv é;iw	1
 圆斑驯丽鱼	yuán;wb bān;ww xùn;mi lì;ad yú;da	1
 圆苞金足草	yuán;wb bāo;cb jīn;rb zú;kz cǎo;cu	1
 圆孢牛肝菌	yuán;wb bāo;zb niú;pu gān;og jūn;ch	1
@@ -57614,7 +57614,7 @@ sort: by_weight
 缘带宝丽鱼	yuán;su dài;cj bǎo;by lì;ad yú;da	1
 原带天竺鲷	yuán;ix dài;cj tiān;ad zhú;ve diāo;yk	1
 圆点蝙蝠鱼	yuán;wb diǎn;vh biān;ic fú;it yú;da	1
-圆点小卷蛾	yuán;wb diǎn;vh xiǎo;lb juàn;jv é;iw	1
+圆点小卷蛾	yuán;wb diǎn;vh xiǎo;lb juǎn;jv é;iw	1
 圆顶华溪蟹	yuán;wb dǐng;dy huá;ru xī;dd xiè;di	1
 元鼎黄姑鱼	yuán;aw dǐng;po huáng;cb gū;ng yú;da	1
 圆顶假瘤蕨	yuán;wb dǐng;dy jiǎ;ry liú;bt jué;cq	1
@@ -57823,7 +57823,7 @@ sort: by_weight
 云南缺齿鼩	yún;ag nán;ug quē;fg chǐ;vr qú;jj	10
 云南双盾木	yún;ag nán;ug shuāng;yy dùn;io mù;ur	10
 云杉花蟹蛛	yún;ag shān;ap huā;cb xiè;di zhū;iw	1
-云杉小卷蛾	yún;ag shān;ap xiǎo;lb juàn;jv é;iw	1
+云杉小卷蛾	yún;ag shān;ap xiǎo;lb juǎn;jv é;iw	1
 云纹海猪鱼	yún;ag wén;sw hǎi;dm zhū;qo yú;da	1
 云纹滑油鲶	yún;ag wén;sw huá;do yóu;dy nián;yx	1
 云纹棘茄鱼	yún;ag wén;sw jí;uu qié;ck yú;da	1
@@ -58178,7 +58178,7 @@ sort: by_weight
 直翅目昆虫	zhí;uq chì;vx mù;we kūn;ob chóng;vd	1
 枝翅珠子木	zhī;av chì;vx zhū;ww zi;la mù;ur	10
 栉刺灯笼鱼	zhì;ae cì;ud dēng;hd lóng;vl yú;da	1
-直带小卷蛾	zhí;uq dài;cj xiǎo;lb juàn;jv é;iw	1
+直带小卷蛾	zhí;uq dài;cj xiǎo;lb juǎn;jv é;iw	1
 枝多管水母	zhī;av duō;xx guǎn;vl shuǐ;ln mǔ;md	1
 治多虎耳草	zhì;dk duō;xx hǔ;hj ěr;ol cǎo;cu	1
 直萼虎耳草	zhí;uq è;ck hǔ;hj ěr;ol cǎo;cu	1
@@ -58201,7 +58201,7 @@ sort: by_weight
 直角真管螺	zhí;uq jiǎo;dy zhēn;ub guǎn;vl luó;ix	1
 织锦巴非蛤	zhī;sv jǐn;jj bā;sl fēi;ls há;ik	10
 直茎鼠曲草	zhí;uq jīng;cj shǔ;jv qǔ;wc cǎo;cu	1
-直茎小卷蛾	zhí;uq jīng;cj xiǎo;lb juàn;jv é;iw	1
+直茎小卷蛾	zhí;uq jīng;cj xiǎo;lb juǎn;jv é;iw	1
 直距翠雀花	zhí;uq jù;zj cuì;xu què;xv huā;cb	1
 直距凤仙花	zhí;uq jù;zj fèng;jy xiān;ru huā;cb	1
 栉孔虾虎鱼	zhì;ae kǒng;zv xiā;ix hǔ;hj yú;da	1
@@ -58786,7 +58786,7 @@ sort: by_weight
 棕甲辉蜂鸟	zōng;au jiǎ;ol huī;gi fēng;if niǎo;na	1
 纵颊鰕虎鱼	zòng;sr jiá;jy xiā;yy hǔ;hj yú;da	1
 棕颈钩嘴鹛	zōng;au jǐng;jy gōu;jg zuǐ;ky méi;un	1
-纵卷叶野螟	zòng;sr juàn;jv yè;ku yě;ly míng;il	1
+纵卷叶野螟	zòng;sr juǎn;jv yè;ku yě;ly míng;il	1
 棕眶锯雀鲷	zōng;au kuàng;ow jù;jg què;xv diāo;yk	1
 纵肋饰孔螺	zòng;sr lèi;ol shì;uj kǒng;zv luó;ix	1
 纵裂甲藻纲	zòng;sr liè;dy jiǎ;ol zǎo;ca gāng;sx	10
@@ -60622,7 +60622,7 @@ sort: by_weight
 多刺管吻海龙	duō;xx cì;ud guǎn;vl wěn;kw hǎi;dm lóng;yp	1
 多刺棘光鳃鲷	duō;xx cì;ud jí;uu guāng;xe sāi;yx diāo;yk	1
 多刺假棘甲鲶	duō;xx cì;ud jiǎ;ry jí;uu jiǎ;ol nián;yx	1
-多刺卷尾豪猪	duō;xx cì;ud juàn;jv wěi;um háo;wu zhū;qo	10
+多刺卷尾豪猪	duō;xx cì;ud juǎn;jv wěi;um háo;wu zhū;qo	10
 多刺毛贝绵蟹	duō;xx cì;ud máo;pv bèi;kr mián;sj xiè;di	1
 多刺似美花介	duō;xx cì;ud sì;rr měi;yd huā;cb jiè;rl	10
 多刺陶乐棘鲶	duō;xx cì;ud táo;ef lè;px jí;uu nián;yx	1
@@ -61589,7 +61589,7 @@ sort: by_weight
 黄河裸裂尻鱼	huáng;cb hé;dk luǒ;pg liè;dy kāo;uj yú;da	1
 黄褐前凹锹甲	huáng;cb hè;pr qián;bd āo;la qiāo;jh jiǎ;ol	10
 黄喉纹胁林莺	huáng;cb hóu;ku wén;sw xié;ob lín;aa yīng;cn	10
-黄花翅小卷蛾	huáng;cb huā;cb chì;vx xiǎo;lb juàn;jv é;iw	1
+黄花翅小卷蛾	huáng;cb huā;cb chì;vx xiǎo;lb juǎn;jv é;iw	1
 黄花吊石苣苔	huáng;cb huā;cb diào;kj shí;ak jù;cj tái;ck	10
 黄花过长沙舅	huáng;cb huā;cb guò;zc cháng;pn shā;du jiù;jl	10
 黄花瓶凤凰螺	huáng;cb huā;cb píng;bw fèng;jy huáng;jw luó;ix	10
@@ -61663,7 +61663,7 @@ sort: by_weight
 黄嘴噪啄木鸟	huáng;cb zuǐ;ky zào;ka zhuó;ku mù;ur niǎo;na	1
 灰暗红牛肝菌	huī;uh àn;oo hóng;sg niú;pu gān;og jūn;ch	1
 灰白陆寄居蟹	huī;uh bái;po lù;ej jì;bk jū;ug xiè;di	1
-灰白条小卷蛾	huī;uh bái;po tiáo;wa xiǎo;lb juàn;jv é;iw	10
+灰白条小卷蛾	huī;uh bái;po tiáo;wa xiǎo;lb juǎn;jv é;iw	10
 灰背直线脂鲤	huī;uh bèi;bo zhí;uq xiàn;sj zhī;oo lǐ;yl	1
 灰叉鳔石首鱼	huī;uh chā;yd biào;yu shí;ak shǒu;bz yú;da	1
 会唱歌的鳄鱼	huì;ry chàng;ko gē;kq de;bu è;yk yú;da	1
@@ -62081,7 +62081,7 @@ sort: by_weight
 巨锥轴孔珊瑚	jù;kk zhuī;jv zhóu;iy kǒng;zv shān;wc hú;wo	10
 巨嘴短翅蝗莺	jù;kk zuǐ;ky duǎn;ub chì;vx huáng;iw yīng;cn	10
 巨嘴拟啄木鸟	jù;kk zuǐ;ky nǐ;fr zhuó;ku mù;ur niǎo;na	1
-卷柏垫状卷柏	juàn;jv bǎi;ab diàn;ft zhuàng;lq juàn;jv bǎi;ab	10
+卷柏垫状卷柏	juǎn;jv bǎi;ab diàn;ft zhuàng;lq juǎn;jv bǎi;ab	10
 卷耳状石头花	juǎn;jv ěr;ol zhuàng;lq shí;ak tou;dd huā;cb	1
 绢毛高翠雀花	juàn;so máo;pv gāo;wk cuì;xu què;xv huā;cb	1
 卷毛线寄居蟹	juǎn;jv máo;pv xiàn;sj jì;bk jū;ug xiè;di	1
@@ -63261,7 +63261,7 @@ sort: by_weight
 盘肢非拟溪蟹	pán;vm zhī;ov fēi;ls nǐ;fr xī;dd xiè;di	1
 鳑鲏心碘泡虫	páng;yf pí;yp xīn;dd diǎn;ub pào;db chóng;vd	1
 旁遮普副南鳅	páng;wf zhē;zh pǔ;bo fù;ad nán;ug qiū;yh	1
-泡粒上相手蟹	pào;db lì;ml shàng;ba xiàng;ao shǒu;pf xiè;di	1
+泡粒上相手蟹	pào;db lì;ml shàng;ba xiāng;ao shǒu;pf xiè;di	1
 泡粒新相手蟹	pào;db lì;ml xīn;lt xiāng;ao shǒu;pf xiè;di	1
 泡囊狸殖吸虫	pào;db náng;gy lí;ql zhí;dq xī;kj chóng;vd	1
 裴济小沙丁鱼	péi;fy jì;dq xiǎo;lb shā;du dīng;al yú;da	1
@@ -64346,7 +64346,7 @@ sort: by_weight
 伪棘中睾吸虫	wěi;rw jí;uu zhōng;kl gāo;pg xī;kj chóng;vd	1
 维杰隐带丽鱼	wéi;sv jié;ah yǐn;ex dài;cj lì;ad yú;da	1
 维京桨鳍丽鱼	wéi;sv jīng;wx jiǎng;la qí;yo lì;ad yú;da	1
-伪镰翅小卷蛾	wěi;rw lián;jj chì;vx xiǎo;lb juàn;jv é;iw	1
+伪镰翅小卷蛾	wěi;rw lián;jj chì;vx xiǎo;lb juǎn;jv é;iw	1
 尾鳞口孵非鲫	wěi;um lín;yf kǒu;la fū;lz fēi;ls jì;ye	10
 维隆气单胞菌	wéi;sv lóng;eu qì;pv dān;bu bāo;ob jūn;ch	10
 伪鹿角锹形虫	wěi;rw lù;gb jiǎo;dy qiāo;jh xíng;kp chóng;vd	1
