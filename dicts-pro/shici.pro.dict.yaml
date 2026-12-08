@@ -9608,7 +9608,7 @@ sort: by_weight
 绵绵葛爰	mián;sj mián;sj gé;cr yuán;vy	10
 绵绵若存	mián;sj mián;sj ruò;ck cún;uz	44
 缅思功业	miǎn;sm sī;tx gōng;gl yè;la	10
-免我伽梨	miǎn;de wǒ;ga gā;rk lí;ha	10
+免我伽梨	miǎn;de wǒ;ga qié;rk lí;ha	10
 湎淫不修	miǎn;dm yín;dw bù;ab xiū;rp	10
 免于刑戮	miǎn;de yú;au xíng;kd lù;xg	44
 邈邈昭昭	miǎo;ze miǎo;ze zhāo;ok zhāo;ok	10
@@ -16228,7 +16228,7 @@ sort: by_weight
 有力如虎	yǒu;uo lì;vp rú;nk hǔ;hj	10
 又良御忌	yòu;vn liáng;dg yù;re jì;jx	10
 友僚萃止	yǒu;uy liáo;rx cuì;cu zhǐ;bl	10
-游灵伽寺	yóu;dz líng;eh gā;rk sì;tc	10
+游灵伽寺	yóu;dz líng;eh jiā;rk sì;tc	10
 由六合兮	yóu;ol liù;wb hé;rk xī;bk	10
 麀鹿麌麌	yōu;gb lù;gb yǔ;gt yǔ;gt	10
 又乱人也	yòu;vn luàn;uv rén;pn yě;vv	10
@@ -109155,7 +109155,7 @@ sort: by_weight
 庐峰莲刻削	lú;gh fēng;uf lián;ci kè;wd xuē;xd	10
 路逢陆道士	lù;zk féng;zf lù;ej dào;zz shì;ua	10
 路逢眇道士	lù;zk féng;zf miǎo;ou dào;zz shì;ua	10
-路逢摩登伽	lù;zk féng;zf mó;gu dēng;bb gā;rk	10
+路逢摩登伽	lù;zk féng;zf mó;gu dēng;bb jiā;rk	10
 路逢泥泞阻	lù;zk féng;zf ní;db nìng;dd zǔ;eq	10
 炉峰期结跏	lú;hh fēng;uf qī;co jié;sk jiā;zk	10
 炉峰气作烟	lú;hh fēng;uf qì;pv zuò;rv yān;hy	10
@@ -145334,7 +145334,6 @@ sort: by_weight
 稍窥性命学	shāo;ho kuī;bj xìng;xu mìng;re xué;xz	10
 烧兰才作烛	shāo;hw lán;bs cái;up zuò;rv zhú;hi	10
 少老如春秋	shǎo;xp lǎo;lb rú;nk chūn;io qiū;hh	10
-韶乐方今奏	sháo;lk lè;px fāng;wv jīn;rv zòu;it	10
 稍怜衣服轻	shāo;ho lián;xs yī;wy fu;oy qīng;ij	10
 少陵杜鸿渐	shǎo;xp líng;ew dù;at hóng;dn jiàn;dt	10
 少陵杜鹃心	shǎo;xp líng;ew dù;at juān;kn xīn;dd	10
@@ -145635,6 +145634,7 @@ sort: by_weight
 少于衣上尘	shǎo;xp yú;au yī;wy shàng;ba chén;xt	10
 稍与云霞近	shāo;ho yǔ;va yún;ag xiá;yy jìn;zt	10
 稍远长安日	shāo;ho yuǎn;zy cháng;pn ān;bn rì;wa	10
+韶乐方今奏	sháo;lk yuè;px fāng;wv jīn;rv zòu;it	10
 韶乐舞薰风	sháo;lk yuè;px wǔ;pf xūn;ch fēng;jx	10
 梢云良独难	shāo;ao yún;ag liáng;dg dú;qi nán;yv	10
 少则洋洋焉	shǎo;xp zé;bd yáng;dy yáng;dy yān;vh	10
@@ -173057,7 +173057,7 @@ sort: by_weight
 唯有元微之	wéi;kv yǒu;uo yuán;aw wēi;rj zhī;dn	10
 唯有月明同	wéi;kv yǒu;uo yuè;ke míng;oo tóng;kk	10
 唯有月明知	wéi;kv yǒu;uo yuè;ke míng;oo zhī;uk	10
-唯有云韶乐	wéi;kv yǒu;uo yún;ag sháo;lk lè;px	10
+唯有云韶乐	wéi;kv yǒu;uo yún;ag sháo;lk yuè;px	10
 惟有在世时	wéi;xv yǒu;uo zài;ut shì;cv shí;to	10
 唯有漳河柳	wéi;kv yǒu;uo zhāng;du hé;dk liǔ;ae	10
 惟有张仲蔚	wéi;xv yǒu;uo zhāng;gi zhòng;rv wèi;cc	10
@@ -243468,7 +243468,6 @@ sort: by_weight
 不见当年秦始皇	bú;ab jiàn;ke dāng;xe nián;pf qín;ih shǐ;nk huáng;bw	10
 不见定王城旧处	bú;ab jiàn;ke dìng;bz wáng;at chéng;ti jiù;lo chù;wb	10
 不见东风二月时	bú;ab jiàn;ke dōng;ax fēng;jx èr;aa yuè;ke shí;to	10
-不见伽朵一臂风	bú;ab jiàn;ke gā;rk duǒ;ja yí;aa bì;uo fēng;jx	10
 不见高人王右丞	bú;ab jiàn;ke gāo;wk rén;pn wáng;at yòu;uk chéng;la	10
 不见高贤独倚楼	bú;ab jiàn;ke gāo;wk xián;lb dú;qi yǐ;rk lóu;an	10
 不见故人十年馀	bú;ab jiàn;ke gù;gw rén;pn shí;al nián;pf yú;um	10
@@ -243479,6 +243478,7 @@ sort: by_weight
 不见海棠相似人	bú;ab jiàn;ke hǎi;dm táng;xa xiāng;ao sì;rr rén;pn	10
 不见何戡唱渭城	bú;ab jiàn;ke hé;rk kān;cg chàng;ko wèi;do chéng;ti	10
 不拣花朝与雪朝	bù;ab jiǎn;fd huā;cb zhāo;uo yǔ;va xuě;ye cháo;uo	10
+不见伽朵一臂风	bú;ab jiàn;ke jiā;rk duǒ;ja yí;aa bì;uo fēng;jx	10
 不见江湖行路难	bú;ab jiàn;ke jiāng;dg hú;do xíng;rd lù;zk nán;yv	10
 不见金波照玉山	bú;ab jiàn;ke jīn;rb bō;dp zhào;oh yù;wd shān;kl	10
 不见居人只见城	bú;ab jiàn;ke jū;ug rén;pn zhǐ;kb jiàn;ke chéng;ti	10
@@ -259492,7 +259492,7 @@ sort: by_weight
 故将屏砚送两范	gù;gw jiāng;lc píng;uk yàn;uj sòng;zt liǎng;ar fàn;cv	10
 故将诗律变寒暄	gù;gw jiāng;lc shī;yc lǜ;ry biàn;wy hán;bd xuān;od	10
 故将俗物恼幽人	gù;gw jiāng;lc sú;rg wù;nw nǎo;xx yōu;uy rén;pn	10
-故将藤面乞伽陀	gù;gw jiāng;lc téng;cu miàn;ao qǐ;pv gā;rk tuó;eb	10
+故将藤面乞伽陀	gù;gw jiāng;lc téng;cu miàn;ao qǐ;pv jiā;rk tuó;eb	10
 菰蒋喂马行无力	gū;cg jiǎng;cc wèi;ky mǎ;va xíng;rd wú;ay lì;vp	10
 故将新巧发阴机	gù;gw jiāng;lc xīn;lt qiǎo;gk fā;fy yīn;eo jī;aj	10
 故将移住南山边	gù;gw jiāng;lc yí;hx zhù;rv nán;ug shān;kl biān;zl	10
@@ -269323,7 +269323,7 @@ sort: by_weight
 截镫须防旧所临	jié;gv dèng;jb xū;py fáng;ef jiù;lo suǒ;ht lín;lk	10
 阶底蔷薇入夏开	jiē;ej dǐ;gu qiáng;ck wēi;cj rù;pn xià;bw kāi;ac	10
 解钓鲈鱼能几人	jiě;dn diào;ju lú;yu yú;da néng;sb jǐ;pv rén;pn	10
-戒定慧香补陀伽	jiè;gc dìng;bz huì;fx xiāng;ho bǔ;pb tuó;eb gā;rk	10
+戒定慧香补陀伽	jiè;gc dìng;bz huì;fx xiāng;ho bǔ;pb tuó;eb jiā;rk	10
 戒定真如和作香	jiè;gc dìng;bz zhēn;ub rú;nk hé;hk zuò;rv xiāng;ho	10
 解冻风来末上青	jiě;dn dòng;dd fēng;jx lái;aa mò;aa shàng;ba qīng;fo	10
 街东街西翠幄成	jiē;rt dōng;ax jiē;rt xī;ak cuì;xu wò;jt chéng;gv	10
@@ -272023,7 +272023,7 @@ sort: by_weight
 就田来送相公书	jiù;wy tián;wu lái;aa sòng;zt xiàng;ao gong;bs shū;vd	10
 九天论道当宸眷	jiǔ;pv tiān;ad lùn;yl dào;zz dāng;xe chén;bi juàn;jo	10
 九天日月移朝暮	jiǔ;pv tiān;ad rì;wa yuè;ke yí;hx zhāo;uo mù;co	10
-九天韶乐飘寒月	jiǔ;pv tiān;ad sháo;lk lè;px piāo;xf hán;bd yuè;ke	10
+九天韶乐飘寒月	jiǔ;pv tiān;ad sháo;lk yuè;px piāo;xf hán;bd yuè;ke	10
 九天升降五云随	jiǔ;pv tiān;ad shēng;pc jiàng;ef wǔ;aw yún;ag suí;eo	10
 九天未胜此中游	jiǔ;pv tiān;ad wèi;aa shèng;ou cǐ;vb zhōng;kl yóu;dz	10
 九天下视日月转	jiǔ;pv tiān;ad xià;ab shì;pj rì;wa yuè;ke zhuǎn;iv	10
@@ -279842,7 +279842,7 @@ sort: by_weight
 摩挲金狄会当同	mā;gu sā;du jīn;rb dí;qh huì;ry dāng;xe tóng;kk	10
 摩挲穹石宝剑湿	mā;gu sā;du qióng;bg shí;ak bǎo;by jiàn;qd shī;dy	10
 摩挲石刻鬓成丝	mā;gu sā;du shí;ak kè;wd bìn;eb chéng;gv sī;sa	10
-摩挲俗羽双隈伽	mā;gu sā;du sú;rg yǔ;xx shuāng;yy wēi;ey gā;rk	10
+摩挲俗羽双隈伽	mā;gu sā;du sú;rg yǔ;xx shuāng;yy wēi;ey jiā;rk	10
 摩挲玉质云生手	mā;gu sā;du yù;wd zhì;ib yún;ag shēng;pf shǒu;pf	10
 马上抱鸡三市斗	mǎ;va shàng;ba bào;fb jī;yn sān;ae shì;wj dòu;ud	10
 马上操笔为赋之	mǎ;va shàng;ba cāo;fa bǐ;vm wéi;ld fù;bv zhī;dn	10
@@ -282946,13 +282946,13 @@ sort: by_weight
 那复晨妆觐阿姑	nà;ve fù;pw chén;oi zhuāng;ln jìn;cj ā;ek gū;ng	10
 那复典刑留近岁	nà;ve fù;pw diǎn;qb xíng;kd liú;pt jìn;zt suì;ux	10
 那复有当时风气	nà;ve fù;pw yǒu;uo dāng;xe shí;to fēng;jx qì;pv	10
-那伽定后一炉香	nà;ve gā;rk dìng;bz hòu;ik yì;aa lú;hh xiāng;ho	10
 那敢烦君车马来	nà;ve gǎn;ew fán;hy jūn;yk chē;au mǎ;va lái;aa	10
 那个髇儿射雁落	nà;ve ge;rl xiāo;gk ér;pv shè;uc yàn;iv luò;ck	10
 那更陪君作诗瘦	nà;ve gèng;an péi;ek jūn;yk zuò;rv shī;yc shòu;by	10
 那更元戎按剑嗔	nà;ve gèng;an yuán;aw róng;gu àn;fn jiàn;qd chēn;kb	10
 那关齐地商羊舞	nà;ve guān;bt qí;wl dì;ty shāng;wk yáng;bf wǔ;pf	10
 那及春朝携手度	nà;ve jí;pn chūn;io cháo;uo xié;fn shǒu;pf dù;gy	10
+那伽定后一炉香	nà;ve jiā;rk dìng;bz hòu;ik yì;aa lú;hh xiāng;ho	10
 那将趁伴著朝衣	nà;ve jiāng;lc chèn;tp bàn;rb zhù;co cháo;uo yī;wy	10
 那将红豆寄无聊	nà;ve jiāng;lc hóng;sg dòu;ab jì;bk wú;ay liáo;ee	10
 那将屋漏供悬河	nà;ve jiāng;lc wū;ut lòu;dy gōng;rg xuán;qx hé;dk	10
@@ -295128,7 +295128,7 @@ sort: by_weight
 神马潜龙涌圣泉	shén;pu mǎ;va qián;do lóng;yp yǒng;dy shèng;yt quán;bu	10
 深埋粉堠路浑迷	shēn;da mái;tl fěn;mf hòu;tu lù;zk hún;di mí;zm	10
 深门潜酝客来稀	shēn;da mén;dv qián;do yùn;yy kè;bk lái;aa xī;hj	10
-深密伽陀枯战笔	shēn;da mì;bu gā;rk tuó;eb kū;ag zhàn;vg bǐ;vm	10
+深密伽陀枯战笔	shēn;da mì;bu jiā;rk tuó;eb kū;ag zhàn;vg bǐ;vm	10
 神妙独到秋毫颠	shén;pu miào;nu dú;qi dào;gd qiū;hh háo;wm diān;uy	10
 神妙独数江都王	shén;pu miào;nu dú;qi shù;mw jiāng;dg dū;le wáng;at	10
 身名不问十年馀	shēn;zc míng;xk bú;ab wèn;mk shí;al nián;pf yú;um	10
@@ -314808,7 +314808,7 @@ sort: by_weight
 眼角眉稍都似恨	yǎn;og jiǎo;dy méi;uo shāo;ho dōu;le sì;rr hèn;xg	10
 炎徼南穷鬼作关	yán;hh jiǎo;rf nán;ug qióng;bl guǐ;ps zuò;rv guān;bt	10
 雁叫汀沙不可闻	yàn;iv jiào;kj tīng;dd shā;du bù;ab kě;dk wén;me	10
-眼净不觑登伽女	yǎn;og jìng;dy bù;ab qù;hj dēng;bb gā;rk nǚ;va	10
+眼净不觑登伽女	yǎn;og jìng;dy bù;ab qù;hj dēng;bb jiā;rk nǚ;va	10
 眼净尘空无可扫	yǎn;og jìng;dy chén;xt kōng;bg wú;ay kě;dk sǎo;fe	10
 掩镜沉吟吟旧诗	yǎn;fd jìng;je chén;dj yín;kv yín;kv jiù;lo shī;yc	10
 岩径初欣缭绕通	yán;uu jìng;rj chū;pd xīn;iq liáo;sx rào;sw tōng;zy	10
@@ -334961,7 +334961,7 @@ sort: by_weight
 又恐汝日日为吾担忧	yòu;vn kǒng;gx rǔ;dn rì;wa rì;wa wéi;ld wú;wk dān;fd yōu;xy	10
 又况乎昆弟亲戚之謦	yòu;vn kuàng;dx hū;pl kūn;ob dì;bd qīn;la qi;gx zhī;dn qǐng;tk	10
 由来犬羊著冠坐庙堂	yóu;ol lái;aa quǎn;dd yáng;bf zhù;co guān;bc zuò;tr miào;gy táng;xt	10
-游灵伽寺以下见统签	yóu;dz líng;eh gā;rk sì;tc yǐ;lr xià;ab jiàn;ke tǒng;sy qiān;vq	10
+游灵伽寺以下见统签	yóu;dz líng;eh jiā;rk sì;tc yǐ;lr xià;ab jiàn;ke tǒng;sy qiān;vq	10
 又如翰海日暮愁阴浓	yòu;vn rú;nk hàn;ux hǎi;dm rì;wa mù;co chóu;hx yīn;eo nóng;dy	10
 犹如结缡未久的少妇	yóu;qy rú;nk jié;sk lí;sn wèi;aa jiǔ;pn de;bu shào;xp fù;ne	10
 有如怒流云山三峡泉	yǒu;uo rú;nk nù;nx liú;di yún;ag shān;kl sān;ae xiá;uj quán;bu	10
