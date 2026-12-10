@@ -19830,9 +19830,9 @@ sort: by_weight
 新周	sīn;lt zhōu;kk	53
 新竹	sīn;lt zhú;gg	587
 信主	sìn;rk zhǔ;wt	558
-新著	sīn;lt zhù;co	528
-新主	sīn;lt zhǔ;wt	487
-新筑	sīn;lt zhù;vf	382
+新筑	sīn;lt zhù;vf	528
+新著	sīn;lt zhù;co	487
+新主	sīn;lt zhǔ;wt	382
 芯柱	sīn;cx zhù;av	147
 新专	sīn;lt zhuān;ts	1418
 新传	sīn;lt zhuàn;rv	1347
@@ -79002,7 +79002,7 @@ sort: by_weight
 前碟刹	cián;bd dié;ua shā;xd	44
 签订单	ciān;vq dìng;yd dān;bu	598
 签订的	ciān;vq dìng;yd de;bu	1296
-签订地	ciān;vq dìng;yd dì;ty	0
+签订地	ciān;vq dìng;yd dì;ty	60
 签订过	ciān;vq dìng;yd guò;zc	63
 签订后	ciān;vq dìng;yd hòu;ik	78
 签订了	ciān;vq dìng;yd le;al	2892
@@ -80192,7 +80192,7 @@ sort: by_weight
 签署了	ciān;vq shǔ;so le;al	1881
 签署流	ciān;vq shǔ;so liú;di	52
 签署前	ciān;vq shǔ;so cián;bd	9
-签署人	ciān;vq shǔ;so rén;pn	0
+签署人	ciān;vq shǔ;so rén;pn	120
 签署日	ciān;vq shǔ;so rì;wa	16
 签署时	ciān;vq shǔ;so shí;to	562
 前束式	cián;bd shù;gr shì;gg	4
@@ -80893,7 +80893,6 @@ sort: by_weight
 前置液	cián;bd zhì;sq yè;dw	122
 前置柱	cián;bd zhì;sq zhù;av	38
 前中超	cián;bd zhōng;kl chāo;tk	9
-前中国	cián;bd zhōng;kl guó;wy	0
 浅中烘	ciǎn;dj zhōng;kl hōng;hg	235
 前中后	cián;bd zhōng;kl hòu;ik	540
 前中路	cián;bd zhōng;kl lù;zk	306
@@ -81315,6 +81314,7 @@ sort: by_weight
 墙上贴	ciáng;tk shàng;ba tiē;bv	999
 枪射击	ciāng;av shè;uc jī;fk	936
 枪神纪	ciāng;av shén;pu jì;sj	536
+抢什么	ciǎng;fv shén;ru me;ps	140
 呛声了	ciāng;kv shēng;tu le;al	288
 枪声响	ciāng;av shēng;tu xiǎng;kk	648
 抢生意	ciǎng;fv shēng;pf yi;lx	317
@@ -86280,7 +86280,7 @@ sort: by_weight
 趋势一	cǖ;te shì;fl yī;aa	986
 趋势与	cǖ;te shì;fl yǔ;va	904
 去收集	qù;ts shōu;jw zií;ra	806
-取首胜	cǚ;ey shǒu;bz shèng;ou	0
+取首胜	cǚ;ey shǒu;bz shèng;ou	20
 取手镯	cǚ;ey shǒu;pf zhuó;ji	77
 祛暑剂	qū;pq shǔ;oo ziì;qd	50
 取数据	cǚ;ey shù;mw jù;fg	1426
@@ -88360,7 +88360,7 @@ sort: by_weight
 人间情	rén;pn jiān;mo cíng;xo	554
 任建新	rèn;rw jiàn;zy sīn;lt	531
 人尖子	rén;pn ziān;xd zi;la	69
-人将会	rén;pn ziāng;lc huì;ry	0
+人将会	rén;pn ziāng;lc huì;ry	10
 人接触	rén;pn ziē;fn chù;di	1292
 人进来	rén;pn zìn;zj lái;aa	1220
 人进入	rén;pn zìn;zj rù;pn	1296
@@ -196507,10 +196507,6 @@ sort: by_weight
 六集连播	liù;wb zií;ra lián;zi bō;ft	52
 六家国小	liù;wb jiā;bu guó;wy siǎo;lb	117
 六家七宗	liù;wb jiā;bu ciī;av zōng;bu	310
-刘家媳妇	liú;wd jiā;bu sií;nx fù;ne	279
-柳家媳妇	liǔ;ae jiā;bu sií;nx fù;ne	160
-柳家小三	liǔ;ae jiā;bu siǎo;lb sān;ae	76
-刘家小水	liú;wd jiā;bu siǎo;lb shuǐ;ln	50
 流胶现象	liú;di jiāo;of xiàn;wj siàng;du	99
 六角旋饼	liù;wb jiǎo;dy süán;fz bǐng;uk	90
 六姐韫娱	liù;wb ziě;nq yùn;wm yú;nt	50
@@ -196705,7 +196701,6 @@ sort: by_weight
 流式细胞	liú;di shì;gg siì;st bāo;ob	31
 六十小劫	liù;wb shí;al siǎo;lb jié;ql	50
 柳石一小	liǔ;ae shí;ak yì;aa siǎo;lb	4
-刘氏宗亲	liú;wd shì;pv zōng;bu cīn;la	405
 流水寄情	liú;di shuǐ;ln jì;bk cíng;xo	50
 流水溅溅	liú;di shuǐ;ln ziàn;dj ziàn;dj	153
 流水节拍	liú;di shuǐ;ln zié;ce pāi;fb	153
@@ -237440,7 +237435,6 @@ sort: by_weight
 万法归心	wàn;av fǎ;dq guī;le sīn;dd	50
 万法唯心	wàn;av fǎ;dq wéi;kv sīn;dd	356
 玩法心得	wán;wy fǎ;dq sīn;dd dé;rc	3
-万芳专辑	wàn;av fāng;cf zhuān;ts zií;ie	117
 万分感谢	wàn;av fēn;bd gǎn;gx siè;yc	493
 万分焦急	wàn;av fēn;bd ziāo;rh jí;dx	500
 万分沮丧	wàn;av fēn;bd zǚ;dq sàng;ty	378
@@ -240591,7 +240585,7 @@ sort: by_weight
 我无锡人	wǒ;ga wú;ay siī;jw rén;pn	99
 我西安的	wǒ;ga siī;ak ān;bn de;bu	284
 我媳妇家	wǒ;ga sií;nx fù;ne jiā;bu	292
-我洗个头	wǒ;ga siǐ;de gè;rl tóu;dd	3
+我洗个头	wǒ;ga siǐ;de gè;rl tóu;dd	13
 我习惯了	wǒ;ga sií;vd guàn;xb le;al	273
 我洗过澡	wǒ;ga siǐ;de guò;zc zǎo;da	230
 我洗好澡	wǒ;ga siǐ;de hǎo;nz zǎo;da	0
