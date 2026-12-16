@@ -1520,7 +1520,7 @@ sort: by_weight
 刀剪	dāo;vp ziǎn;bd	456
 刀匠	dāo;vp ziàng;kt	148
 倒酱	dào;rd ziàng;ly	58
-岛礁	dǎo;nu ziāo;uh	439
+岛礁	dǎo;nu ziāo;uh	376
 倒睫	dào;rd zié;oz	100
 倒进	dào;rd zìn;zj	1843
 道尽	dào;zz zìn;id	533
@@ -5200,11 +5200,11 @@ sort: by_weight
 接物	ziē;fn wù;nw	246
 借物	ziè;ro wù;nw	196
 解析	jiě;dn siī;at	28634
-杰西	jié;ah siī;ak	1959
-洁西	jié;dk siī;ak	310
+结息	jié;sk siī;zx	1959
+杰西	jié;ah siī;ak	310
 接戏	ziē;fn xì;yg	248
 街西	jiē;rt siī;ak	198
-结息	jié;sk siī;zx	158
+洁西	jié;dk siī;ak	158
 揭西	jiē;fr siī;ak	100
 姐系	ziě;nq xì;px	80
 接下	ziē;fn xià;ab	2682
@@ -14288,6 +14288,7 @@ sort: by_weight
 拓新	tuò;fu sīn;lt	1062
 脱芯	tuō;ox sīn;cx	28
 脱序	tuō;ox sǜ;gy	19
+拖选	tuō;fy süǎn;ze	323
 袜尖	wà;pw ziān;xd	30
 瓦匠	wǎ;ad ziàng;kt	69
 挖浆	wā;fv ziāng;lu	32
@@ -32544,6 +32545,7 @@ sort: by_weight
 大聚餐	dà;ar zǜ;eu cān;dg	567
 大聚会	dà;ar zǜ;eu huì;ry	94
 大巨星	dà;ar jù;kk sīng;ou	670
+大聚义	dà;ar zǜ;eu yì;dx	50
 大绝技	dà;ar züé;sb jì;fv	428
 大决心	dà;ar jué;dg sīn;dd	720
 大觉醒	dà;ar jué;xj sǐng;yu	99
@@ -80687,6 +80689,7 @@ sort: by_weight
 前一天	cián;bd yì;aa tiān;ad	9838
 前一条	cián;bd yì;aa tiáo;wa	154
 前一晚	cián;bd yì;aa wǎn;oe	1382
+迁移完	ciān;zq yí;hx wán;by	616
 前一万	cián;bd yí;aa wàn;av	558
 前一位	cián;bd yí;aa wèi;rl	945
 前异物	cián;bd yì;sc wù;nw	100
@@ -101728,9 +101731,9 @@ sort: by_weight
 我视线	wǒ;ga shì;pj siàn;sj	121
 我是仙	wǒ;ga shì;oz siān;ru	102
 我是想	wǒ;ga shì;oz siǎng;ax	1090
-我是小	wǒ;ga shì;oz siǎo;lb	1156
-我是笑	wǒ;ga shì;oz siào;vy	456
-卧室小	wò;ib shì;bt siǎo;lb	283
+我是笑	wǒ;ga shì;oz siào;vy	1156
+卧室小	wò;ib shì;bt siǎo;lb	456
+我是小	wǒ;ga shì;oz siǎo;lb	283
 我是写	wǒ;ga shì;oz siě;by	630
 我是新	wǒ;ga shì;oz sīn;lt	1152
 我是信	wǒ;ga shì;oz sìn;rk	650
@@ -115156,7 +115159,6 @@ sort: by_weight
 小栗子	siǎo;lb lì;xa zi;la	357
 小粒子	siǎo;lb lì;ml zǐ;la	285
 小梨子	siǎo;lb lí;ha zi;la	280
-小俩口	siǎo;lb liǎ;rl kǒu;la	41
 小恋爱	siǎo;lb liàn;wx ài;vy	459
 笑脸吧	siào;vy liǎn;oq ba;kb	297
 笑脸包	siào;vy liǎn;oq bāo;bs	436
@@ -121910,7 +121912,8 @@ sort: by_weight
 新获得	sīn;lt huò;cq dé;rc	91
 新活动	sīn;lt huó;du dòng;yl	1130
 新火花	sīn;lt huǒ;br huā;cb	464
-新火箭	sīn;lt huǒ;br ziàn;vd	410
+新货件	sīn;lt huò;rb jiàn;rn	410
+新火箭	sīn;lt huǒ;br ziàn;vd	203
 新活力	sīn;lt huó;du lì;vp	28
 心火牧	sīn;dd huǒ;br mù;nw	266
 新火山	sīn;lt huǒ;br shān;kl	315
@@ -138583,6 +138586,8 @@ sort: by_weight
 自选辑	zì;po süǎn;ze zií;ie	107
 自旋流	zì;po süán;fz liú;di	432
 自选曲	zì;po süǎn;ze qǔ;wc	3
+字渲染	zì;bz süàn;dd rǎn;da	32
+自渲染	zì;po süàn;dd rǎn;da	26
 自旋锁	zì;po süán;fz suǒ;jb	91
 自旋态	zì;po süán;fz tài;tx	423
 自学习	zì;po xué;xz sií;vd	129
@@ -173594,6 +173599,7 @@ sort: by_weight
 挤出工艺	ziǐ;fq chū;uu gōng;aa yì;cv	179
 基础环节	jī;ct chǔ;ui huán;wb zié;ce	436
 基础疾病	jī;ct chǔ;ui zií;bu bìng;bn	774
+基础解析	jī;ct chǔ;ui jiě;dn siī;at	80
 挤出来吧	ziǐ;fq chū;uu lái;aa ba;kb	76
 基础练习	jī;ct chǔ;ui liàn;sd sií;vd	702
 挤出模具	ziǐ;fq chū;uu mú;ad jù;qb	189
@@ -262142,6 +262148,7 @@ sort: by_weight
 羞愧不已	siū;yi kuì;xg bù;ab yǐ;kv	500
 羞愧交加	siū;yi kuì;xg jiāo;wf jiā;lk	180
 羞愧难当	siū;yi kuì;xg nán;yv dāng;xe	279
+修来修去	siū;rp lái;aa siū;rp qù;ts	52
 秀了出来	siù;hn le;al chū;uu lái;aa	130
 秀乐沙鹭	siù;hn lè;px shā;du lù;zn	220
 秀了一把	siù;hn le;al yì;aa bǎ;fb	151
@@ -296803,6 +296810,7 @@ sort: by_weight
 评选中荣获	píng;yp süǎn;ze zhōng;kl róng;ca huò;cq	10
 平移不变性	píng;au yí;hx bú;ab biàn;wy sìng;xu	10
 平庸的邪恶	píng;au yōng;go de;bu sié;ye è;yx	10
+评优与评奖	píng;yp yōu;ry yǔ;va píng;yp ziǎng;ld	10
 平直的线条	píng;au zhí;uq de;bu siàn;sj tiáo;wa	10
 平直的腰线	píng;au zhí;uq de;bu yāo;on siàn;sj	10
 破壁人罗辑	pò;up bì;ut rén;pn luó;sx zií;ie	10
