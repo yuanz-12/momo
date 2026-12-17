@@ -22199,8 +22199,8 @@ sort: by_weight
 打去	dǎ;fd qù;ts	295
 大去	dà;ar qù;ts	236
 大驱	dà;ar qū;mq	188
-打拳	dǎ;fd quán;ju	3005
-大全	dà;ar quán;rw	1623
+大全	dà;ar quán;rw	3005
+打拳	dǎ;fd quán;ju	1623
 大圈	dà;ar quān;wv	1444
 大权	dà;ar quán;ay	530
 打全	dǎ;fd quán;rw	320
@@ -26198,6 +26198,7 @@ sort: by_weight
 低能	dī;ru néng;sb	1473
 迪尼	dí;zy ní;ub	364
 底泥	dǐ;gu ní;db	346
+帝辇	dì;wj niǎn;fi	120
 涤捻	dí;da niǎn;fx	90
 低扭	dī;ru niǔ;fi	443
 地牛	dì;ty niú;pu	84
@@ -36550,6 +36551,7 @@ sort: by_weight
 风能	fēng;jx néng;sb	816
 封泥	fēng;tc ní;db	113
 丰年	fēng;sl nián;pf	267
+凤辇	fèng;jy niǎn;fi	110
 蜂鸟	fēng;if niǎo;na	738
 凤鸟	fèng;jy niǎo;na	648
 风鸟	fēng;jx niǎo;na	504
@@ -42718,6 +42720,7 @@ sort: by_weight
 公庄	gōng;bs zhuāng;gt	796
 公装	gōng;bs zhuāng;ly	647
 弓状	gōng;vv zhuàng;lq	460
+宫装	gōng;bk zhuāng;ly	123
 公锥	gōng;bs zhuī;jv	76
 供桌	gòng;rg zhuō;ba	126
 工拙	gōng;aa zhuō;fi	113
@@ -77280,7 +77283,8 @@ sort: by_weight
 莲台	lián;ci tái;sk	131
 联泰	lián;et tài;iu	124
 练摊	liàn;sd tān;fv	85
-莲塘	lián;ci táng;tk	38
+莲塘	lián;ci táng;tk	52
+连堂	lián;zi táng;xt	38
 脸膛	liǎn;oq táng;ot	36
 练塘	liàn;sd táng;tk	31
 脸疼	liǎn;oq téng;bd	738
@@ -80642,6 +80646,7 @@ sort: by_weight
 龙脑	lóng;yp nǎo;ox	69
 笼内	lóng;vl nèi;kr	44
 龙年	lóng;yp nián;pf	110
+龙辇	lóng;yp niǎn;fi	62
 龙娘	lóng;yp niáng;nl	459
 龙鸟	lóng;yp niǎo;na	608
 龙女	lóng;yp nǚ;va	1346
@@ -92779,6 +92784,7 @@ sort: by_weight
 撵我	niǎn;fi wǒ;ga	28
 廿五	niàn;ca wǔ;aw	53
 年息	nián;pf xī;zx	345
+辇席	niǎn;fi xí;gj	29
 年下	nián;pf xià;ab	1737
 年限	nián;pf xiàn;eg	5401
 年线	nián;pf xiàn;sj	5131
@@ -172907,8 +172913,8 @@ sort: by_weight
 种竹	zhǒng;hv zhú;gg	112
 中渚	zhōng;kl zhǔ;do	101
 重煮	zhòng;ql zhǔ;lh	58
-中专	zhōng;kl zhuān;ts	2239
-中转	zhōng;kl zhuǎn;iv	1770
+中转	zhōng;kl zhuǎn;iv	2239
+中专	zhōng;kl zhuān;ts	1770
 中装	zhōng;kl zhuāng;ly	2324
 中庄	zhōng;kl zhuāng;gt	819
 钟状	zhōng;jv zhuàng;lq	521
@@ -456667,6 +456673,7 @@ sort: by_weight
 连滩组	lián;zi tān;dv zǔ;sq	45
 莲塘坳	lián;ci táng;tk ào;tl	180
 炼糖厂	liàn;hd táng;mk chǎng;ap	3
+连堂课	lián;zi táng;xt kè;yg	73
 莲塘路	lián;ci táng;tk lù;zk	220
 莲塘尾	lián;ci táng;tk wěi;um	441
 连特河	lián;zi tè;nc hé;dk	162
@@ -634397,6 +634404,7 @@ sort: by_weight
 听耳机	tīng;kt ěr;ol jī;aj	724
 听儿童	tīng;kt ér;pv tóng;ll	392
 听发财	tīng;kt fā;fy cái;bc	26
+挺发愁	tǐng;fw fā;fy chóu;hx	240
 停发了	tíng;rd fā;fy le;al	414
 挺烦的	tǐng;fw fán;hy de;bu	305
 听烦了	tīng;kt fán;hy le;al	626
@@ -790790,6 +790798,7 @@ sort: by_weight
 自己爱	zì;po jǐ;kv ài;vy	1310
 自己按	zì;po jǐ;kv àn;fn	896
 自己吧	zì;po jǐ;kv ba;kb	1451
+自己把	zì;po jǐ;kv bǎ;fb	264
 自己办	zì;po jǐ;kv bàn;lb	336
 自己搬	zì;po jǐ;kv bān;fu	97
 自己班	zì;po jǐ;kv bān;wl	77
@@ -800787,7 +800796,6 @@ sort: by_weight
 坐这儿	zuò;tr zhè;zw er;pv	47
 做着饭	zuò;rw zhe;yo fàn;uy	436
 做这个	zuò;rw zhè;zw ge;rl	8522
-作者郭	zuò;rv zhě;lo guō;we	508
 作者号	zuò;rv zhě;lo hào;kk	68
 坐着喝	zuò;tr zhe;yo hē;kr	28
 作者君	zuò;rv zhě;lo jūn;yk	400
@@ -800795,9 +800803,7 @@ sort: by_weight
 作者卡	zuò;rv zhě;lo kǎ;ub	477
 坐着看	zuò;tr zhe;yo kàn;uo	279
 坐着来	zuò;tr zhe;yo lái;aa	414
-作者李	zuò;rv zhě;lo lǐ;az	796
-坐这里	zuò;tr zhè;zw lǐ;tt	36
-作者刘	zuò;rv zhě;lo liú;wd	806
+坐这里	zuò;tr zhè;zw lǐ;tt	796
 做这么	zuò;rw zhè;zw me;ps	1035
 坐着没	zuò;tr zhe;yo méi;du	652
 作者们	zuò;rv zhě;lo men;rm	1004
@@ -800819,7 +800825,6 @@ sort: by_weight
 坐着听	zuò;tr zhe;yo tīng;kt	69
 做着玩	zuò;rw zhe;yo wán;wy	157
 坐着玩	zuò;tr zhe;yo wán;wy	106
-作者吴	zuò;rv zhě;lo wú;kt	684
 坐着洗	zuò;tr zhe;yo xǐ;de	47
 作者系	zuò;rv zhě;lo xì;px	31
 作者想	zuò;rv zhě;lo xiǎng;ax	963
@@ -1249888,7 +1249893,8 @@ sort: by_weight
 我坐公交	wǒ;ga zuò;tr gōng;bs jiāo;wf	38
 我坐后面	wǒ;ga zuò;tr hòu;ik miàn;ao	22
 我坐火车	wǒ;ga zuò;tr huǒ;br chē;au	47
-我坐了个	wǒ;ga zuò;tr le;al gè;rl	360
+我做了个	wǒ;ga zuò;rw le;al gè;rl	360
+我坐了个	wǒ;ga zuò;tr le;al gè;rl	109
 我琢磨着	wǒ;ga zuó;wu mo;gu zhe;yo	52
 我坐轻轨	wǒ;ga zuò;tr qīng;ij guǐ;ij	153
 我坐三轮	wǒ;ga zuò;tr sān;ae lún;il	76
@@ -1449302,6 +1449308,7 @@ sort: by_weight
 婆罗摩火山	pó;dn luó;sx mó;gu huǒ;br shān;kl	10
 婆罗摩笈多	pó;dn luó;sx mó;gu jí;vj duō;xx	10
 婆罗痆斯国	pó;dn luó;sx niè;bb sī;ct guó;wy	10
+珀罗谐振腔	pò;wb luó;sx xié;yb zhèn;fi qiāng;og	10
 婆罗洲州属	pó;dn luó;sx zhōu;dv zhōu;dl shǔ;uy	10
 破密集防守	pò;up mì;bu jí;ra fáng;ef shǒu;bc	10
 破迷正道歌	pò;up mí;zm zhèng;av dào;zz gē;kq	10
