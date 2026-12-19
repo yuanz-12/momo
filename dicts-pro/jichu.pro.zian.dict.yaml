@@ -778,6 +778,7 @@ sort: by_weight
 茶洗	chá;cm siǐ;de	57
 插线	chā;fj siàn;sj	204
 查线	chá;ad siàn;sj	53
+茶筅	chá;cm siǎn;ve	6
 查箱	chá;ad siāng;vo	32
 插销	chā;fj siāo;jo	229
 差些	chà;yg siē;ve	757
@@ -88974,8 +88975,8 @@ sort: by_weight
 软精装	ruǎn;iq zīng;mo zhuāng;ly	594
 软壳箱	ruǎn;iq ké;tj siāng;vo	51
 软沥青	ruǎn;iq lì;dl cīng;fo	117
-软连接	ruǎn;iq lián;zi ziē;fn	72
-软链接	ruǎn;iq liàn;ji ziē;fn	65
+软链接	ruǎn;iq liàn;ji ziē;fn	72
+软连接	ruǎn;iq lián;zi ziē;fn	65
 软母线	ruǎn;iq mǔ;md siàn;sj	94
 软排线	ruǎn;iq pái;ff siàn;sj	96
 软钱包	ruǎn;iq cián;jj bāo;bs	100
@@ -111037,6 +111038,7 @@ sort: by_weight
 相通吧	siāng;ao tōng;zy ba;kb	236
 相同步	siāng;ao tóng;kk bù;vu	464
 相同的	siāng;ao tóng;kk de;bu	1944
+相通的	siāng;ao tōng;zy de;bu	436
 相同点	siāng;ao tóng;kk diǎn;vh	1470
 想通过	siǎng;ax tōng;zy guò;zc	7225
 想通后	siǎng;ax tōng;zy hòu;ik	436
@@ -167916,6 +167918,7 @@ sort: by_weight
 海藏山积	hǎi;dm cáng;ci shān;kl ziī;hv	90
 还曾想过	hái;zb céng;bo siǎng;ax guò;zc	6
 还差点钱	hái;zb chà;yg diǎn;vh cián;jj	194
+还差些啥	hái;zb chà;yg siē;ve shá;kg	66
 还常见些	hái;zb cháng;xj jiàn;ke siē;ve	4
 海成集团	hǎi;dm chéng;gv zií;ra tuán;wc	189
 海川集团	hǎi;dm chuān;pl zií;ra tuán;wc	238
@@ -231448,6 +231451,7 @@ sort: by_weight
 四号信箱	sì;we hào;kk sìn;rk siāng;vo	4
 四和小学	sì;we hé;hk siǎo;lb xué;xz	76
 俟河之清	sì;ru hé;dk zhī;dn cīng;do	13
+私户进账	sī;hs hù;du zìn;zj zhàng;bi	41
 死狐狸精	sǐ;db hú;qg li;ql zīng;mo	130
 似乎有些	sì;rr hū;pl yǒu;uo siē;ve	1166
 四黄清心	sì;we huáng;cb cīng;do sīn;dd	45
@@ -287036,6 +287040,7 @@ sort: by_weight
 持刀抢劫案	chí;fc dāo;vp ciǎng;fv jié;ql àn;ba	10
 持刀袭击案	chí;fc dāo;vp sií;ly jī;fk àn;ba	10
 吃得很开心	chī;kv de;rc hěn;rg kāi;ac sīn;dd	10
+吃都不想吃	chī;kv dōu;le bù;ab siǎng;ax chī;kv	10
 吃饭想撑死	chī;kv fàn;uy siǎng;ax chēng;fu sǐ;db	10
 持斧袭击案	chí;fc fǔ;ft sií;ly jī;fk àn;ba	10
 池谷关彗星	chí;dy gǔ;bk guān;bt huì;fe sīng;ou	10
@@ -288188,6 +288193,7 @@ sort: by_weight
 电导分析法	diàn;ov dǎo;sc fēn;bd siī;at fǎ;dq	10
 点点线性段	diǎn;vh diǎn;vh siàn;sj sìng;xu duàn;pu	10
 电动取皮机	diàn;ov dòng;yl cǚ;ey pí;py jī;aj	10
+点都不想点	diǎn;vh dōu;le bù;ab siǎng;ax diǎn;vh	10
 点对点连接	diǎn;vh duì;yc diǎn;vh lián;zi ziē;fn	10
 点二列相关	diǎn;vh èr;aa liè;dd siāng;ao guān;bt	10
 淀粉和胶剂	diàn;dz fěn;mf hé;hk jiāo;of ziì;qd	10
@@ -288365,6 +288371,7 @@ sort: by_weight
 董超与薛霸	dǒng;cv chāo;tk yǔ;va süē;cx bà;yo	10
 冬虫夏草酒	dōng;wd chóng;vd xià;bw cǎo;cu ziǔ;dy	10
 动动小手指	dòng;yl dòng;yl siǎo;lb shǒu;pf zhǐ;fo	10
+动都不想动	dòng;yl dōu;le bù;ab siǎng;ax dòng;yl	10
 东方和西方	dōng;ax fāng;wv hé;hk siī;ak fāng;wv	10
 东方午新闻	dōng;ax fāng;wv wǔ;pu sīn;lt wén;me	10
 东非大地堑	dōng;ax fēi;ls dà;ar dì;ty ciàn;it	10
@@ -288474,6 +288481,7 @@ sort: by_weight
 堵车的情况	dǔ;to chē;au de;bu cíng;xo kuàng;dx	10
 独钓寒江雪	dú;qi diào;ju hán;bd jiāng;dg süě;ye	10
 独栋小别墅	dú;qi dòng;ad siǎo;lb bié;kd shù;lt	10
+读都不想读	dú;yd dōu;le bù;ab siǎng;ax dú;yd	10
 嘟嘟的讯号	dū;ke dū;ke de;bu sǜn;yu hào;kk	10
 毒副作用小	dú;fm fù;ad zuò;rv yòng;kf siǎo;lb	10
 镀铬前格栅	dù;jy gè;jk cián;bd gé;ak shān;ac	10
@@ -289596,6 +289604,7 @@ sort: by_weight
 戛纳电影节	gā;bg nà;sn diàn;ov yǐng;op zié;ce	10
 改变些什么	gǎi;jw biàn;wy siē;ve shén;ru me;ps	10
 钙代谢紊乱	gài;jg dài;rg siè;yc wěn;wx luàn;uv	10
+改都不想改	gǎi;jw dōu;le bù;ab siǎng;ax gǎi;jw	10
 钙尔奇片剂	gài;jg ěr;dx qí;dk piàn;pv ziì;qd	10
 改革的精神	gǎi;jw gé;cu de;bu zīng;mo shén;pu	10
 改革的决心	gǎi;jw gé;cu de;bu jué;dg sīn;dd	10
@@ -290232,6 +290241,7 @@ sort: by_weight
 观察员机枪	guān;yj chá;bu yuán;kb jī;aj ciāng;av	10
 贯穿式腰线	guàn;mb chuān;by shì;gg yāo;on siàn;sj	10
 观点和想法	guān;yj diǎn;vh hé;hk siǎng;ax fǎ;dq	10
+管都不想管	guǎn;vl dōu;le bù;ab siǎng;ax guǎn;vl	10
 官方还宣布	guān;bl fāng;wv hái;zb süān;bd bù;uj	10
 关键词堆砌	guān;bt jiàn;jy cí;yk duī;tv ciì;ud	10
 关键的环节	guān;bt jiàn;jy de;bu huán;wb zié;ce	10
@@ -290747,6 +290757,7 @@ sort: by_weight
 核定位信号	hé;ar dìng;bz wèi;rl sìn;rk hào;kk	10
 河东节度使	hé;dk dōng;ax zié;ce dù;gy shǐ;rl	10
 核动力潜舰	hé;ar dòng;yl lì;vp cián;do jiàn;vj	10
+喝都不想喝	hē;kr dōu;le bù;ab siǎng;ax hē;kr	10
 赫尔德连续	hè;ii ěr;dx dé;rx lián;zi sǜ;sd	10
 荷尔蒙星人	hé;ck ěr;dx méng;cu sīng;ou rén;pn	10
 核反应截面	hé;ar fǎn;iy yìng;ga zié;gv miàn;ao	10
@@ -291217,6 +291228,7 @@ sort: by_weight
 环城西路口	huán;wb chéng;ti siī;ak lù;zk kǒu;la	10
 环大小效应	huán;wb dà;ar siǎo;lb xiào;ww yìng;ga	10
 换到千般恨	huàn;fr dào;gd ciān;pu bān;vu hèn;xg	10
+换都不想换	huàn;fr dōu;le bù;ab siǎng;ax huàn;fr	10
 幻法双子星	huàn;yv fǎ;dq shuāng;yy zǐ;la sīng;ou	10
 幻法小魔星	huàn;yv fǎ;dq siǎo;lb mó;gg sīng;ou	10
 焕发新生机	huàn;hr fā;fy sīn;lt shēng;pf jī;aj	10
@@ -291324,6 +291336,7 @@ sort: by_weight
 会当凌绝顶	huì;ry dāng;xe líng;dw züé;sb dǐng;dy	10
 回到爱以前	huí;wk dào;gd ài;vy yǐ;lr cián;bd	10
 回到休息室	huí;wk dào;gd xiū;ra sii;zx shì;bt	10
+回都不想回	huí;wk dōu;le bù;ab siǎng;ax huí;wk	10
 挥发性精油	huī;fi fā;fy sìng;xu zīng;mo yóu;dy	10
 挥发性溶剂	huī;fi fā;fy sìng;xu róng;dg ziì;qd	10
 挥发性物质	huī;fi fā;fy sìng;xu wù;nw zhì;ib	10
@@ -292674,6 +292687,7 @@ sort: by_weight
 捷德奥特曼	zié;fz dé;rx ào;pd tè;nc màn;oy	10
 接点清洁剂	ziē;fn diǎn;vh cīng;do jié;dk ziì;qd	10
 借东西要还	ziè;ro dōng;ax sii;ak yào;xn huán;zb	10
+接都不想接	ziē;fn dōu;le bù;ab siǎng;ax ziē;fn	10
 截断平均数	zié;gv duàn;vt píng;au jūn;ty shù;mw	10
 截断平均值	zié;gv duàn;vt píng;au jūn;ty zhí;rq	10
 阶段性底部	jiē;ej duàn;pu sìng;xu dǐ;gu bù;le	10
@@ -294813,6 +294827,7 @@ sort: by_weight
 荔波小七孔	lì;cl bō;dp siǎo;lb ciī;av kǒng;zv	10
 历城区西营	lì;il chéng;ti qū;kx siī;ak yíng;ck	10
 力的作用线	lì;vp de;bu zuò;rv yòng;kf siàn;sj	10
+理都不想理	lǐ;wl dōu;le bù;ab siǎng;ax lǐ;wl	10
 力度和节奏	lì;vp dù;gy hé;hk zié;ce zòu;it	10
 立法会议席	lì;wb fǎ;dq huì;ry yì;yy sií;gj	10
 立法心理学	lì;wb fǎ;dq sīn;dd lǐ;wl xué;xz	10
@@ -295147,6 +295162,7 @@ sort: by_weight
 凉州节度使	liáng;dx zhōu;dl zié;ce dù;gy shǐ;rl	10
 量子无序系	liàng;ol zǐ;la wú;ay sǜ;gy xì;px	10
 了不起的选	liǎo;al bu;ab qǐ;tj de;bu süǎn;ze	10
+聊都不想聊	liáo;ee dōu;le bù;ab siǎng;ax liáo;ee	10
 辽国萧太后	liáo;zl guó;wy siāo;cb tài;dd hòu;ik	10
 廖化作先锋	liào;gp huà;rb zuò;rv siān;ne fēng;jf	10
 了解与互信	liǎo;al jiě;dn yǔ;va hù;ah sìn;rk	10
@@ -295515,6 +295531,7 @@ sort: by_weight
 买到即赚到	mǎi;ad dào;gd zií;ge zhuàn;bj dào;gd	10
 买到就赚到	mǎi;ad dào;gd ziù;wy zhuàn;bj dào;gd	10
 卖到全世界	mài;ud dào;gd cüán;rw shì;cv jiè;tj	10
+买都不想买	mǎi;ad dōu;le bù;ab siǎng;ax mǎi;ad	10
 脉度第十七	mài;oy dù;gy dì;vd shí;al ciī;av	10
 迈尔西爱路	mài;zw ěr;dx siī;ak ài;vy lù;zk	10
 买房子的钱	mǎi;ad fáng;hf zi;la de;bu cián;jj	10
@@ -296694,6 +296711,7 @@ sort: by_weight
 彭城节度使	péng;tp chéng;ti zié;ce dù;gy shǐ;rl	10
 彭城武宣王	péng;tp chéng;ti wǔ;gv süān;bd wáng;at	10
 碰丁先生传	pèng;uy dīng;al siān;ne shēng;pf zhuàn;rv	10
+碰都不想碰	pèng;uy dōu;le bù;ab siǎng;ax pèng;uy	10
 澎湃的激情	péng;dp pài;df de;bu jī;dw cíng;xo	10
 彭清华书记	péng;tp cīng;do huá;ru shū;vd jì;yj	10
 硼酸氧化锌	péng;uo suān;yw yǎng;qy huà;rb sīn;jx	10
@@ -298713,6 +298731,7 @@ sort: by_weight
 区第八小学	qū;kx dì;vd bā;pn siǎo;lb xué;xz	10
 取敌将首级	cǚ;ey dí;uw ziāng;lc shǒu;bz jí;sj	10
 区第一小学	qū;kx dì;vd yī;aa siǎo;lb xué;xz	10
+去都不想去	qù;ts dōu;le bù;ab siǎng;ax qù;ts	10
 曲伏前列素	qǔ;wc fú;rq cián;bd liè;dd sù;fx	10
 区服务中心	qū;kx fú;oy wù;wl zhōng;kl sīn;dd	10
 屈光性远视	qū;ui guāng;xe sìng;xu yuǎn;zy shì;pj	10
@@ -301526,6 +301545,7 @@ sort: by_weight
 腾讯研究院	téng;om sǜn;yu yán;uk jiū;bj yuàn;ey	10
 体彩七星彩	tǐ;rb cǎi;vp ciī;av sīng;ou cǎi;vp	10
 体彩销售点	tǐ;rb cǎi;vp siāo;jo shòu;rk diǎn;vh	10
+提都不想提	tí;fz dōu;le bù;ab siǎng;ax tí;fz	10
 替度凯旋门	tì;fo dù;gy kǎi;uj süán;fz mén;dv	10
 替对方着想	tì;fo duì;yc fāng;wv zhuó;yo siǎng;ax	10
 提高经济性	tí;fz gāo;wk jīng;sj ziì;dq sìng;xu	10
@@ -301784,6 +301804,7 @@ sort: by_weight
 听得很清楚	tīng;kt de;rc hěn;rg cīng;do chu;az	10
 停得太靠前	tíng;rd de;rc tài;dd kào;nf cián;bd	10
 听调不听宣	tīng;kt diào;yk bù;ab tīng;kt süān;bd	10
+听都不想听	tīng;kt dōu;le bù;ab siǎng;ax tīng;kt	10
 听风在呼啸	tīng;kt fēng;jx zài;ut hū;kh siào;kb	10
 听妇前致词	tīng;kt fù;ne cián;bd zhì;gw cí;yk	10
 停工冲洗泵	tíng;rd gōng;aa chōng;dv siǐ;de bèng;uu	10
@@ -302073,6 +302094,7 @@ sort: by_weight
 玩的开心点	wán;wy de;bu kāi;ac sīn;dd diǎn;vh	10
 玩得开心点	wán;wy de;rc kāi;ac sīn;dd diǎn;vh	10
 玩得开心吗	wán;wy de;rc kāi;ac sīn;dd ma;km	10
+玩都不想玩	wán;wy dōu;le bù;ab siǎng;ax wán;wy	10
 万法由心造	wàn;av fǎ;dq yóu;ol sīn;dd zào;zk	10
 万个冷笑话	wàn;av gè;rl lěng;ds siào;vy hua;yu	10
 顽固性癫痫	wán;yy gù;wg sìng;xu diān;by xián;ba	10
@@ -302440,6 +302462,7 @@ sort: by_weight
 稳定性较差	wěn;hx dìng;bz sìng;xu jiào;if chà;yg	10
 稳定性判据	wěn;hx dìng;bz sìng;xu pàn;bd jù;fg	10
 稳定性试验	wěn;hx dìng;bz sìng;xu shì;yg yàn;mq	10
+问都不想问	wèn;mk dōu;le bù;ab siǎng;ax wèn;mk	10
 温度的调节	wēn;dm dù;gy de;bu tiáo;yk zié;ce	10
 温服取微汗	wēn;dm fú;oy cǚ;ey wēi;rj hàn;dg	10
 温故而知新	wēn;dm gù;gw ér;al zhī;uk sīn;lt	10
@@ -303896,6 +303919,7 @@ sort: by_weight
 想动动不了	siǎng;ax dòng;yl dòng;yl bù;ab liǎo;al	10
 想都别想了	siǎng;ax dōu;le bié;kd siǎng;ax le;al	10
 想都不敢想	siǎng;ax dōu;le bù;ab gǎn;ew siǎng;ax	10
+想都不想想	siǎng;ax dōu;le bù;ab siǎng;ax siǎng;ax	10
 想都不要想	siǎng;ax dōu;le bú;ab yào;xn siǎng;ax	10
 想都不用想	siǎng;ax dōu;le bú;ab yòng;kf siǎng;ax	10
 想都没想到	siǎng;ax dōu;le méi;du siǎng;ax dào;gd	10
@@ -304375,7 +304399,6 @@ sort: by_weight
 小饼如嚼月	siǎo;lb bǐng;uk rú;nk züé;kc yuè;ke	10
 小波包分解	siǎo;lb bō;dp bāo;bs fēn;bd jiě;dn	10
 萧伯纳字母	siāo;cb bó;rb nà;sn zì;bz mǔ;md	10
-小菜鸟泽泽	siǎo;lb cài;ca niǎo;na zé;df zé;df	10
 小仓山房集	siǎo;lb cāng;rv shān;kl fáng;hf zií;ra	10
 小查与寇弟	siǎo;lb chá;ad yǔ;va kòu;by dì;bd	10
 小柴胡冲剂	siǎo;lb chái;va hú;go chōng;dv ziì;qd	10
@@ -304390,7 +304413,6 @@ sort: by_weight
 笑成一朵花	siào;vy chéng;gv yì;aa duǒ;ja huā;cb	10
 小城镇发展	siǎo;lb chéng;ti zhèn;jb fā;fy zhǎn;uy	10
 小城镇建设	siǎo;lb chéng;ti zhèn;jb jiàn;zy shè;yu	10
-小虫爱基基	siǎo;lb chóng;vd ài;vy jī;ct jī;ct	10
 小丑的对白	siǎo;lb chǒu;vt de;bu duì;yc bái;po	10
 小丑与天鹅	siǎo;lb chǒu;vt yǔ;va tiān;ad é;wn	10
 小出保太郎	siǎo;lb chū;uu bǎo;ra tài;dd láng;le	10
@@ -304412,8 +304434,6 @@ sort: by_weight
 销钉定位法	siāo;jo dīng;jd dìng;bz wèi;rl fǎ;dq	10
 消疔简便方	siāo;do dīng;bd jiǎn;vo biàn;rg fāng;wv	10
 小动脉硬化	siǎo;lb dòng;yl mài;oy yìng;ug huà;rb	10
-小豆丁叮叮	siǎo;lb dòu;ab dīng;al dīng;kd dīng;kd	10
-小豆升值吧	siǎo;lb dòu;ab shēng;pc zhí;rq ba;kb	10
 消毒碘棉签	siāo;do dú;fm diǎn;ub mián;aj ciān;vq	10
 消毒和灭菌	siāo;do dú;fm hé;hk miè;ah jūn;ch	10
 消毒和清洁	siāo;do dú;fm hé;hk cīng;do jié;dk	10
@@ -305128,6 +305148,7 @@ sort: by_weight
 写得真好啊	siě;by de;rc zhēn;ub hǎo;nz a;kk	10
 邪典电视剧	sié;ye diǎn;qb diàn;ov shì;pj jù;ud	10
 躞蹀御沟上	siè;zy dié;za yù;re gōu;dg shàng;ba	10
+写都不想写	siě;by dōu;le bù;ab siǎng;ax siě;by	10
 斜对称矩阵	sié;rd duì;yc chèn;hx jǔ;uj zhèn;ei	10
 斜对称张量	sié;rd duì;yc chèn;hx zhāng;gi liàng;ol	10
 斜多项式环	sié;rd duō;xx xiàng;gy shì;gg huán;wb	10
@@ -306635,6 +306656,7 @@ sort: by_weight
 薛定谔之裙	süē;cx dìng;bz è;yk zhī;dn qún;pk	10
 薛定猫的谔	süē;cx dìng;bz māo;qt de;bu è;yk	10
 薛丁山征西	süē;cx dīng;al shān;kl zhēng;rv siī;ak	10
+学都不想学	xué;xz dōu;le bù;ab siǎng;ax xué;xz	10
 学而时习之	xué;xz ér;al shí;to sií;vd zhī;dn	10
 雪纺的材质	süě;ye fǎng;sf de;bu cái;ac zhì;ib	10
 雪纺的面料	süě;ye fǎng;sf de;bu miàn;ao liào;md	10
@@ -307962,6 +307984,7 @@ sort: by_weight
 拥抱和接吻	yōng;fy bào;fb hé;hk ziē;fn wěn;kw	10
 拥抱和亲吻	yōng;fy bào;fb hé;hk cīn;la wěn;kw	10
 永定门西街	yǒng;du dìng;bz mén;dv siī;ak jiē;rt	10
+用都不想用	yòng;kf dōu;le bù;ab siǎng;ax yòng;kf	10
 永发保险箱	yǒng;du fā;fy bǎo;ra xiǎn;eq siāng;vo	10
 勇敢地前进	yǒng;sl gǎn;ew de;ty cián;bd zìn;zj	10
 永恒的爱情	yǒng;du héng;xd de;bu ài;vy cíng;xo	10
@@ -310050,6 +310073,7 @@ sort: by_weight
 做错的事情	zuò;rw cuò;jo de;bu shì;gy cíng;xo	10
 做得不开心	zuò;rw de;rc bù;ab kāi;ac sīn;dd	10
 做的那些事	zuò;rw de;bu nà;ve siē;ve shì;gy	1000
+做都不想做	zuò;rw dōu;le bù;ab siǎng;ax zuò;rw	10
 做对的事情	zuò;rw duì;yc de;bu shì;gy cíng;xo	10
 左方连续的	zuǒ;ug fāng;wv lián;zi sǜ;sd de;bu	10
 做很多事情	zuò;rw hěn;rg duō;xx shì;gy cíng;xo	10
