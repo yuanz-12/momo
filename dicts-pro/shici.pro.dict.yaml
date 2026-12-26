@@ -11240,7 +11240,7 @@ sort: by_weight
 日月阳止	rì;wa yuè;ke yáng;eo zhǐ;bl	10
 日月照临	rì;wa yuè;ke zhào;oh lín;lk	10
 日凿一窍	rì;wa záo;yg yí;aa qiào;bk	44
-日正当午	rì;wa zhèng;av dāng;xe wǔ;pu	10
+日正当午	rì;wa zhèng;av dàng;xe wǔ;pu	10
 日之方中	rì;wa zhī;dn fāng;wv zhōng;kl	10
 日之夕矣	rì;wa zhī;dn xī;pd yǐ;su	44
 日中见斗	rì;wa zhōng;kl jiàn;ke dòu;ud	10
@@ -36331,6 +36331,7 @@ sort: by_weight
 充庭延饮至	chōng;wy tíng;gw yán;zv yǐn;uq zhì;gt	10
 重瞳爱梁父	chóng;ql tóng;ol ài;vy liáng;da fù;bx	10
 重瞳亦成灰	chóng;ql tóng;ol yì;wb chéng;gv huī;uh	10
+重推江汉理	chóng;ql tuī;fv jiāng;dg hàn;dy lǐ;wl	10
 虫网旧绳床	chóng;vd wǎng;kx jiù;lo shéng;sd chuáng;ga	10
 舂为芡珠圆	chōng;ij wéi;ld qiàn;cq zhū;ww yuán;wb	10
 重围虽可越	chóng;ql wéi;ww suī;ki kě;dk yuè;tl	10
@@ -37414,7 +37415,7 @@ sort: by_weight
 楚汉休征讨	chǔ;az hàn;dy xiū;ra zhēng;rv tǎo;yc	10
 出号江城黑	chū;uu hào;kk jiāng;dg chéng;ti hēi;lh	10
 出号夜翻营	chū;uu hào;kk yè;ww fān;mx yíng;ck	10
-锄禾日当午	chú;jl hé;pa rì;wa dāng;xe wǔ;pu	10
+锄禾日当午	chú;jl hé;pa rì;wa dàng;xe wǔ;pu	10
 初合虽薄劣	chū;pd hé;rk suī;ki báo;cc liè;ul	10
 厨和紫禁烟	chú;ic hé;hk zǐ;vx jìn;au yān;hy	10
 出红扶岭日	chū;uu hóng;sg fú;ff lǐng;us rì;wa	10
@@ -42712,7 +42713,7 @@ sort: by_weight
 摧藏羊昙骨	cuī;fv cáng;ci yáng;bf tán;oy gǔ;go	10
 翠钗低舞席	cuì;xu chāi;ji dī;ru wǔ;pf xí;gj	10
 催筹当五夜	cuī;rv chóu;vc dāng;xe wǔ;aw yè;ww	10
-催筹当午夜	cuī;rv chóu;vc dāng;xe wǔ;pu yè;ww	10
+催筹当午夜	cuī;rv chóu;vc dàng;xe wǔ;pu yè;ww	10
 璀璀花落架	cuǐ;wv cuǐ;wv huā;cb lào;ck jià;la	10
 摧悴戚夫人	cuī;fv cuì;xu qī;gx fū;er rén;pn	10
 翠带花钱小	cuì;xu dài;cj huā;cb qián;jj xiǎo;lb	10
@@ -45356,7 +45357,7 @@ sort: by_weight
 当闻佳政传	dāng;xe wén;me jiā;rt zhèng;vw chuán;rv	10
 当闻力为政	dāng;xe wén;me lì;vp wéi;ld zhèng;vw	10
 当无贾生哭	dāng;xe wú;ay jiǎ;xb shēng;pf kū;xq	10
-当午如昏时	dāng;xe wǔ;pu rú;nk hūn;uo shí;to	10
+当午如昏时	dàng;xe wǔ;pu rú;nk hūn;uo shí;to	10
 当吾无事时	dāng;xe wú;wk wú;ay shì;gy shí;to	10
 当喜不当叹	dāng;xe xǐ;tk bù;ab dāng;xe tàn;ky	10
 荡析川无梁	dàng;cp xī;at chuān;pl wú;ay liáng;da	10
@@ -224781,7 +224782,6 @@ sort: by_weight
 中途偶良朋	zhōng;kl tú;zm ǒu;rd liáng;dg péng;oo	10
 中途赏物华	zhōng;kl tú;zm shǎng;xb wù;nw huá;ru	10
 中途一相失	zhōng;kl tú;zm yì;aa xiāng;ao shī;pf	10
-重推江汉理	zhòng;ql tuī;fv jiāng;dg hàn;dy lǐ;wl	10
 众推识公面	zhòng;rr tuī;fv shí;yv gōng;bs miàn;ao	10
 中外分区宇	zhōng;kl wài;xb fēn;bd qū;kx yǔ;by	10
 中外贵贱殊	zhōng;kl wài;xb guì;vb jiàn;bj shū;dw	10
@@ -262813,7 +262813,7 @@ sort: by_weight
 何况今朝杏园里	hé;rk kuàng;dx jīn;rv zhāo;uo xìng;ak yuán;wy lǐ;tt	10
 何况菊香新酒熟	hé;rk kuàng;dx jú;cm xiāng;ho xīn;lt jiǔ;dy shú;wh	10
 何况开山说法人	hé;rk kuàng;dx kāi;ac shān;kl shuō;yx fǎ;dq rén;pn	10
-何况客醉日当午	hé;rk kuàng;dx kè;bk zuì;yu rì;wa dāng;xe wǔ;pu	10
+何况客醉日当午	hé;rk kuàng;dx kè;bk zuì;yu rì;wa dàng;xe wǔ;pu	10
 何况连宵雨不休	hé;rk kuàng;dx lián;zi xiāo;bo yǔ;ad bù;ab xiū;ra	10
 何况蒙山顾渚春	hé;rk kuàng;dx méng;cu shān;kl gù;iy zhǔ;do chūn;io	10
 何况南楼与北斋	hé;rk kuàng;dx nán;ug lóu;an yǔ;va běi;lb zhāi;we	10
@@ -291655,7 +291655,7 @@ sort: by_weight
 日里扬帆闻戍鼓	rì;wa lǐ;tt yáng;fp fān;jf wén;me shù;gd gǔ;tv	10
 日临丹洞鹤归时	rì;wa lín;lk dān;kd dòng;dk hè;bn guī;le shí;to	10
 日临天闲豢真龙	rì;wa lín;lk tiān;ad xián;ma huàn;ju zhēn;ub lóng;yp	10
-日轮当午凝不去	rì;wa lún;il dāng;xe wǔ;pu níng;dz bú;ab qù;ts	10
+日轮当午凝不去	rì;wa lún;il dàng;xe wǔ;pu níng;dz bú;ab qù;ts	10
 日轮亭午汗珠融	rì;wa lún;il tíng;wd wǔ;pu hàn;dg zhū;ww róng;gi	10
 日落长沙秋色远	rì;wa luò;ck cháng;pn shā;du qiū;hh sè;db yuǎn;zy	10
 日落断桥人独立	rì;wa luò;ck duàn;vt qiáo;al rén;pn dú;qi lì;wb	10
@@ -306703,7 +306703,7 @@ sort: by_weight
 我除搜句百无功	wǒ;ga chú;em sōu;fy jù;bk bǎi;ab wú;ay gōng;gl	10
 我穿高安过萍乡	wǒ;ga chuān;by gāo;wk ān;bn guò;zc píng;cp xiāng;vp	10
 我传乐府解古题	wǒ;ga chuán;rv yuè;px fǔ;gc jiě;dn gǔ;uk tí;oy	10
-我床拨书当午眠	wǒ;ga chuáng;ga bō;fy shū;vd dāng;xe wǔ;pu mián;om	10
+我床拨书当午眠	wǒ;ga chuáng;ga bō;fy shū;vd dàng;xe wǔ;pu mián;om	10
 卧吹三弄送残阳	wò;ib chuī;kq sān;ae nòng;wc sòng;zt cán;dj yáng;eo	10
 卧吹箫管到扬州	wò;ib chuī;kq xiāo;vb guǎn;vl dào;gd yáng;fp zhōu;dl	10
 我从陈赵两欧阳	wǒ;ga cóng;rr chén;ed zhào;tx liǎng;ar ōu;qq yáng;eo	10
@@ -316794,7 +316794,7 @@ sort: by_weight
 一杯节酒莫留残	yì;aa bēi;ab jié;ce jiǔ;dy mò;cd liú;pt cán;dj	10
 已悲节物同寒雁	yǐ;kv bēi;fx jié;ce wù;nw tóng;kk hán;bd yàn;iv	10
 以北居畏垒之山	yǐ;lr běi;lb jū;ug wèi;ty lěi;st zhī;dn shān;kl	10
-一杯可合重推辞	yì;aa bēi;ab kě;dk hé;rk zhòng;ql tuī;fv cí;ux	10
+一杯可合重推辞	yì;aa bēi;ab kě;dk hé;rk chóng;ql tuī;fv cí;ux	10
 一杯可易得相逢	yì;aa bēi;ab kě;dk yì;ow dé;rc xiāng;ao féng;zf	10
 一杯连坐两髯棋	yì;aa bēi;ab lián;zi zuò;tr liǎng;ar rán;er qí;ab	10
 一杯僚友喜多在	yì;aa bēi;ab liáo;rx yǒu;uy xǐ;tk duō;xx zài;ut	10
@@ -328430,7 +328430,7 @@ sort: by_weight
 舟从故里难移棹	zhōu;pd cóng;rr gù;gw lǐ;tt nán;yv yí;hx zhào;au	10
 周从后稷至文武	zhōu;kk cóng;rr hòu;ik jì;hw zhì;gt wén;wx wǔ;gv	10
 骤弹曲破音繁并	zhòu;mu dàn;gu qǔ;wc pò;up yīn;lo fán;px bìng;bk	10
-昼灯当午隔轻纱	zhòu;id dēng;hd dāng;xe wǔ;pu gé;eg qīng;ij shā;su	10
+昼灯当午隔轻纱	zhòu;id dēng;hd dàng;xe wǔ;pu gé;eg qīng;ij shā;su	10
 周鼎不酬康瓠价	zhōu;kk dǐng;po bù;ab chóu;yv kāng;gl hù;dg jià;rj	10
 周鼎汤盘见科斗	zhōu;kk dǐng;po tāng;dp pán;vm jiàn;ke kē;hd dòu;ud	10
 昼短欲将清夜继	zhòu;id duǎn;ub yù;gq jiāng;lc qīng;do yè;ww jì;sm	10
