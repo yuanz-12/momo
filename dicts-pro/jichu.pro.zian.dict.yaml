@@ -12854,7 +12854,6 @@ sort: by_weight
 沙尖	shā;du ziān;xd	54
 纱剪	shā;su ziǎn;bd	43
 砂浆	shā;uu ziāng;lu	173
-沙浆	shā;du ziāng;lu	126
 沙姐	shā;du ziě;nq	873
 杀进	shā;xa zìn;zj	1181
 杀尽	shā;xa zìn;id	279
@@ -22122,9 +22121,9 @@ sort: by_weight
 易线	yì;ow siàn;sj	25
 一箱	yì;aa siāng;vo	6512
 意象	yì;lx siàng;du	4019
-臆想	yì;ox siǎng;ax	1221
+一想	yì;aa siǎng;ax	3574
+臆想	yì;ox siǎng;ax	2618
 遗像	yí;zb siàng;ru	857
-一想	yì;aa siǎng;ax	574
 异象	yì;sc siàng;du	474
 意想	yì;lx siǎng;ax	185
 一相	yì;aa siāng;ao	130
@@ -46829,7 +46828,7 @@ sort: by_weight
 婚外性	hūn;no wài;xb sìng;xu	19
 混相驱	hùn;db siàng;ao qū;mq	45
 荤笑话	hūn;ci siào;vy hua;yu	31
-混小子	hùn;db siǎo;lb zi;la	747
+混小子	hún;db siǎo;lb zi;la	747
 浑小子	hún;di siǎo;lb zi;la	410
 荤腥了	hūn;ci sīng;ou le;al	369
 混悬剂	hùn;db xuán;qx ziì;qd	9
@@ -56488,8 +56487,8 @@ sort: by_weight
 将陷于	ziāng;lc xiàn;ej yú;au	350
 将鲜鱼	ziāng;lc siān;yy yú;da	195
 将现在	ziāng;lc xiàn;wj zài;ut	711
-将显着	ziāng;lc xiǎn;oy zhe;yo	360
 将闲置	ziāng;lc xián;ma zhì;sq	680
+将显著	ziāng;lc xiǎn;oy zhù;co	360
 酱香饼	ziàng;ly xiāng;ho bǐng;uk	594
 将香菜	ziāng;lc xiāng;ho cài;ca	490
 将香草	ziāng;lc xiāng;ho cǎo;cu	428
@@ -63332,7 +63331,8 @@ sort: by_weight
 酒店内	ziǔ;dy diàn;gv nèi;kr	110
 酒店女	ziǔ;dy diàn;gv nǚ;va	765
 酒店旁	ziǔ;dy diàn;gv páng;wf	837
-酒店前	ziǔ;dy diàn;gv cián;bd	981
+九点前	jiǔ;pv diǎn;vh cián;bd	981
+酒店前	ziǔ;dy diàn;gv cián;bd	121
 酒店群	ziǔ;dy diàn;gv qún;yy	598
 酒店人	ziǔ;dy diàn;gv rén;pn	819
 酒店式	ziǔ;dy diàn;gv shì;gg	38
@@ -97498,7 +97498,7 @@ sort: by_weight
 甜点心	tián;ug diǎn;vh sīn;dd	47
 天顶星	tiān;ad dǐng;dy sīng;ou	644
 甜豆浆	tián;ug dòu;ab ziāng;lu	41
-天都晴	tiān;ad dū;le cíng;oo	274
+天都晴	tiān;ad dōu;le cíng;oo	274
 天鹅奖	tiān;ad é;wn ziǎng;ld	378
 天放晴	tiān;ad fàng;fw cíng;oo	500
 填缝剂	tián;tb fèng;sf ziì;qd	82
@@ -106561,7 +106561,7 @@ sort: by_weight
 下集选	xià;ab zií;ra süǎn;ze	64
 下贱了	xià;ab ziàn;bj le;al	338
 下箭头	xià;ab ziàn;vd tóu;dd	38
-下贱相	xià;ab ziàn;bj siāng;ao	50
+下贱相	xià;ab ziàn;bj siàng;ao	50
 下贱样	xià;ab ziàn;bj yàng;ay	76
 虾将军	xiā;ix ziāng;lc jūn;bi	292
 下降泉	xià;ab jiàng;ef cüán;bu	171
@@ -110633,7 +110633,6 @@ sort: by_weight
 想起她	siǎng;ax qǐ;tj tā;ny	800
 像其他	siàng;ru qí;cb tā;ry	715
 想其他	siǎng;ax qí;cb tā;ry	293
-像其它	siàng;ru qí;cb tā;bb	234
 象棋王	siàng;du qí;ab wáng;at	9
 想起我	siǎng;ax qǐ;tj wǒ;ga	1166
 箱崎线	siāng;vo qí;uk siàn;sj	360
@@ -111759,6 +111758,7 @@ sort: by_weight
 像音乐	siàng;ru yīn;lo yuè;px	78
 相印证	siāng;ao yìn;pe zhèng;yv	657
 相应的	siāng;ao yìng;ga de;bu	2187
+相应地	siāng;ao yìng;ga de;ty	106
 像婴儿	siàng;ru yīng;bn ér;pv	688
 像英国	siàng;ru yīng;cy guó;wy	968
 相映红	siāng;ao yìng;oy hóng;sg	3
@@ -140086,6 +140086,8 @@ sort: by_weight
 爱情神话	ài;vy cíng;xo shén;pu huà;yu	367
 爱情诗歌	ài;vy cíng;xo shī;yc gē;kq	500
 爱情失事	ài;vy cíng;xo shī;pf shì;gy	4
+爱情诗选	ài;vy cíng;xo shī;yc süǎn;ze	34
+艾青诗选	ài;cx cīng;fo shī;yc süǎn;ze	6
 爱情誓言	ài;vy cíng;xo shì;fk yán;wk	468
 爱情事业	ài;vy cíng;xo shì;gy yè;la	792
 爱情使者	ài;vy cíng;xo shǐ;rl zhě;lo	252
@@ -196247,8 +196249,8 @@ sort: by_weight
 连接设计	lián;zi ziē;fn shè;yu jì;yu	441
 连接设置	lián;zi ziē;fn shè;yu zhì;sq	562
 连接生活	lián;zi ziē;fn shēng;pf huó;du	256
-链接失败	liàn;ji ziē;fn shī;pf bài;bw	59
-连接失败	lián;zi ziē;fn shī;pf bài;bw	53
+连接失败	lián;zi ziē;fn shī;pf bài;bw	59
+链接失败	liàn;ji ziē;fn shī;pf bài;bw	53
 连接释放	lián;zi ziē;fn shì;mf fàng;fw	3
 连接时间	lián;zi ziē;fn shí;to jiān;mo	414
 连接世界	lián;zi ziē;fn shì;cv jiè;tj	608
@@ -209829,7 +209831,6 @@ sort: by_weight
 其他选择	qí;cb tā;ry süǎn;ze zé;ff	927
 其他一切	qí;cb tā;ry yí;aa ciè;qd	976
 其他一些	qí;cb tā;ry yì;aa siē;ve	1332
-其它一些	qí;cb tā;bb yì;aa siē;ve	790
 其他异性	qí;cb tā;ry yì;sc sìng;xu	693
 其他助剂	qí;cb tā;ry zhù;ql ziì;qd	224
 其他资讯	qí;cb tā;ry zī;db sǜn;yu	531
@@ -237172,7 +237173,7 @@ sort: by_weight
 甜酱姜牙	tián;ug ziàng;ly jiāng;yn yá;gp	162
 天降流星	tiān;ad jiàng;ef liú;di sīng;ou	4
 甜酱萝卜	tián;ug ziàng;ly luó;cx bo;ld	52
-天将破晓	tiān;ad ziàng;lc pò;up xiǎo;ow	320
+天将破晓	tiān;ad ziāng;lc pò;up xiǎo;ow	320
 天降小子	tiān;ad jiàng;ef siǎo;lb zi;la	99
 天将徐甲	tiān;ad ziàng;lc sǘ;rm jiǎ;ol	4
 天降异象	tiān;ad jiàng;ef yì;sc siàng;du	28
@@ -264259,6 +264260,7 @@ sort: by_weight
 星期五晚	sīng;ou qī;co wǔ;aw wǎn;oe	792
 星期显示	sīng;ou qī;co xiǎn;oy shì;ex	405
 兴齐眼药	xīng;xb cií;wl yǎn;og yào;cu	220
+星期一的	sīng;ou qī;co yī;aa de;bu	40
 星期一二	sīng;ou qī;co yī;aa èr;aa	536
 星期一晚	sīng;ou qī;co yī;aa wǎn;oe	598
 星期在家	sīng;ou qī;co zài;ut jiā;bu	302
@@ -281545,6 +281547,7 @@ sort: by_weight
 珍惜生命	zhēn;wp siī;xo shēng;pf mìng;re	389
 珍惜时间	zhēn;wp siī;xo shí;to jiān;mo	814
 振锡绥疆	zhèn;fi siī;jw suí;sn jiāng;gj	130
+珍惜物品	zhēn;wp siī;xo wù;nw pǐn;kk	320
 珍惜现在	zhēn;wp siī;xo xiàn;wj zài;ut	904
 珍惜眼前	zhēn;wp siī;xo yǎn;og cián;bd	170
 真西游记	zhēn;ub siī;ak yóu;dz jì;yj	4
@@ -283570,7 +283573,6 @@ sort: by_weight
 知识宣讲	zhī;uk shi;yv süān;bd jiǎng;yj	454
 知识宣教	zhī;uk shi;yv süān;bd jiào;lw	351
 只是选择	zhǐ;kb shì;oz süǎn;ze zé;ff	765
-芝士雪豹	zhī;cv shì;ua süě;ye bào;vu	25
 知识学习	zhī;uk shi;yv xué;xz sií;vd	940
 只是学习	zhǐ;kb shì;oz xué;xz sií;vd	623
 知识营销	zhī;uk shi;yv yíng;ck siāo;jo	405
@@ -327178,8 +327180,6 @@ sort: by_weight
 星期天的下午	sīng;ou qī;co tiān;ad de;bu xià;ab wǔ;pu	10
 星期天的早晨	sīng;ou qī;co tiān;ad de;bu zǎo;ou chén;oi	10
 星期五的下午	sīng;ou qī;co wǔ;aw de;bu xià;ab wǔ;pu	10
-星期一的丰满	sīng;ou qī;co yī;aa de;bu fēng;sl mǎn;dl	10
-星期一的早晨	sīng;ou qī;co yī;aa de;bu zǎo;ou chén;oi	10
 型潜艇支援舰	xíng;kt cián;do tǐng;vw zhī;uy yuán;fy jiàn;vj	10
 星球的外星人	sīng;ou qiú;wq de;bu wài;xb sīng;ou rén;pn	10
 性取向的起因	sìng;xu cǚ;ey xiàng;pk de;bu qǐ;tj yīn;wd	10
